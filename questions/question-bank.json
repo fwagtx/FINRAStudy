@@ -23013,5 +23013,1785 @@
 ""
 ],
 "m": "26+ retail in 30 days needs a principal first."
+},
+{
+"id": 9101,
+"ch": 1,
+"sec": "1.1",
+"fs": 2,
+"q": "An investor bought 2,000 shares of a company's common stock at $15 per share. The company later fails, and its debts exceed its assets by $40 million. What is the most the investor can lose?",
+"o": [
+"Her $30,000 plus a pro-rata share of the unpaid corporate debts",
+"$30,000, the amount she invested",
+"Nothing, because common stockholders are repaid before creditors",
+"An amount set by the bankruptcy court based on her ownership percentage"
+],
+"a": 1,
+"e": "Common stockholders have limited liability: the most they can lose is what they invested (2,000 x $15 = $30,000). They are never liable for the corporation's debts.",
+"k": "Limited liability: a stockholder's maximum loss is the amount invested, never the company's debts.",
+"w": [
+"Shareholders are not liable for corporate debts beyond their investment.",
+"",
+"Common stockholders are paid last in liquidation, not first.",
+"No court assessment applies; liability is capped at the amount invested."
+],
+"m": "Owners risk only what they paid in."
+},
+{
+"id": 9102,
+"ch": 1,
+"sec": "1.5",
+"fs": 2,
+"q": "A company's balance sheet shows total assets of $150 million, current liabilities of $20 million, long-term debt of $40 million and shareholders' equity of $90 million. Its debt-to-equity ratio is closest to:",
+"o": [
+"0.27",
+"0.60",
+"0.44",
+"2.25"
+],
+"a": 2,
+"e": "Debt-to-equity = long-term debt / shareholders' equity = $40M / $90M = 0.44. It measures how much leverage the company uses.",
+"k": "Debt-to-equity ratio = long-term debt / shareholders' equity.",
+"w": [
+"Divides long-term debt by total assets, not by equity.",
+"Divides equity by total assets; that is not a leverage ratio.",
+"",
+"Inverts the ratio, putting equity over debt."
+],
+"m": "Leverage ratio: debt on top, equity on the bottom.",
+"steps": [
+"Long-term debt = $40M; shareholders' equity = $90M",
+"$40M / $90M = 0.44"
+]
+},
+{
+"id": 9103,
+"ch": 1,
+"sec": "1.2.5",
+"fs": 2,
+"q": "A customer bought 300 shares of a stock at $55 per share. The company later pays a 10% stock dividend. What is the customer's adjusted cost basis per share?",
+"o": [
+"$55.00",
+"$49.50",
+"$60.50",
+"$50.00"
+],
+"a": 3,
+"e": "Total cost stays $16,500, but it is now spread over 330 shares (300 x 1.10), so the basis per share falls to $16,500 / 330 = $50.00.",
+"k": "Stock dividend: total basis unchanged; per-share basis = original total cost / new share count.",
+"w": [
+"Ignores the extra shares; per-share basis must be adjusted down.",
+"Cuts the price by 10% instead of dividing cost by 330 shares.",
+"Raises the basis; a stock dividend lowers per-share basis.",
+""
+],
+"m": "Same total basis, more shares, lower basis per share.",
+"steps": [
+"Total cost = 300 x $55 = $16,500",
+"New shares = 300 x 1.10 = 330",
+"$16,500 / 330 = $50.00 per share"
+]
+},
+{
+"id": 9104,
+"ch": 1,
+"sec": "1.3.6",
+"fs": 2,
+"q": "Which of the following statements about American Depositary Receipts (ADRs) are TRUE?\nI. They are issued by a US bank and represent foreign shares held in custody abroad\nII. Dividends are paid to the holder in US dollars\nIII. Holders generally vote the underlying shares directly at the foreign company's meetings\nIV. Foreign tax withheld on dividends can often be claimed as a foreign tax credit",
+"o": [
+"I and II only",
+"I, II and IV",
+"II, III and IV",
+"I, III and IV"
+],
+"a": 1,
+"e": "ADRs are US-bank receipts for foreign shares held abroad, pay dividends in dollars, and foreign withholding can often be claimed as a US foreign tax credit. The depositary bank holds the shares, so ADR holders generally do not vote.",
+"k": "ADR: US bank receipt, dollar dividends, currency risk, usually no vote, foreign tax credit available.",
+"w": [
+"Omits IV; foreign withholding can often be claimed as a credit.",
+"",
+"Includes III; the depositary bank holds the shares, so holders usually can't vote.",
+"Includes III and drops II; dividends are paid in dollars."
+],
+"m": "ADR holders usually have no vote."
+},
+{
+"id": 9105,
+"ch": 1,
+"sec": "1.3.5",
+"fs": 3,
+"q": "A customer who has only a cash account at her firm asks her registered representative to sell short 200 shares of a stock she believes is overvalued. The rep should explain that:",
+"o": [
+"The order can be entered in the cash account if she deposits 100% of the sale value",
+"Short sales are allowed in a cash account as long as the firm can locate the shares",
+"Short sales must be done in a margin account, so she would need to open one",
+"The order should be marked long because she has no existing position in the stock"
+],
+"a": 2,
+"e": "Short sales involve borrowing stock and must be done in a margin account. The firm must also locate shares and mark the order short, but a cash account cannot carry a short position.",
+"k": "Short sales require a margin account, a locate, and an order marked 'short.'",
+"w": [
+"A cash deposit does not permit a short sale in a cash account.",
+"A locate is required, but it does not allow shorting in a cash account.",
+"",
+"A short sale must be marked short, never long."
+],
+"m": "Short sale = margin account, always."
+},
+{
+"id": 9106,
+"ch": 1,
+"sec": "1.3.3",
+"fs": 3,
+"q": "A customer sells stock on Tuesday morning and needs the proceeds that same afternoon to close on a house. Which type of settlement should be arranged?",
+"o": [
+"Regular way, settling on Wednesday",
+"Cash settlement, settling the same day",
+"Seller's option, settling on a date the seller chooses",
+"Regular way, with a Regulation T extension"
+],
+"a": 1,
+"e": "Cash settlement means the trade settles on the trade date itself, so the seller receives proceeds the same day. Regular-way settlement for stock is T+1, which would be Wednesday.",
+"k": "Cash settlement = same day as the trade; regular way for stock = T+1.",
+"w": [
+"T+1 settlement would not deliver funds until Wednesday.",
+"",
+"Seller's option delays settlement; it does not speed it up.",
+"Reg T extensions give buyers more time to pay; they don't speed settlement."
+],
+"m": "Need money today? Cash settlement."
+},
+{
+"id": 9107,
+"ch": 2,
+"sec": "2.2",
+"fs": 2,
+"q": "A company has a $6 cumulative preferred stock outstanding. Last year it paid preferred holders only $2 per share. This year it wants to pay a dividend on its common stock. Before doing so, it must pay each preferred share:",
+"o": [
+"$6",
+"$8",
+"$10",
+"$12"
+],
+"a": 2,
+"e": "Last year's shortfall of $4 ($6 owed - $2 paid) is in arrears. The company must pay the $4 arrearage plus the current $6, or $10, before any common dividend.",
+"k": "Cumulative preferred: all arrears plus the current dividend must be paid before common dividends.",
+"w": [
+"That is only the current dividend; the $4 arrearage must also be paid.",
+"Adds the $2 already paid to $6 instead of the $4 still owed.",
+"",
+"Treats last year as fully missed; $2 of it was already paid."
+],
+"m": "Arrears = what was owed minus what was actually paid.",
+"steps": [
+"Arrears from last year = $6 - $2 = $4",
+"Current dividend = $6",
+"$4 + $6 = $10 per share"
+]
+},
+{
+"id": 9108,
+"ch": 2,
+"sec": "2.3",
+"fs": 2,
+"q": "If market interest rates rise sharply, which of the following would most likely suffer the LARGEST price decline?",
+"o": [
+"Adjustable-rate preferred stock",
+"A 26-week Treasury bill",
+"A Treasury floating-rate note",
+"Straight fixed-dividend preferred stock"
+],
+"a": 3,
+"e": "Straight preferred pays a fixed dividend with no maturity, so it trades like a long-term bond and falls sharply when rates rise. The other choices either reset with rates or mature very soon.",
+"k": "Fixed-dividend preferred has high interest-rate risk; adjustable-rate preferred stays near par.",
+"w": [
+"Its dividend resets with rates, keeping the price near par.",
+"Very short maturity means minimal interest-rate risk.",
+"Its rate resets weekly, so its price stays stable.",
+""
+],
+"m": "Fixed payment with no maturity behaves like a very long bond."
+},
+{
+"id": 9109,
+"ch": 2,
+"sec": "2.1",
+"fs": 2,
+"q": "A customer asks whether owning a company's preferred stock gives her a vote on corporate matters. Which response is MOST accurate?",
+"o": [
+"Preferred usually carries no vote, though some issues gain voting rights if dividends are missed",
+"Preferred holders vote on all matters, with one vote per share just like common",
+"Preferred holders vote only to approve the amount of each quarterly dividend",
+"Preferred holders vote for directors only through cumulative voting"
+],
+"a": 0,
+"e": "Most preferred stock has no voting rights; some issues grant voting rights if dividends are skipped for a period. Voting for the board is a common stockholder right.",
+"k": "Preferred stock usually has no vote; some issues gain voting rights after missed dividends.",
+"w": [
+"",
+"Full one-share-one-vote rights belong to common stock, not typical preferred.",
+"The board declares dividends; no shareholders vote on dividend amounts.",
+"Cumulative voting is a common stockholder method, not a preferred right."
+],
+"m": "Preferred trades the vote for priority."
+},
+{
+"id": 9110,
+"ch": 3,
+"sec": "3.5",
+"fs": 2,
+"q": "A customer buys a 4% corporate bond at 94. It matures in 12 years and is callable at par in 4 years. Which yield will the dealer show on the confirmation as the yield to worst?",
+"o": [
+"Yield to maturity, because it is lower than the yield to call on this discount bond",
+"Yield to call, because callable bonds are always quoted to the first call date",
+"Current yield, because it is the lowest yield on a discount bond",
+"The average of the yield to maturity and the yield to call"
+],
+"a": 0,
+"e": "Yield to worst is the lowest of the YTM and each YTC. For a discount bond, YTC is higher than YTM (the discount is earned faster), so the YTM is the yield to worst.",
+"k": "Yield to worst = lowest of YTM and YTCs; discount bond: YTM, premium bond: YTC.",
+"w": [
+"",
+"Callable bonds are quoted to the lower yield; YTC is higher here.",
+"Yield to worst compares only YTM and YTCs, not current yield.",
+"Yield to worst is the lowest yield, not an average."
+],
+"m": "Discount bond: calling early helps you, so YTM is worst."
+},
+{
+"id": 9111,
+"ch": 3,
+"sec": "3.5",
+"fs": 2,
+"q": "A customer buys a callable corporate bond priced at a premium. Its yield to maturity is 4.6% and its yield to call is 4.1%. Which yield must the trade confirmation show?",
+"o": [
+"4.6%, because yield to maturity is the standard measure for bonds",
+"The coupon rate, because it never changes",
+"The higher of the two, so the customer sees the best case",
+"4.1%, the yield to call, because it is the lower yield"
+],
+"a": 3,
+"e": "For callable bonds the dealer must disclose the lowest possible yield (yield to worst). For a premium bond the call is the worse outcome for the investor, so the confirmation shows the 4.1% yield to call.",
+"k": "Callable bond confirmations show yield to worst, the lowest of YTM and each YTC.",
+"w": [
+"YTM is higher here; the rule requires the lowest yield.",
+"The coupon is nominal yield, not a measure of return at this price.",
+"Confirmations disclose the worst case, never the best.",
+""
+],
+"m": "Premium callable bond: yield to call is the worst case."
+},
+{
+"id": 9112,
+"ch": 3,
+"sec": "3.4",
+"fs": 2,
+"q": "After interest rates fall, an issuer announces it will redeem $20 million of a $100 million bond issue on the next call date, with the specific bonds chosen by random drawing. This is a:",
+"o": [
+"Whole call of the issue",
+"Partial call, with bonds selected by lot",
+"Advance refunding with escrowed Treasuries",
+"Put exercised on behalf of bondholders"
+],
+"a": 1,
+"e": "When only a portion of an issue is redeemed, the bonds to be called are typically selected by lot (randomly). A whole call would redeem the entire issue.",
+"k": "Partial call: only part of an issue is redeemed, usually selected by lot.",
+"w": [
+"A whole call redeems the entire $100 million issue.",
+"",
+"Advance refunding escrows new-issue proceeds; it doesn't select bonds randomly.",
+"A put is the investor's choice, not an issuer redemption by drawing."
+],
+"m": "Part of the issue, chosen at random = partial call by lot."
+},
+{
+"id": 9113,
+"ch": 3,
+"sec": "3.1",
+"fs": 2,
+"q": "S&P lowers its rating on a corporate bond from BBB to BB. Which outcome is MOST likely?",
+"o": [
+"The bond stays investment grade, so its price is largely unaffected",
+"The issuer must raise the bond's coupon to reflect the higher risk",
+"The bond becomes speculative grade, so its price falls and its yield rises",
+"The bond's price rises because investors now demand a higher yield"
+],
+"a": 2,
+"e": "BBB is the lowest investment-grade rating, so a cut to BB moves the bond into speculative (junk) territory. Investors demand a higher yield for the added credit risk, which pushes the price down.",
+"k": "BBB/Baa is the lowest investment grade; lower rating means higher required yield and lower price.",
+"w": [
+"BB is below investment grade, so the price is affected.",
+"The coupon on an outstanding fixed-rate bond does not change.",
+"",
+"A higher required yield means a lower price, not a higher one."
+],
+"m": "Below BBB = junk; price and yield move opposite."
+},
+{
+"id": 9114,
+"ch": 4,
+"sec": "4.2",
+"fs": 2,
+"q": "A utility has both first-mortgage bonds and second-mortgage bonds secured by the same power plant. Compared with the second-mortgage bonds, the first-mortgage bonds will generally:",
+"o": [
+"Have a junior claim on the plant and offer a higher yield",
+"Be unsecured debentures backed only by the utility's credit",
+"Rank equally on the plant but mature sooner",
+"Have the senior claim on the plant and offer a lower yield"
+],
+"a": 3,
+"e": "First-mortgage bonds have the senior claim on the pledged property; second-mortgage bonds are junior. Less risk means first-mortgage bonds can pay a lower yield.",
+"k": "First-mortgage bonds hold the senior claim on pledged property; second-mortgage bonds are junior.",
+"w": [
+"Describes the second-mortgage bonds, not the first.",
+"Mortgage bonds are secured by real property, not debentures.",
+"First and second mortgages differ in priority, not just maturity.",
+""
+],
+"m": "First in line, lower yield."
+},
+{
+"id": 9115,
+"ch": 4,
+"sec": "4.2",
+"fs": 2,
+"q": "As part of a Chapter 11 reorganization, a company issues bonds that pay interest only in years when its earnings are high enough to cover it. These bonds:",
+"o": [
+"Are income (adjustment) bonds and trade flat, without accrued interest",
+"Are secured by a first lien on the company's real estate",
+"Rank ahead of the company's mortgage bonds in a liquidation",
+"Trade with accrued interest like other corporate bonds"
+],
+"a": 0,
+"e": "Income (adjustment) bonds pay interest only if earnings allow, are typically issued by companies in reorganization, and trade flat because interest isn't certain. They are unsecured and highly speculative.",
+"k": "Income (adjustment) bonds: interest only if earned, issued in reorganization, unsecured, trade flat.",
+"w": [
+"",
+"They are unsecured; mortgage bonds carry a real estate lien.",
+"Unsecured bonds rank behind secured mortgage bonds.",
+"Bonds with uncertain interest trade flat, with no accrued interest."
+],
+"m": "Uncertain interest means the bond trades flat."
+},
+{
+"id": 9116,
+"ch": 4,
+"sec": "4.2",
+"fs": 2,
+"q": "All of the following are typical of high-yield (junk) corporate bonds EXCEPT:",
+"o": [
+"Ratings below BBB (S&P) or Baa (Moody's)",
+"Higher coupons than investment-grade bonds",
+"Frequent use to finance leveraged buyouts",
+"Lower default risk than investment-grade debentures"
+],
+"a": 3,
+"e": "Junk bonds are rated below investment grade, pay higher coupons, and are often issued in leveraged buyouts. They carry higher, not lower, default risk than investment-grade debt.",
+"k": "High-yield bonds: rated below BBB/Baa, higher coupons, higher default risk, common in LBOs.",
+"w": [
+"True; below BBB/Baa is the definition of high yield.",
+"True; investors demand more income for more credit risk.",
+"True; LBOs are often financed with high-yield debt.",
+""
+],
+"m": "High yield always means high credit risk."
+},
+{
+"id": 9117,
+"ch": 5,
+"sec": "5.5",
+"fs": 2,
+"q": "A small town sells $6 million of general obligation bonds this year and designates them as bank-qualified. Why does this designation matter?",
+"o": [
+"Commercial banks that buy them can deduct 80% of their carrying cost, increasing bank demand",
+"The bonds are insured by the FDIC up to $250,000 per bondholder",
+"The interest becomes exempt from the alternative minimum tax for individual investors",
+"Only commercial banks are allowed to buy the bonds in the primary market"
+],
+"a": 0,
+"e": "Bank-qualified bonds are small G.O. issues (no more than $10 million a year) that let banks deduct 80% of the cost of carrying them. That tax benefit makes banks eager buyers.",
+"k": "Bank-qualified: small G.O. issuers (<= $10M/yr); banks deduct 80% of carrying cost.",
+"w": [
+"",
+"FDIC insurance covers bank deposits, not municipal bonds.",
+"AMT concerns private activity bonds; the designation is about bank buyers.",
+"Anyone may buy them; the label creates a bank tax benefit."
+],
+"m": "Bank-qualified is a tax break for bank buyers."
+},
+{
+"id": 9118,
+"ch": 5,
+"sec": "5.3",
+"fs": 2,
+"q": "A city issues bonds to build a convention center. The bonds will be repaid solely from the city's hotel occupancy tax, and the city's general taxing power is not pledged. These bonds are:",
+"o": [
+"General obligation bonds",
+"Special assessment bonds",
+"Special tax bonds",
+"Moral obligation bonds"
+],
+"a": 2,
+"e": "Special tax bonds are revenue bonds repaid from a specific tax, such as hotel, gasoline or tobacco taxes, rather than the issuer's full taxing power.",
+"k": "Special tax bonds: revenue bonds repaid from one specific tax (hotel, gas, tobacco).",
+"w": [
+"G.O. bonds pledge the issuer's full taxing power, which is not pledged here.",
+"Special assessments are charged only to properties that benefit from an improvement.",
+"",
+"Moral obligation bonds rely on a non-binding promise of state appropriations."
+],
+"m": "One named tax = special tax bond."
+},
+{
+"id": 9119,
+"ch": 5,
+"sec": "5.3",
+"fs": 2,
+"q": "A public building authority issues bonds to construct a new middle school and leases the building to the local school district. The bonds are repaid from the district's lease payments. These are:",
+"o": [
+"Industrial development revenue bonds",
+"Lease-rental bonds",
+"Double-barreled bonds",
+"Bond anticipation notes"
+],
+"a": 1,
+"e": "Lease-rental bonds finance a facility used by a government entity, such as a school, and are repaid from that entity's lease payments.",
+"k": "Lease-rental bonds: repaid from a government user's lease payments on the facility.",
+"w": [
+"IDRs are backed by lease payments from a private corporation, not a school district.",
+"",
+"Double-barreled bonds add the issuer's taxing power behind project revenue.",
+"BANs are short-term notes repaid from a future bond issue."
+],
+"m": "Government tenant pays the lease = lease-rental bond."
+},
+{
+"id": 9120,
+"ch": 6,
+"sec": "6.2",
+"fs": 2,
+"q": "All of the following are true of US savings bonds (Series EE and I) EXCEPT:",
+"o": [
+"They cannot be sold to another investor and can only be redeemed",
+"Interest is tax-deferred until the bonds are redeemed",
+"Interest may be federally tax-free if used for qualified education expenses",
+"Interest is subject to state and local income tax"
+],
+"a": 3,
+"e": "Savings bonds are Treasury obligations, so their interest is exempt from state and local income tax. They are non-negotiable, interest is tax-deferred until redemption, and it may be federally tax-free when used for qualified education.",
+"k": "Savings bonds: non-negotiable, tax-deferred until redemption, state/local tax-exempt, possible education exclusion.",
+"w": [
+"True; savings bonds are non-negotiable.",
+"True; tax on savings bond interest is deferred until redemption.",
+"True; qualified education use can make interest federally tax-free.",
+""
+],
+"m": "Treasury interest is never taxed by states."
+},
+{
+"id": 9121,
+"ch": 6,
+"sec": "6.3",
+"fs": 2,
+"q": "A customer in a high-tax state owns 5-year Treasury notes and is considering switching to 5-year Federal Home Loan Bank bonds. Which statement best describes the trade-off?",
+"o": [
+"The FHLB bonds carry full faith and credit backing, so their yield is the same",
+"The FHLB bond interest is subject to state income tax, so it yields less after tax",
+"The FHLB bonds typically yield slightly more but lack full faith and credit backing",
+"The FHLB bond interest is exempt from federal income tax, unlike Treasury interest"
+],
+"a": 2,
+"e": "FHLB is a GSE, so its debt lacks the full faith and credit of the US and pays a slightly higher yield than Treasuries. Like Treasuries, its interest is federally taxable but exempt from state and local tax.",
+"k": "GSE debt (FHLB, Farm Credit) yields slightly more than Treasuries; state-tax exempt; no full-faith backing.",
+"w": [
+"Only Ginnie Mae among agencies has full faith and credit backing.",
+"FHLB interest is exempt from state and local tax.",
+"",
+"FHLB interest is federally taxable, just like Treasury interest."
+],
+"m": "A bit more yield for a bit more credit risk."
+},
+{
+"id": 9122,
+"ch": 6,
+"sec": "6.5.4",
+"fs": 1,
+"q": "The US dollar strengthens significantly against other major currencies. Which of the following are likely effects?\nI. US-made goods become more expensive for foreign buyers\nII. US importers can buy foreign goods more cheaply\nIII. A foreign investor holding US Treasuries gains when converting back to her home currency\nIV. US exporters become more competitive abroad",
+"o": [
+"I and IV",
+"II and III only",
+"I, II and III",
+"II, III and IV"
+],
+"a": 2,
+"e": "A strong dollar makes US exports pricier abroad (hurting exporters), makes imports cheaper (helping importers), and boosts the home-currency value of US assets held by foreign investors.",
+"k": "Strong dollar helps importers and foreign holders of US assets; weak dollar helps US exporters.",
+"w": [
+"IV is wrong; a strong dollar hurts exporters' competitiveness.",
+"Omits I; US goods do become pricier for foreign buyers.",
+"",
+"IV is wrong; a weak dollar, not a strong one, helps exporters."
+],
+"m": "Strong dollar: imports win, exports lose."
+},
+{
+"id": 9123,
+"ch": 6,
+"sec": "6.5.4",
+"fs": 1,
+"q": "For several years, the US imports far more goods and services than it exports. Over time, this trade deficit tends to:",
+"o": [
+"Strengthen the US dollar against other currencies",
+"Weaken the US dollar against other currencies",
+"Reduce the federal budget deficit",
+"Require the Fed to raise reserve requirements"
+],
+"a": 1,
+"e": "A trade deficit means more dollars flow abroad to pay for imports than come back from exports, which tends to weaken the dollar over time.",
+"k": "Trade deficit (imports > exports) tends to weaken the dollar over time.",
+"w": [
+"A persistent trade deficit puts downward, not upward, pressure on the dollar.",
+"",
+"Confuses the trade deficit with the federal budget deficit.",
+"Reserve requirements are a monetary tool, not triggered by trade balances."
+],
+"m": "Trade deficit and budget deficit are different things."
+},
+{
+"id": 9124,
+"ch": 6,
+"sec": "6.5.1",
+"fs": 1,
+"q": "Which of the following would NOT be included in the M2 measure of the money supply?",
+"o": [
+"Currency in circulation",
+"Checking account balances",
+"Small-denomination time deposits",
+"Large institutional time deposits"
+],
+"a": 3,
+"e": "M2 is M1 (currency and checking/demand deposits, plus savings deposits) plus small time deposits and retail money market funds. Large time deposits and institutional funds are added only in M3.",
+"k": "M1 = currency + checking (+ savings); M2 = M1 + small time deposits + retail MMFs; M3 adds large.",
+"w": [
+"Currency is in M1, so it is also in M2.",
+"Checking deposits are in M1, so they are also in M2.",
+"Small time deposits are exactly what M2 adds to M1.",
+""
+],
+"m": "Large and institutional means M3."
+},
+{
+"id": 9125,
+"ch": 6,
+"sec": "6.5.4",
+"fs": 1,
+"q": "An economist argues that the money supply is the main driver of economic activity and inflation, and that the Federal Reserve should grow it at a steady, predictable rate. This view is associated with:",
+"o": [
+"Monetarist theory",
+"Keynesian theory",
+"Supply-side theory",
+"The efficient market hypothesis"
+],
+"a": 0,
+"e": "Monetarists, led by Milton Friedman, hold that the money supply is what matters and that the Fed should grow it steadily.",
+"k": "Monetarist (Friedman): money supply drives the economy; Keynesian: government spending/taxes; supply-side: cut taxes/regulation.",
+"w": [
+"",
+"Keynesians emphasize government spending and taxation (fiscal policy).",
+"Supply-siders emphasize tax and regulatory cuts to spur production.",
+"The EMH is about stock prices reflecting information, not the economy."
+],
+"m": "Money supply = monetarist."
+},
+{
+"id": 9126,
+"ch": 7,
+"sec": "7.3.1",
+"fs": 1,
+"q": "A mutual fund launched 12 years ago still must deliver a prospectus to every new investor who buys its shares. The reason is that:",
+"o": [
+"Fund shares are exempt securities, so the prospectus substitutes for SEC registration",
+"Fund shares trade on exchanges, so buyers need it to compare market price with NAV",
+"The fund keeps issuing new shares, so every purchase is part of an ongoing primary offering",
+"The SEC requires a new prospectus each time any shareholder redeems shares"
+],
+"a": 2,
+"e": "An open-end fund continuously creates new shares for each purchase, so it is always in a primary distribution under the 1933 Act. A prospectus must accompany or precede every solicitation.",
+"k": "Mutual funds are in a continuous primary offering, so a prospectus is always required.",
+"w": [
+"Fund shares are non-exempt; they are registered under the 1933 Act.",
+"Mutual funds don't trade on exchanges; that describes closed-end funds and ETFs.",
+"",
+"Redemptions don't trigger prospectus delivery; purchases do."
+],
+"m": "Closed-end: prospectus only at IPO. Open-end: always."
+},
+{
+"id": 9127,
+"ch": 7,
+"sec": "7.3.3",
+"fs": 2,
+"q": "A Class A fund family uses this breakpoint schedule: under $25,000, 5.75%; $25,000 to $49,999, 5.00%; $50,000 to $99,999, 4.50%; $100,000 and up, 3.50%. A new customer with no other holdings in the family invests $60,000. How much of the purchase goes to the sales charge?",
+"o": [
+"$3,450",
+"$2,700",
+"$3,000",
+"$2,100"
+],
+"a": 1,
+"e": "$60,000 falls in the $50,000 to $99,999 tier, so the 4.50% rate applies to the whole amount. Because the sales charge is a percentage of the offering price (the dollars invested), 4.50% x $60,000 = $2,700.",
+"k": "Dollar sales charge = amount invested (POP total) x breakpoint rate for that tier.",
+"w": [
+"Uses the top 5.75% rate; the purchase qualifies for a breakpoint.",
+"",
+"Uses the 5.00% tier; $60,000 reaches the $50,000 breakpoint.",
+"Uses the 3.50% rate, which requires $100,000."
+],
+"m": "The whole purchase gets the tier's rate, not a blended rate.",
+"steps": [
+"$60,000 is in the $50,000-$99,999 tier: 4.50%",
+"Sales charge = $60,000 x 0.045 = $2,700"
+]
+},
+{
+"id": 9128,
+"ch": 7,
+"sec": "7.4",
+"fs": 2,
+"q": "A registered fund is not listed on any exchange, but at scheduled times (for example, quarterly) it offers to repurchase a set percentage of its outstanding shares at NAV. This type of fund is a(n):",
+"o": [
+"Unit investment trust",
+"Exchange-traded fund",
+"Open-end mutual fund",
+"Interval fund"
+],
+"a": 3,
+"e": "An interval fund is a closed-end hybrid that does not redeem daily but makes periodic repurchase offers at NAV.",
+"k": "Interval fund: closed-end hybrid offering periodic repurchases at NAV, not daily redemption.",
+"w": [
+"UIT units are redeemable at any time and the trust has a fixed termination date.",
+"ETFs trade on exchanges throughout the day.",
+"Open-end funds must redeem any day the market is open, within 7 days.",
+""
+],
+"m": "Periodic repurchase at NAV = interval fund."
+},
+{
+"id": 9129,
+"ch": 7,
+"sec": "7.2",
+"fs": 2,
+"q": "A customer wants one fund that keeps roughly 60% in stocks and 40% in bonds at all times, rather than letting the manager shift the mix with market conditions. Which fund type BEST fits?",
+"o": [
+"Balanced fund",
+"Asset allocation fund",
+"Target-date fund",
+"Growth and income fund"
+],
+"a": 0,
+"e": "A balanced fund holds stocks and bonds in roughly fixed proportions such as 60/40. An asset allocation fund lets the manager change the proportions.",
+"k": "Balanced = fixed stock/bond mix; asset allocation = manager adjusts the mix.",
+"w": [
+"",
+"The manager actively shifts its stock/bond/cash proportions.",
+"Its mix grows more conservative over time along a glide path.",
+"Mainly holds stocks for appreciation plus dividends, not a fixed bond sleeve."
+],
+"m": "Fixed proportions = balanced; shifting proportions = asset allocation."
+},
+{
+"id": 9130,
+"ch": 7,
+"sec": "7.3.4",
+"fs": 2,
+"q": "All of the following are true of mutual fund 12b-1 fees EXCEPT:",
+"o": [
+"They must be approved by the board, including a majority of the independent directors",
+"The 12b-1 plan must be reviewed and renewed annually",
+"They are a one-time charge taken from the investor's payment when shares are bought",
+"They are paid from fund assets to cover distribution and marketing costs"
+],
+"a": 2,
+"e": "12b-1 fees are ongoing annual charges against fund assets, not a one-time deduction at purchase. A one-time deduction from the purchase amount describes a front-end sales charge.",
+"k": "12b-1 fees: annual, from fund assets; board and shareholder approval; reviewed yearly; max 1.00%.",
+"w": [
+"True: the board, including a majority of independent directors, approves the plan.",
+"True: 12b-1 plans are reviewed annually.",
+"",
+"True: that is exactly what 12b-1 fees pay for."
+],
+"m": "One-time charge at purchase = front-end load, not 12b-1."
+},
+{
+"id": 9131,
+"ch": 7,
+"sec": "7.7",
+"fs": 2,
+"q": "A large-cap stock fund reports an R-squared of 98 relative to the S&P 500. Which conclusion is MOST reasonable?",
+"o": [
+"It is expected to move 0.98 times as much as the market",
+"Its manager has added significant return above risk-adjusted expectations",
+"Its volatility is very low compared with Treasury bills",
+"Nearly all of its movement is explained by the S&P 500, so it behaves much like an index fund"
+],
+"a": 3,
+"e": "R-squared shows how much of a fund's movement is explained by its benchmark; 100 is a perfect index tracker. At 98, the fund's returns track the S&P 500 very closely.",
+"k": "R-squared = % of a fund's movement explained by its benchmark (100 = perfect tracker).",
+"w": [
+"Confuses R-squared with beta.",
+"Describes positive alpha, which R-squared doesn't measure.",
+"Total volatility is standard deviation; stock funds are far more volatile than T-bills.",
+""
+],
+"m": "Beta = how much; R-squared = how closely; alpha = excess return."
+},
+{
+"id": 9132,
+"ch": 8,
+"sec": "8.3",
+"fs": 2,
+"q": "Which of the following are TRUE of the general partner in a direct participation program?\nI. It has unlimited personal liability for partnership debts\nII. It must keep at least a 1% interest in the partnership\nIII. It may compete with the partnership through a separate venture\nIV. It owes a fiduciary duty to the limited partners",
+"o": [
+"I and III only",
+"I, II and IV only",
+"II and IV only",
+"I, II, III and IV"
+],
+"a": 1,
+"e": "The GP manages the program with unlimited liability, must keep at least a 1% interest, and owes the LPs a fiduciary duty. The GP may not compete with the partnership.",
+"k": "GP: unlimited liability, at least 1% interest, fiduciary duty, may not compete with the partnership.",
+"w": [
+"Includes III, but the GP may not compete with the partnership.",
+"",
+"Omits I; unlimited liability is the defining GP feature.",
+"Includes III; competing with the partnership is prohibited."
+],
+"m": "GP cannot compete with or borrow from the program for itself."
+},
+{
+"id": 9133,
+"ch": 8,
+"sec": "8.1",
+"fs": 2,
+"q": "An NYSE-listed REIT owns several apartment complexes and also holds a portfolio of commercial mortgage loans, earning both rent and interest. It is BEST described as a(n):",
+"o": [
+"Hybrid REIT",
+"Equity REIT",
+"Mortgage REIT",
+"Non-traded REIT"
+],
+"a": 0,
+"e": "A hybrid REIT combines owning properties (equity) with lending or holding mortgages (mortgage), so it earns both rents and interest.",
+"k": "Equity REIT = rents; mortgage REIT = interest; hybrid = both.",
+"w": [
+"",
+"An equity REIT earns mainly rents from properties it owns, without a loan portfolio.",
+"A mortgage REIT earns mainly interest and doesn't own operating properties.",
+"The REIT is NYSE-listed, so it is exchange-traded, not non-traded."
+]
+},
+{
+"id": 9134,
+"ch": 8,
+"sec": "8.3",
+"fs": 2,
+"q": "A high-bracket investor's main goal for a real estate limited partnership is to receive tax credits. Which type of program is MOST likely to provide them?",
+"o": [
+"Raw land",
+"New construction",
+"Government-assisted housing",
+"Existing properties"
+],
+"a": 2,
+"e": "Government-assisted (low-income) housing programs are known for tax credits in addition to any depreciation. The other programs offer appreciation, depreciation or income instead.",
+"k": "Government-assisted housing programs = tax credits.",
+"w": [
+"Raw land offers only potential appreciation: no income, no depreciation.",
+"New construction offers appreciation and later depreciation, not credits.",
+"",
+"Existing properties offer immediate income and depreciation."
+],
+"m": "Tax credits = government-assisted housing; no depreciation = raw land."
+},
+{
+"id": 9135,
+"ch": 9,
+"sec": "9.2.1",
+"fs": 1,
+"q": "Which marketplace is the principal US exchange on which listed options trade?",
+"o": [
+"The Options Clearing Corporation",
+"The CME Group",
+"The Depository Trust Company",
+"The Cboe"
+],
+"a": 3,
+"e": "Listed options trade chiefly on the Cboe (Chicago Board Options Exchange), with other options exchanges as well. The OCC issues and guarantees the contracts but is not an exchange.",
+"k": "Options trade chiefly on the Cboe; the OCC issues, guarantees and clears them.",
+"w": [
+"The OCC issues, guarantees and clears options; it isn't a trading marketplace.",
+"CME Group is known mainly for futures, not listed equity options.",
+"DTC is a securities depository for settlement, not an exchange.",
+""
+],
+"m": "Cboe = where options trade; OCC = who guarantees them."
+},
+{
+"id": 9136,
+"ch": 9,
+"sec": "9.2.2",
+"fs": 2,
+"q": "At expiration, an option's premium is equal to:",
+"o": [
+"Its intrinsic value only, because no time value remains",
+"Its time value only",
+"Its intrinsic value plus any remaining time value",
+"The premium originally paid by the buyer"
+],
+"a": 0,
+"e": "Time value decays to zero by expiration, so the option is worth exactly its intrinsic value (zero if out of the money).",
+"k": "At expiration: premium = intrinsic value; time value = 0.",
+"w": [
+"",
+"Time value is zero at expiration, so it can't be the whole premium.",
+"True before expiration, but no time value is left at expiration.",
+"Premiums change with the market; the original price is irrelevant."
+],
+"m": "Options are wasting assets: time value hits zero at expiration."
+},
+{
+"id": 9137,
+"ch": 9,
+"sec": "9.3.4",
+"fs": 2,
+"q": "An investor writes 1 XYZ Jan 45 put at 3. At expiration XYZ is $40, the put is assigned, and the investor immediately sells the 100 shares in the market at $40. What is the overall result?",
+"o": [
+"$300 gain",
+"$200 loss",
+"$500 loss",
+"$800 loss"
+],
+"a": 1,
+"e": "Assignment forces the writer to buy at $45; selling at $40 loses $5 per share ($500). The $300 premium received offsets part of it, for a net $200 loss.",
+"k": "Short put: breakeven = strike - premium; result = premium - (strike - market price).",
+"w": [
+"Only true if the put expired unexercised.",
+"",
+"Ignores the $300 premium received.",
+"Adds the premium to the loss instead of subtracting it."
+],
+"m": "Breakeven $42; stock at $40 means a $2 per share loss.",
+"steps": [
+"Bought at strike $45, sold at $40: -$5 x 100 = -$500",
+"Premium received: +$3 x 100 = +$300",
+"Net: -$500 + $300 = -$200"
+]
+},
+{
+"id": 9138,
+"ch": 9,
+"sec": "9.2.3",
+"fs": 2,
+"q": "In February an investor buys 1 ABC 60 call at 4. In August she exercises it, and in November she sells the 100 shares at $70. How is the transaction reported for tax purposes?",
+"o": [
+"A $1,000 gain on the stock and a separate $400 capital loss on the call",
+"A $1,000 short-term capital gain",
+"A $600 short-term capital gain",
+"A $400 short-term capital gain"
+],
+"a": 2,
+"e": "When a call is exercised, the premium is added to the stock's cost: basis = $60 + $4 = $64. Selling at $70 gives a $6 per share ($600) gain, and the stock was held only about three months, so it is short-term.",
+"k": "Exercised call: buyer's cost basis = strike + premium.",
+"w": [
+"The premium isn't a separate loss; it is added to the stock's basis.",
+"Ignores the $400 premium, which raises the basis.",
+"",
+"That is just the premium; the gain is $70 - $64 = $6 per share."
+],
+"m": "Calls add the premium to basis; puts subtract it from proceeds.",
+"steps": [
+"Cost basis = 60 + 4 = $64 per share",
+"Gain = (70 - 64) x 100 = $600",
+"Held under one year after exercise: short-term"
+]
+},
+{
+"id": 9139,
+"ch": 9,
+"sec": "9.3.7",
+"fs": 2,
+"q": "An investor buys broad-based S&P 500 index (SPX) calls and closes them at a profit three months later. How is the gain generally taxed?",
+"o": [
+"Entirely as a short-term capital gain",
+"Entirely as a long-term capital gain",
+"As ordinary income, because index options aren't capital assets",
+"60% as long-term and 40% as short-term, regardless of holding period"
+],
+"a": 3,
+"e": "Broad-based index options receive 60/40 treatment: 60% of the gain is long-term and 40% short-term, no matter how long the position was held.",
+"k": "Broad-based index options and futures: 60% long-term / 40% short-term regardless of holding period.",
+"w": [
+"Would apply to equity options held a year or less, not broad-based index options.",
+"Only 60% is treated as long-term.",
+"Options are capital assets; gains are capital gains.",
+""
+],
+"m": "Broad-based index options = 60/40 tax treatment."
+},
+{
+"id": 9140,
+"ch": 10,
+"sec": "10.3",
+"fs": 3,
+"q": "A high-income investor sells gold bullion coins she held in a taxable account for four years, realizing a gain. Ignoring the net investment income tax, what is the MAXIMUM federal rate on the long-term gain?",
+"o": [
+"28%",
+"20%",
+"37%",
+"15%"
+],
+"a": 0,
+"e": "Precious metal coins and bullion are collectibles, and long-term gains on collectibles are taxed at a maximum 28%, not the usual 20% top capital gains rate.",
+"k": "Long-term gains on collectibles (precious metal coins, art) are capped at 28%.",
+"w": [
+"",
+"The top rate for most long-term gains, but not collectibles.",
+"The top ordinary income rate, which applies to short-term gains.",
+"A middle long-term rate; collectibles can be taxed higher."
+],
+"m": "Collectibles = 28% max long-term rate."
+},
+{
+"id": 9141,
+"ch": 10,
+"sec": "10.4",
+"fs": 3,
+"q": "A customer has held shares worth $40,000 for six years; her basis is $10,000. Instead of selling the shares and donating the cash to charity, she donates the shares directly. The main tax advantage is that she:",
+"o": [
+"May deduct only her $10,000 cost basis, but avoids capital gains tax",
+"May deduct the full $40,000 market value and never pays tax on the $30,000 gain",
+"Pays capital gains tax, but at the 0% rate because the transfer is a gift",
+"May deduct the market value and carry the $30,000 gain forward to offset future losses"
+],
+"a": 1,
+"e": "Gifting long-held appreciated stock to charity lets the donor deduct its fair market value and avoid tax on the built-in gain. Selling first would trigger tax on the $30,000 gain.",
+"k": "Donating appreciated long-term stock to charity: deduct fair market value, avoid the capital gain.",
+"w": [
+"The deduction is the fair market value, not the cost basis.",
+"",
+"The gain is never taxed to her; it isn't taxed at a special gift rate.",
+"Gains don't carry forward; only net capital losses do."
+]
+},
+{
+"id": 9142,
+"ch": 10,
+"sec": "10.4",
+"fs": 3,
+"q": "A nonresident alien opens a brokerage account with a US firm. Which of the following are generally TRUE?\nI. The customer completes Form W-8BEN rather than a W-9\nII. The firm must apply 24% backup withholding to all proceeds\nIII. US tax is withheld on dividends, at 30% or a lower treaty rate\nIV. US tax is generally not withheld on capital gains",
+"o": [
+"I and II only",
+"II and III only",
+"I, III and IV only",
+"I, II, III and IV"
+],
+"a": 2,
+"e": "Foreign investors certify their status on Form W-8BEN. US tax is withheld on dividends (30% or a treaty rate) but generally not on capital gains. Backup withholding is for US persons who fail to provide a TIN.",
+"k": "Foreign investor: W-8BEN; dividends withheld (30% or treaty); capital gains generally not withheld.",
+"w": [
+"Includes II; backup withholding applies to US persons missing a TIN.",
+"Omits I and IV and wrongly includes backup withholding.",
+"",
+"Includes II, which doesn't apply to a properly documented foreign investor."
+],
+"m": "W-9 = US person; W-8BEN = foreign person."
+},
+{
+"id": 9143,
+"ch": 10,
+"sec": "10.3",
+"fs": 3,
+"q": "An investor's father bought stock for $50,000. It was worth $35,000 on the date he died. The investor inherits it and sells it four months later for $38,000. What is the investor's tax result?",
+"o": [
+"$12,000 long-term capital loss",
+"$3,000 short-term capital gain",
+"$12,000 short-term capital loss",
+"$3,000 long-term capital gain"
+],
+"a": 3,
+"e": "Inherited securities take a basis equal to fair market value on the date of death, stepped up or down. The basis is $35,000, so selling at $38,000 is a $3,000 gain, and inherited property is automatically long-term.",
+"k": "Inherited basis = date-of-death value (up or down); holding period automatically long-term.",
+"w": [
+"Uses the father's $50,000 basis; inherited basis resets to $35,000.",
+"Inherited securities are always long-term, whatever the holding period.",
+"Wrong basis and wrong holding period.",
+""
+],
+"m": "Inheritance: step-up OR step-down to date-of-death value.",
+"steps": [
+"Basis = $35,000 value at death (stepped down)",
+"Gain = $38,000 - $35,000 = $3,000",
+"Inherited: automatically long-term"
+]
+},
+{
+"id": 9144,
+"ch": 10,
+"sec": "10.2",
+"fs": 3,
+"q": "An investor buys a corporate bond in the secondary market at 106 in a taxable account. Which statement about the $60 premium is TRUE?",
+"o": [
+"She may elect to amortize it each year, reducing her cost basis and her taxable interest",
+"She must amortize it, and the amortization can never reduce her taxable interest",
+"She may deduct the full premium as a capital loss in the year of purchase",
+"It is added to her interest income each year as phantom income"
+],
+"a": 0,
+"e": "For taxable bonds bought above par, amortizing the premium is an election: each year's amortization lowers the basis and offsets taxable interest. Mandatory, non-deductible amortization is the rule for municipal bonds.",
+"k": "Taxable bond premium: may elect to amortize (reduces basis and taxable interest). Muni premium: must amortize, not deductible.",
+"w": [
+"",
+"Describes municipal bond premium, not a taxable corporate bond.",
+"A premium is not deductible as a loss when the bond is bought.",
+"Phantom income comes from discount (OID) accretion, not premium."
+],
+"m": "Muni premium: must amortize. Taxable premium: may elect."
+},
+{
+"id": 9145,
+"ch": 14,
+"sec": "14.3",
+"fs": 3,
+"q": "A company's qualified plan requires it to contribute 8% of every eligible employee's salary each year, whether or not the company is profitable. Employees make no salary deferrals. This is a:",
+"o": [
+"Profit-sharing plan",
+"Money purchase plan",
+"SEP IRA",
+"Stock bonus plan"
+],
+"a": 1,
+"e": "A money purchase plan obligates the employer to contribute a fixed percentage of each employee's pay every year, regardless of profits.",
+"k": "Money purchase plan: mandatory fixed-percentage employer contribution every year, profit or not.",
+"w": [
+"Profit-sharing contributions are discretionary and can be skipped.",
+"",
+"SEP contributions are discretionary year to year.",
+"A stock bonus plan pays in employer stock and contributions are not a required fixed %."
+],
+"m": "Fixed and mandatory = money purchase; flexible = profit-sharing."
+},
+{
+"id": 9146,
+"ch": 14,
+"sec": "14.4",
+"fs": 3,
+"q": "A customer wants to make her IRA contribution for tax year 2026 as late as possible. What is her deadline?",
+"o": [
+"December 31, 2026",
+"April 15, 2027, or October 15, 2027 if she gets a filing extension",
+"April 15, 2027, with no extension",
+"Whenever she files her 2026 tax return"
+],
+"a": 2,
+"e": "IRA contributions for a tax year may be made up to the tax-filing deadline of the following year, April 15, and a filing extension does not extend the contribution deadline.",
+"k": "IRA contribution deadline: April 15 of the following year; extensions don't apply.",
+"w": [
+"Contributions may be made after year-end, up to the filing deadline.",
+"Filing extensions don't extend the IRA contribution deadline.",
+"",
+"The deadline is fixed at April 15, regardless of when she files."
+],
+"m": "No extensions for IRA contributions."
+},
+{
+"id": 9147,
+"ch": 14,
+"sec": "14.4",
+"fs": 3,
+"q": "A customer signs a note to borrow $20,000 from his traditional IRA to cover a business expense, promising to repay it with interest over three years. What is the consequence?",
+"o": [
+"It is allowed if the money is repaid within 60 days",
+"It is allowed up to the lesser of 50% of the balance or $50,000, like a 401(k) loan",
+"Only the $20,000 is taxed and penalized; the rest of the IRA is unaffected",
+"It is a prohibited transaction, so the account loses IRA status and is treated as fully distributed"
+],
+"a": 3,
+"e": "Borrowing from an IRA is a prohibited (self-dealing) transaction. It disqualifies the IRA, and the entire account is treated as distributed and taxed.",
+"k": "Prohibited IRA transactions (borrowing, self-dealing) disqualify the entire IRA.",
+"w": [
+"Confuses a loan with a 60-day rollover; IRAs can't make loans.",
+"Loan provisions exist in some 401(k) plans, never in IRAs.",
+"Borrowing disqualifies the whole IRA, not just the borrowed amount.",
+""
+],
+"m": "IRAs can't lend to their owners; 401(k)s may."
+},
+{
+"id": 9148,
+"ch": 14,
+"sec": "14.2",
+"fs": 3,
+"q": "A 45-year-old contributes $9,000 to his traditional IRA for 2026 and does not withdraw any of it before the filing deadline. What penalty applies?",
+"o": [
+"$90 each year until the excess is removed",
+"$540 one time",
+"$150 one time",
+"$90 one time only"
+],
+"a": 0,
+"e": "The 2026 limit for someone under 50 is $7,500, so $1,500 is an excess contribution. Excess contributions are penalized 6% per year ($90) for every year they stay in the account.",
+"k": "Excess IRA contribution penalty = 6% x excess amount, each year until corrected.",
+"w": [
+"",
+"Applies 6% to the whole $9,000 instead of the $1,500 excess.",
+"Uses the 10% early-withdrawal rate instead of the 6% excess rate.",
+"The 6% penalty recurs each year the excess remains."
+],
+"m": "6% excess penalty recurs annually.",
+"steps": [
+"2026 limit (under 50): $7,500",
+"Excess = $9,000 - $7,500 = $1,500",
+"Penalty = 6% x $1,500 = $90 per year"
+]
+},
+{
+"id": 9149,
+"ch": 14,
+"sec": "14.6",
+"fs": 2,
+"q": "A customer bought a non-qualified variable annuity with $80,000 of after-tax premiums and never withdrew anything. He dies during the accumulation phase when the contract is worth $130,000, and his daughter takes a lump sum. How is she taxed?",
+"o": [
+"No tax, because insurance death benefits are always income-tax-free",
+"$50,000 is taxed as ordinary income",
+"$50,000 is taxed as a long-term capital gain",
+"No tax, because the contract's basis steps up at the owner's death"
+],
+"a": 1,
+"e": "Annuity gains passed to a beneficiary are taxed as ordinary income; there is no step-up in basis. The $80,000 of premiums is a tax-free return of basis, and the $50,000 gain is ordinary income.",
+"k": "Annuity death benefit: gain over basis taxable to beneficiary as ordinary income; no step-up.",
+"w": [
+"Applies to life insurance death benefits, not annuity gains.",
+"",
+"Annuity earnings are always ordinary income, never capital gains.",
+"Step-up applies to inherited securities, not annuities."
+],
+"m": "Annuities: no step-up, no capital gains, ever.",
+"steps": [
+"Value at death $130,000 - basis $80,000 = $50,000 gain",
+"Taxed as ordinary income to the beneficiary"
+]
+},
+{
+"id": 9150,
+"ch": 14,
+"sec": "14.7",
+"fs": 2,
+"q": "A 529 savings plan has been open for 17 years, and the beneficiary finished school with money left over. Which option lets the leftover funds avoid tax and penalty without using them for education?",
+"o": [
+"Roll them into the account owner's traditional IRA with no limit",
+"Roll them into the beneficiary's traditional IRA, up to $19,000 a year",
+"Roll them into the beneficiary's Roth IRA, up to a $35,000 lifetime limit",
+"Withdraw them for any purpose once the beneficiary turns 30"
+],
+"a": 2,
+"e": "Unused 529 money in an account open at least 15 years can be rolled to the beneficiary's Roth IRA, up to $35,000 over a lifetime. Changing the beneficiary to another family member is the other tax-free route.",
+"k": "529 leftover: roll to beneficiary's Roth IRA (account 15+ years, $35,000 lifetime) or change beneficiary within family.",
+"w": [
+"No rule permits rolling a 529 into the owner's IRA.",
+"The rollover goes to a Roth IRA; $19,000 is the gift exclusion.",
+"",
+"Age 30 is the Coverdell deadline; non-qualified 529 earnings are taxed + 10%."
+],
+"m": "529 to Roth: 15-year account, $35,000 lifetime."
+},
+{
+"id": 9151,
+"ch": 11,
+"sec": "11.6",
+"fs": 1,
+"q": "While its firm is a syndicate member distributing a new issue of XYZ stock, the firm's proprietary trading desk wants to buy XYZ in the open market for its own account. Which SEC regulation generally prohibits these purchases until the distribution is complete?",
+"o": [
+"Regulation SHO",
+"Regulation NMS",
+"Regulation M",
+"Regulation FD"
+],
+"a": 2,
+"e": "Regulation M prohibits issuers, underwriters and their affiliated purchasers from bidding for or buying a security during its distribution (the restricted period) to prevent manipulation. The only exception is a disclosed stabilizing bid at or below the offering price.",
+"k": "Reg M: no bids or purchases by underwriters during a distribution, except a disclosed stabilizing bid.",
+"w": [
+"Reg SHO governs short sales: order marking, locates and the Rule 201 circuit breaker.",
+"Reg NMS covers order protection and the NBBO framework, not underwriters' trading.",
+"",
+"Reg FD governs issuers' selective disclosure of material information to analysts."
+],
+"m": "Reg M = no Manipulation during distributions."
+},
+{
+"id": 9152,
+"ch": 11,
+"sec": "11.4.4",
+"fs": 1,
+"q": "A US manufacturer sells $300 million of newly issued bonds only to investors in Europe and Asia, and no offers are made to US persons. Which provision lets the offering proceed without SEC registration?",
+"o": [
+"Regulation S",
+"Rule 144A",
+"Regulation A, Tier 2",
+"Rule 147A"
+],
+"a": 0,
+"e": "Regulation S exempts offerings made outside the United States to non-US persons from Securities Act registration. The anti-fraud rules still apply.",
+"k": "Reg S: offerings made outside the US to non-US persons are exempt from 1933 Act registration.",
+"w": [
+"",
+"144A covers resales of restricted securities to QIBs, not offshore offerings.",
+"Reg A Tier 2 is capped at $75 million in 12 months and uses an offering circular.",
+"Rule 147A is the intrastate exemption: sales within one state only."
+],
+"m": "Reg S = Sold offshore."
+},
+{
+"id": 9153,
+"ch": 11,
+"sec": "11.4.2",
+"fs": 1,
+"q": "A company organized and doing business entirely in Texas raises money only from Texas residents, relying on the intrastate exemption so it does not register with the SEC. How will the offering most likely be registered at the state level?",
+"o": [
+"Notice filing",
+"Coordination",
+"No state filing, because the offering is exempt",
+"Qualification"
+],
+"a": 3,
+"e": "Qualification is full state review, used when an offering is not registered with the SEC, as with an intrastate offering. Rule 147 relieves only the federal requirement; the state's blue-sky law still applies.",
+"k": "Blue-sky: coordination (alongside SEC filing), qualification (no SEC registration), notice filing (federal covered).",
+"w": [
+"Notice filing is for federal covered securities, such as exchange-listed stocks and mutual funds.",
+"Coordination piggybacks on an SEC registration, which this offering does not have.",
+"Rule 147 exempts the offering from SEC registration only; state blue-sky law still applies.",
+""
+],
+"m": "Intrastate offering means state qualification."
+},
+{
+"id": 9154,
+"ch": 11,
+"sec": "11.6",
+"fs": 1,
+"q": "Before filing a registration statement, an emerging growth company (EGC) holds confidential meetings with several qualified institutional buyers to gauge their interest in a possible IPO. Which statement is correct?",
+"o": [
+"It is prohibited gun-jumping, because no offers of any kind may be made before filing",
+"It is permitted, because the JOBS Act lets EGCs test the waters with QIBs and institutional investors",
+"It is permitted only after the SEC declares the registration statement effective",
+"It is permitted only if the company has more than $1.235 billion in annual revenue"
+],
+"a": 1,
+"e": "Under the JOBS Act, emerging growth companies (revenue under $1.235 billion) may test the waters with QIBs and institutional investors before filing. Soliciting retail customers before filing would still be gun-jumping.",
+"k": "EGCs (revenue < $1.235 billion) may test the waters with QIBs and institutions before filing.",
+"w": [
+"The pre-filing ban has a JOBS Act carve-out for EGCs meeting QIBs and institutions.",
+"",
+"Testing the waters happens before sales; after effectiveness, actual sales may be made.",
+"EGC status requires revenue below $1.235 billion, not above it."
+],
+"m": "Testing the waters: EGCs, with QIBs and institutions."
+},
+{
+"id": 9155,
+"ch": 12,
+"sec": "12.2",
+"fs": 1,
+"q": "Which entity nets its members' securities trades and guarantees their completion, so that a broker-dealer is protected if the firm on the other side of a trade fails before settlement?",
+"o": [
+"Depository Trust Company (DTC)",
+"Options Clearing Corporation (OCC)",
+"National Securities Clearing Corporation (NSCC)",
+"Securities Investor Protection Corporation (SIPC)"
+],
+"a": 2,
+"e": "NSCC nets and guarantees trades between its members. DTC, its sister company within DTCC, holds the securities in book-entry form; OCC plays the clearing role for listed options.",
+"k": "NSCC nets/guarantees trades; DTC holds securities in book entry; together = DTCC. OCC clears options.",
+"w": [
+"DTC is the depository that holds securities in book-entry form; it doesn't net trades.",
+"OCC issues, clears and guarantees listed options, not stock trades.",
+"",
+"SIPC protects customers when a broker-dealer fails; it doesn't clear trades."
+],
+"m": "NSCC clears; DTC holds."
+},
+{
+"id": 9156,
+"ch": 15,
+"sec": "15.1",
+"fs": 1,
+"q": "Which part of FINRA's rulebook sets the standard settlement, delivery and ex-dividend date conventions for trades between member firms?",
+"o": [
+"The Uniform Practice Code",
+"The Code of Procedure",
+"The Code of Arbitration Procedure",
+"The Conduct Rules"
+],
+"a": 0,
+"e": "The Uniform Practice Code standardizes the mechanics of member-to-member transactions, such as settlement dates, good delivery and ex-dates. The Code of Procedure covers discipline, and the Code of Arbitration Procedure covers disputes.",
+"k": "Uniform Practice Code: settlement, deliveries and ex-dates between FINRA members.",
+"w": [
+"",
+"The Code of Procedure governs how FINRA handles disciplinary cases.",
+"That code resolves customer and industry disputes; it doesn't set settlement conventions.",
+"Conduct Rules govern business practices such as suitability and communications."
+],
+"m": "UPC = member-to-member trade mechanics."
+},
+{
+"id": 9157,
+"ch": 12,
+"sec": "12.6.5",
+"fs": 3,
+"q": "A customer bought 300 shares of DEF at $40, and DEF now trades at $46. She wants to sell automatically if DEF falls to $44 to protect most of her gain, and also to sell if it rises to $52. Which pair of orders accomplishes this?",
+"o": [
+"Sell limit at 44 and sell stop at 52",
+"Buy stop at 44 and sell limit at 52",
+"Sell stop at 44 and buy limit at 52",
+"Sell stop at 44 and sell limit at 52"
+],
+"a": 3,
+"e": "Sell stops go below the market to protect a long position, and sell limits go above the market to sell at a target price or better.",
+"k": "BLiSS: buy limits and sell stops go below the market; sell limits and buy stops go above.",
+"w": [
+"Reversed: a sell limit at 44 would fill at once with the stock at 46.",
+"A buy stop would add shares; she wants to sell if the price falls.",
+"A buy limit would purchase more shares; she wants to sell at 52.",
+""
+],
+"m": "Protect a long: sell stop below. Take profit: sell limit above."
+},
+{
+"id": 9158,
+"ch": 12,
+"sec": "12.6.6",
+"fs": 3,
+"q": "XYZ trades at $50 and goes ex-dividend for a $0.50 dividend tomorrow. Which of the following open GTC orders will NOT be reduced by the dividend on the ex-date?",
+"o": [
+"Buy limit at 47",
+"Buy stop at 54",
+"Sell stop at 45",
+"Sell stop-limit at 46 stop, 45 limit"
+],
+"a": 1,
+"e": "Only open orders placed below the market (buy limits and sell stops) are reduced by the dividend on the ex-date, unless marked DNR. Orders above the market, such as buy stops and sell limits, are not adjusted.",
+"k": "On the ex-date, open orders below the market are reduced by the dividend unless marked DNR.",
+"w": [
+"A buy limit is below the market, so it is reduced to 46.50.",
+"",
+"A sell stop is below the market, so it is reduced to 44.50.",
+"A sell stop-limit is below the market, so it is reduced too."
+],
+"m": "Below the market gets reduced; above stays put."
+},
+{
+"id": 9159,
+"ch": 12,
+"sec": "12.6.7",
+"fs": 3,
+"q": "A rep mistakenly buys 500 shares of ABC for a customer who asked to buy 500 shares of ABD. By the time the error is caught, ABC has dropped and the position shows a loss. How should the error be handled?",
+"o": [
+"Move the trade to the firm's error account with principal approval and fill the customer's actual order",
+"Have the rep move the ABC shares into his own account and absorb the loss",
+"Leave the ABC shares in the customer's account and credit her the loss next month",
+"Ask the customer to keep the ABC shares, since she can sell them later at no commission"
+],
+"a": 0,
+"e": "Execution errors are corrected through the firm's error account with principal approval, and the customer's intended order is executed. Reps may not absorb errors personally or guarantee customers against loss.",
+"k": "Trade errors go to the firm's error account with principal approval; never the rep's own account.",
+"w": [
+"",
+"Reps may not take errors into personal accounts or pay customers out of pocket.",
+"The customer never ordered ABC; the error must be corrected, not left in place.",
+"Pressuring her to keep shares she never ordered is effectively unauthorized trading."
+],
+"m": "Errors: firm error account plus principal approval."
+},
+{
+"id": 9160,
+"ch": 13,
+"sec": "13.4.4",
+"fs": 3,
+"q": "A rise in market value created $3,000 of SMA in a customer's margin account. The market then declines, reducing equity, but the account stays above the maintenance requirement. What happens to the SMA?",
+"o": [
+"It is eliminated, because the account's equity has declined",
+"It is reduced dollar for dollar with the decline in market value",
+"It remains at $3,000 and may be used if doing so won't violate maintenance",
+"It converts into a Reg T call that must be met by S+2"
+],
+"a": 2,
+"e": "Once created, SMA acts as a line of credit that a later market decline does not reduce. It can be withdrawn or used to buy securities as long as the account would not fall below maintenance.",
+"k": "SMA, once created, survives market declines; buying power = 2 × SMA.",
+"w": [
+"SMA is not erased when the market falls; it remains credited.",
+"A market decline reduces equity, not the SMA balance.",
+"",
+"Price declines never create Reg T calls; Reg T applies to new purchases."
+],
+"m": "SMA is sticky: market drops don't shrink it."
+},
+{
+"id": 9161,
+"ch": 13,
+"sec": "13.4.5",
+"fs": 3,
+"q": "A customer sells short 1,000 shares of a stock at $4 per share in a margin account. What is the FINRA minimum maintenance requirement on this position?",
+"o": [
+"$1,000",
+"$1,200",
+"$2,500",
+"$4,000"
+],
+"a": 3,
+"e": "For short positions in stocks under $5, maintenance is the greater of $2.50 per share or 100% of market value. $2.50 × 1,000 = $2,500 versus 100% × $4,000 = $4,000, so $4,000 applies.",
+"k": "Short stock under $5: maintenance = greater of $2.50/share or 100% of market value.",
+"w": [
+"That is 25% of $4,000, the long-account minimum, not the short requirement.",
+"That is 30% of $4,000; the standard 30% doesn't apply to shorts under $5.",
+"$2.50 per share applies only if it exceeds 100% of market value.",
+""
+],
+"m": "Low-priced shorts: $2.50/share or 100%, whichever is greater.",
+"steps": [
+"Market value = 1,000 × $4 = $4,000",
+"$2.50 × 1,000 shares = $2,500",
+"100% × $4,000 = $4,000",
+"Greater of the two = $4,000"
+]
+},
+{
+"id": 9162,
+"ch": 13,
+"sec": "13.4.3",
+"fs": 3,
+"q": "A customer buys $20,000 of stock in a margin account but fails to pay the $10,000 Reg T call by the deadline, and the firm does not request an extension. What happens?",
+"o": [
+"The firm lends the full purchase price and charges interest on $20,000",
+"The firm sells out the position and freezes the account for 90 days",
+"The firm must hold the position until the customer pays, however long it takes",
+"FINRA automatically grants the customer a 30-day extension"
+],
+"a": 1,
+"e": "A Reg T call must be met by S+2. If it isn't and no extension is obtained from FINRA, the firm liquidates the position and the account is frozen for 90 days.",
+"k": "Unmet Reg T call by S+2 → sell-out and 90-day freeze, unless FINRA grants an extension.",
+"w": [
+"Reg T caps the loan at 50%; the firm can't simply lend the rest.",
+"",
+"Reg T calls have a firm S+2 deadline; the firm doesn't wait indefinitely.",
+"Extensions are requested by the firm for exceptional cases; none are automatic."
+],
+"m": "Reg T deadline is S+2."
+},
+{
+"id": 9163,
+"ch": 13,
+"sec": "13.3.3",
+"fs": 3,
+"q": "A customer gave his daughter a standard (non-durable) full power of attorney over his brokerage account. He later suffers a stroke and is declared mentally incapacitated, though he is still alive. Which statement is correct?",
+"o": [
+"The daughter's authority continues until the customer dies",
+"The daughter may still trade but may no longer withdraw assets",
+"The POA has ended, so a guardian or other legal authority is now needed",
+"The rep may exercise discretion until a new POA is signed"
+],
+"a": 2,
+"e": "A non-durable power of attorney terminates when the customer becomes incapacitated; only a durable POA survives incapacity. Every POA ends at the customer's death.",
+"k": "Non-durable POA ends at incapacity; durable survives incapacity; all POAs end at death.",
+"w": [
+"That describes a durable POA; a non-durable POA ends at incapacity.",
+"Incapacity ends the POA entirely; it doesn't downgrade it to limited authority.",
+"",
+"The rep has no written discretionary authority from the customer."
+],
+"m": "Durable survives incapacity; death ends every POA."
+},
+{
+"id": 9164,
+"ch": 13,
+"sec": "13.6.1",
+"fs": 3,
+"q": "A broker-dealer fails. A customer's only account there is a margin account holding $640,000 of securities with a $190,000 debit balance and no cash. How much of the customer's claim does SIPC cover?",
+"o": [
+"$450,000",
+"$500,000",
+"$640,000",
+"$250,000"
+],
+"a": 0,
+"e": "A margin account's SIPC claim is measured by its equity: $640,000 − $190,000 = $450,000. That is under the $500,000 limit, so it is fully covered.",
+"k": "SIPC margin claim = market value − debit balance; limit $500,000 per customer ($250,000 cash).",
+"w": [
+"",
+"The $500,000 cap matters only if the claim exceeds it; the claim is $450,000.",
+"Ignores the $190,000 the customer owes the firm on the margin loan.",
+"The $250,000 sub-limit applies to cash claims; this account holds securities."
+],
+"m": "Margin accounts: SIPC covers the equity.",
+"steps": [
+"Equity = $640,000 − $190,000 = $450,000",
+"$450,000 is below the $500,000 limit",
+"Covered: $450,000"
+]
+},
+{
+"id": 9165,
+"ch": 13,
+"sec": "13.2.3",
+"fs": 3,
+"q": "After being routed through a chain of shell-company accounts, illicit funds are used to buy a luxury apartment and a stake in a legitimate business, so the money now appears to have a lawful source. Which stage of money laundering do these purchases represent?",
+"o": [
+"Placement",
+"Layering",
+"Structuring",
+"Integration"
+],
+"a": 3,
+"e": "Integration is the final stage, in which laundered funds re-enter the economy through apparently legitimate investments. Placement brings the cash in, and layering hides the trail.",
+"k": "Money laundering stages: placement (enter) → layering (hide) → integration (return looking legitimate).",
+"w": [
+"Placement is the first step: getting illicit cash into the financial system.",
+"The shell-company transfers were layering; using the cleaned funds is the next stage.",
+"Structuring is splitting cash deposits below $10,000; it isn't one of the three stages.",
+""
+],
+"m": "Place, layer, integrate."
+},
+{
+"id": 9166,
+"ch": 15,
+"sec": "15.2.1",
+"fs": 3,
+"q": "A trader has written a large number of uncovered calls on QRS with a $30 strike. With expiration near and QRS at $29.90, he sells heavily to keep the stock from rising above $30 so the calls expire worthless. This practice is called:",
+"o": [
+"Pegging",
+"Capping",
+"Spoofing",
+"Front-running"
+],
+"a": 1,
+"e": "Capping is trading to hold a stock's price down, often around option expiration so that written calls expire worthless. Pegging is the reverse: trading to keep a price up.",
+"k": "Capping holds a price down; pegging holds it up. Both are manipulation.",
+"w": [
+"Pegging holds a price up, the opposite direction.",
+"",
+"Spoofing uses orders never meant to execute; these sales are real.",
+"Front-running is trading ahead of a known customer order or research report."
+],
+"m": "Cap = ceiling; peg = prop up."
+},
+{
+"id": 9167,
+"ch": 15,
+"sec": "15.3.1",
+"fs": 3,
+"q": "A broker-dealer discovers that a hacker gained access to customers' sensitive personal information. Under amended Regulation S-P, the firm must generally notify affected customers within:",
+"o": [
+"30 days",
+"2 business days",
+"15 business days",
+"90 days"
+],
+"a": 0,
+"e": "Amended Regulation S-P requires firms to notify affected customers within 30 days of becoming aware that their sensitive information was accessed without authorization, as part of a written incident-response program.",
+"k": "Reg S-P: privacy notice at opening and annually; opt-out for nonaffiliates; breach notice within 30 days.",
+"w": [
+"",
+"2 business days is the notice deadline after a Rule 2165 temporary hold.",
+"15 business days is the initial temporary hold period for suspected exploitation.",
+"90 days is the account freeze for freeriding or unmet calls, not a breach deadline."
+]
+},
+{
+"id": 9168,
+"ch": 13,
+"sec": "13.4.2",
+"fs": 3,
+"q": "Which of the following are REQUIRED when a customer opens a margin account?\nI. Signing the credit agreement\nII. Signing the hypothecation agreement\nIII. Signing the loan consent form\nIV. Receiving the margin risk disclosure statement",
+"o": [
+"I and II only",
+"I, II and III",
+"II, III and IV",
+"I, II and IV"
+],
+"a": 3,
+"e": "The credit and hypothecation agreements must be signed, and the margin risk disclosure must be delivered at or before opening (and annually). The loan consent, which lets the firm lend the customer's securities for short sales, is optional.",
+"k": "Margin account: credit + hypothecation agreements required; loan consent optional; risk disclosure at opening and annually.",
+"w": [
+"Omits the margin risk disclosure, which must be delivered at or before opening.",
+"The loan consent form is optional; the customer may decline to sign it.",
+"Omits the credit agreement, which sets the loan's interest terms.",
+""
+],
+"m": "Loan consent is the only optional piece."
+},
+{
+"id": 9169,
+"ch": 15,
+"sec": "15.4.6",
+"fs": 4,
+"q": "Under FINRA Rule 3110, which of the following statements are TRUE?\nI. Each office of supervisory jurisdiction (OSJ) must be inspected at least annually\nII. A non-supervisory branch office must be inspected at least every three years\nIII. The firm must hold an annual compliance meeting with its registered persons\nIV. The annual compliance meeting must be held in person",
+"o": [
+"I and II only",
+"I, II and III",
+"II, III and IV",
+"I, III and IV"
+],
+"a": 1,
+"e": "OSJs are inspected at least annually and non-supervisory branches at least every three years. The annual compliance meeting is required, but it may be held virtually.",
+"k": "Rule 3110: OSJs inspected annually; non-supervisory branches every 3 years; annual compliance meeting (virtual OK).",
+"w": [
+"Omits III; the annual compliance meeting is required.",
+"",
+"Omits I and includes IV; the meeting may be virtual.",
+"Omits II and includes IV, which is false."
+],
+"m": "OSJ yearly, branch every 3 years; meeting can be virtual."
+},
+{
+"id": 9170,
+"ch": 15,
+"sec": "15.4.5",
+"fs": 4,
+"q": "When completing Form U4 for a newly hired representative, the firm must report the applicant's employment history and residential history covering, respectively, the past:",
+"o": [
+"5 years; 10 years",
+"10 years; 5 years",
+"10 years; 10 years",
+"3 years; 5 years"
+],
+"a": 1,
+"e": "Form U4 requires 10 years of employment history and 5 years of residential history, along with criminal, regulatory, financial and complaint disclosures.",
+"k": "Form U4: 10 years of employment, 5 years of residences; amend within 30 days of changes.",
+"w": [
+"Reversed: employment goes back 10 years and residences 5.",
+"",
+"Residential history covers only the past 5 years.",
+"Too short; U4 employment history covers 10 years."
+],
+"m": "U4: 10 years of jobs, 5 years of addresses."
+},
+{
+"id": 9171,
+"ch": 15,
+"sec": "15.4.5",
+"fs": 4,
+"q": "A registered rep leaves the industry to care for a family member. She enrolls right away in FINRA's Maintaining Qualifications Program (MQP) and completes the required CE each year. For up to how long can she preserve her exam qualifications?",
+"o": [
+"2 years",
+"4 years",
+"5 years",
+"10 years"
+],
+"a": 2,
+"e": "A person who completes annual CE through the MQP while unregistered can keep exam qualifications for up to 5 years. Without the MQP, qualifications lapse after 2 years.",
+"k": "Qualifications lapse 2 years after leaving; the MQP extends this to up to 5 years with annual CE.",
+"w": [
+"2 years is when qualifications lapse without the MQP.",
+"4 years is how long a passed SIE remains valid.",
+"",
+"10 years is the statutory disqualification look-back period."
+],
+"m": "2 years out = lapse; MQP stretches it to 5."
+},
+{
+"id": 9172,
+"ch": 15,
+"sec": "15.4.3",
+"fs": 4,
+"q": "A rep gives an unscripted talk on retirement investing at a public library seminar and hands a printed brochure to the 60 attendees. Under FINRA Rule 2210, which statement is correct?",
+"o": [
+"The brochure is a retail communication needing principal approval; the talk is a supervised public appearance",
+"Both the talk and the brochure must be filed with FINRA 10 business days before the seminar",
+"Neither needs any review, because the seminar is free and open to the public",
+"The brochure is correspondence, because it is handed out in person"
+],
+"a": 0,
+"e": "Unscripted public appearances need no pre-approval but are subject to supervision and content standards. Written materials given to more than 25 retail investors are retail communications requiring prior principal approval.",
+"k": "Public appearances: supervised, no pre-approval unless scripted; seminar handouts are retail communications.",
+"w": [
+"",
+"Pre-use filing applies to new firms' retail communications, not this seminar.",
+"Free events still fall under supervision and content standards.",
+"Correspondence is limited to 25 or fewer retail investors; there are 60."
+],
+"m": "Talk = public appearance; handout = retail communication."
+},
+{
+"id": 9173,
+"ch": 15,
+"sec": "15.4.7",
+"fs": 4,
+"q": "A customer closes her account in March 2026. Under the Bank Secrecy Act, until when must the firm keep the records it used to verify her identity under its Customer Identification Program?",
+"o": [
+"March 2029",
+"March 2030",
+"March 2032",
+"March 2031"
+],
+"a": 3,
+"e": "AML/CIP identity-verification records must be kept for 5 years after the account is closed: March 2026 + 5 years = March 2031.",
+"k": "CIP identity-verification records: kept 5 years after the account closes.",
+"w": [
+"3 years is the period for confirmations, order tickets and communications.",
+"4 years is the retention period for customer complaints.",
+"6 years after closing applies to the new account form and account records.",
+""
+],
+"m": "AML/CIP and do-not-call records: 5 years.",
+"steps": [
+"Account closed March 2026",
+"CIP retention = 5 years after closing",
+"March 2026 + 5 = March 2031"
+]
+},
+{
+"id": 9174,
+"ch": 15,
+"sec": "15.4.3",
+"fs": 4,
+"q": "A broker-dealer prepares a retail brochure explaining specific options strategies, including covered call writing and buying protective puts. Which requirement applies?",
+"o": [
+"It may be distributed without approval because listed options are standardized",
+"It must be approved by a Registered Options Principal and be preceded or accompanied by the ODD",
+"It needs only to be filed with the OCC before it is used",
+"It must show the projected return of each strategy"
+],
+"a": 1,
+"e": "Options communications that go beyond general descriptions must be preceded or accompanied by the Options Disclosure Document and must be approved by a Registered Options Principal.",
+"k": "Options retail communications: ROP approval, and the ODD must precede or accompany them.",
+"w": [
+"Standardization doesn't exempt options material from principal approval.",
+"",
+"Communications are filed with FINRA; the OCC clears options, it doesn't review ads.",
+"Projections of performance are prohibited in communications."
+],
+"m": "Options sales material: ROP plus ODD."
+},
+{
+"id": 9175,
+"ch": 15,
+"sec": "15.4.5",
+"fs": 4,
+"q": "A representative registered through the SIE and the Series 6 may sell all of the following EXCEPT:",
+"o": [
+"An individual corporate bond",
+"Open-end mutual fund shares",
+"A variable annuity",
+"Units of a unit investment trust"
+],
+"a": 0,
+"e": "The Series 6 covers investment company products and variable contracts (mutual funds, UITs, variable annuities and life). Individual stocks and bonds require a general securities registration such as the Series 7.",
+"k": "Series 6: funds, UITs, variable contracts only; individual stocks and bonds need the Series 7.",
+"w": [
+"",
+"Mutual funds are the core of the Series 6.",
+"Variable contracts are covered by the Series 6.",
+"UITs are investment company products within the Series 6."
+],
+"m": "Series 6 = packaged products only."
 }
 ]
