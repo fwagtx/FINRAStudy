@@ -31,21 +31,21 @@
 
 - **Churning** — excessive trading measured by the rep's commissions vs. the customer's profile.
 - **Unregistered persons** — can't be paid commissions (2040), solicit customers or take orders.
-- **Signatures of convenience** — never sign or alter a customer's documents; always answer regulators' requests fully.
+- **Signatures of convenience** — never sign or alter customer documents; answer regulators fully.
 - **Guarantee against loss** — always prohibited.
 - **Sharing in an account** — firm + customer written approval; proportional to the rep's investment (family exempt from proportionality).
 - **Borrowing/lending** — only if firm procedures allow and the customer is family, a lender, a same-firm rep, or an outside personal/business relationship.
 
 ### Insider trading
 - **MNPI** — material + non-public; tipper liable even without trading; tippees down the chain liable.
-- **Penalties** — civil up to 3× profit gained/loss avoided; criminal up to 20 years and $5 million ($25 million firms).
+- **Penalties** — civil up to 3× profit gained or loss avoided; criminal up to 20 years and $5M ($25M firms).
 - **Not insider trading** — public info, rumors, mosaic analysis, 10b5-1 plans.
 - **Firm duties** — information barriers, watch/restricted lists.
 
 ### Seniors and privacy
 - **Specified adult** — 65+, or 18+ with an impairment.
 - **Temporary hold** — on disbursements if exploitation is suspected: 15 business days + 10 (+30 more if reported to a state agency or court); notify trusted contact within 2 business days.
-- **Reg S-P** — protects nonpublic personal information: privacy notice at opening and annually (unless exempt); customers may **opt out** of sharing with non-affiliates; written safeguards and breach notice to affected customers within 30 days.
+- **Reg S-P** — protects nonpublic personal information: privacy notice at opening (and annually unless exempt); customers may **opt out** of sharing with non-affiliates; written safeguards; breach notice to customers within 30 days.
 
 ### Rep rules
 | Situation | Requirement |
@@ -59,7 +59,7 @@
 - **Political contributions (G-37)** — over $250 per election to an official the rep can vote for → 2-year ban on that issuer's muni business.
 - **Reg BI** — covers recommendations (including rollovers and account types) to retail customers, not unsolicited trades or institutions; four obligations; no sales contests on specific securities.
 - **Form CRS** — short relationship summary given by the earliest of recommendation, order or account opening.
-- **KYC (2090) / suitability (2111)** — know essential facts of every customer; recommendations must fit the profile (reasonable-basis, customer-specific, quantitative).
+- **KYC (2090) / suitability (2111)** — know every customer's essential facts; recommendations must fit the profile.
 
 ### Communications (Rule 2210)
 | Type | Audience | Approval |
@@ -87,7 +87,7 @@
 | Gift limit | $300/person/year |
 | Correspondence vs. retail | 25 retail investors / 30 days |
 | New-firm filing | 10 business days before use (1st year) |
-| Fund/VA/options filing | Within 10 business days of use |
+| Fund/VA/DPP filing | Within 10 business days after use |
 | Cold-call window | 8 a.m.–9 p.m. |
 | National DNC registry check | Every 31 days |
 | Senior hold | 15 + 10 business days (+30) |
@@ -105,7 +105,6 @@
 
 ## Exam traps
 
-- **Trap:** The MSRB fines dealers that break its rules → **Truth:** FINRA, the SEC or bank regulators enforce MSRB rules.
 - **Trap:** A tipper who didn't trade is off the hook → **Truth:** passing MNPI is itself a violation.
 - **Trap:** A paid weekend job needs firm approval → **Truth:** OBAs need prior written notice; the firm may then restrict them.
 - **Trap:** An email to 20 retail customers needs principal pre-approval → **Truth:** that's correspondence — review only.

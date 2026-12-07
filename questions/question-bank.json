@@ -22229,30 +22229,29 @@
 {
 "id": 11305,
 "ch": 13,
-"sec": "13.4.3",
+"sec": "13.4.2",
 "fs": 3,
 "ess": 13,
-"q": "A customer buys $16,000 of stock in a margin account and receives the Reg T call. He wants to meet the entire call by depositing fully paid marginable stock instead of cash. What value of stock must he deposit?",
+"q": "A customer buys $16,000 of stock in a new margin account. Under Regulation T, how much must the customer deposit?",
 "o": [
+"$2,000",
 "$8,000",
 "$16,000",
-"$4,000",
-"$10,667"
+"$4,000"
 ],
 "a": 1,
-"e": "The Reg T call is 50% of $16,000, or $8,000. Deposited securities have loan value of only 50%, so he must deposit twice the call: $16,000.",
-"k": "Meet a Reg T call with securities worth 2 × the call.",
+"e": "Reg T requires 50% of the purchase price: 50% × $16,000 = $8,000. The $2,000 FINRA minimum doesn't apply here because the Reg T amount is larger.",
+"k": "Reg T initial requirement = 50% of purchase (but at least the $2,000 FINRA minimum).",
 "w": [
-"That equals the call, but securities only count at 50% of their value.",
+"$2,000 is FINRA's minimum equity, which only controls on small purchases.",
 "",
-"Half the call; the multiplier goes the other way.",
-"Uses the 1.33× maintenance multiplier, which applies to maintenance calls, not Reg T calls."
+"That's paying in full, as in a cash account.",
+"25% is the FINRA maintenance level, not the initial Reg T requirement."
 ],
-"m": "Securities for a Reg T call: double it.",
+"m": "Reg T = half.",
 "steps": [
-"Reg T call = 50% × $16,000 = $8,000",
-"Securities count at 50%",
-"$8,000 × 2 = $16,000"
+"Reg T = 50%",
+"50% × $16,000 = $8,000"
 ]
 },
 {

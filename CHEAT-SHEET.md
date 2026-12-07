@@ -59,7 +59,7 @@ Call Up / Put Down. Even split â†’ more contracts, lower strike. Uneven split â†
 
 ## Margin
 
-Reg T **50%** (Fed). FINRA: min deposit **$2,000**; maintenance **25% long / 30% short**. Pattern day trader **$25,000**. Mutual funds/IPOs not marginable for **30 days**. No margin: custodial, IRA, most trusts.
+Reg T **50%** (Fed). FINRA: min deposit **$2,000**; maintenance **25% long / 30% short**. Mutual funds/IPOs not marginable for **30 days**. No margin: custodial, IRA, most trusts.
 
 ## Mutual funds
 

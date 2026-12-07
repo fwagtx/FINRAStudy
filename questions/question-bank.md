@@ -1064,36 +1064,41 @@ IV. Foreign tax withheld on dividends can often be claimed as a foreign tax cred
 
 </details>
 
-**Q10110** (§1.5 · FINRA section 2) — A company has net income of $12 million, pays $2 million in preferred dividends, and has 5 million common shares outstanding. The stock trades at $30. What is its P/E ratio?
+**Q10110** (§1.3 · FINRA section 2) — An officer of a listed company wants to sell some of her company shares, which she bought on the open market. The company has 20 million shares outstanding, and average weekly trading volume over the past 4 weeks was 150,000 shares. Under Rule 144, the most she can sell in a 90-day period is:
 
-- A. 12.5
-- B. 2
-- C. 15
-- D. 6
+- A. 150,000 shares
+- B. 5,000 shares
+- C. 200,000 shares
+- D. 1,000,000 shares
 
 <details><summary>Answer</summary>
 
-**C.** EPS = ($12M − $2M) ÷ 5M = $2.00. P/E = $30 ÷ $2.00 = 15.
+**C.** An officer is an affiliate, so her shares are control stock. Rule 144 limits sales every 90 days to the greater of 1% of outstanding shares (200,000) or the 4-week average weekly volume (150,000). The greater is 200,000.
 
-1. EPS = ($12M − $2M) ÷ 5M = $2.00
-2. P/E = $30 ÷ $2.00 = 15
+1. 1% × 20,000,000 = 200,000
+2. 4-week avg = 150,000
+3. Greater = 200,000
 
-*Remember:* EPS = (Net income − preferred dividends) ÷ common shares; P/E = price ÷ EPS.
+*Remember:* Rule 144 volume: greater of 1% of outstanding or 4-week avg weekly volume, per 90 days.
 
 </details>
 
-**Q10111** (§1.5 · FINRA section 2) — Which of the following would a technical analyst rely on most?
+**Q10111** (§1.3 · FINRA section 2) — An investor owns 100 shares with a cost basis of $40 per share. The company pays a 25% stock dividend. What is the tax result?
 
-- A. The company's current ratio
-- B. The quality of management and competitive position
-- C. Earnings per share trends from the income statement
-- D. Support and resistance levels on a price chart
+- A. $1,000 of ordinary income is taxable now
+- B. 25 new shares at a $0 basis, taxable on sale
+- C. A $1,000 long-term capital gain this year
+- D. No tax now; 125 shares with a $32 per-share basis
 
 <details><summary>Answer</summary>
 
-**D.** Technical analysts study price and volume patterns such as support, resistance and moving averages. Financial ratios, earnings and management are fundamental analysis.
+**D.** A stock dividend isn't taxed when received. Total basis ($4,000) stays the same and is spread over more shares: $4,000 ÷ 125 = $32 per share.
 
-*Remember:* Technical = charts (price, volume); fundamental = financial statements and business.
+1. Total basis = 100 × $40 = $4,000
+2. Shares = 100 × 1.25 = 125
+3. Per share = $4,000 ÷ 125 = $32
+
+*Remember:* Stock dividend: not taxable; total basis unchanged, per-share basis drops.
 
 </details>
 
@@ -8002,22 +8007,22 @@ IV. It owes a fiduciary duty to the limited partners
 
 </details>
 
-**Q10808** (§8.3 · FINRA section 2) — An investor contributes $35,000 cash to an equipment leasing partnership and is responsible for $25,000 of its recourse debt. Her share of this year's losses is $75,000. Ignoring passive-loss rules, how much can she deduct?
+**Q10808** (§8.3 · FINRA section 2) — An investor in a limited partnership DPP wants to know how the partnership's income and losses will reach her tax return. Which statement is correct?
 
-- A. $35,000
-- B. $75,000
-- C. $25,000
-- D. $60,000
+- A. The partnership pays corporate tax first, then distributes after-tax income
+- B. Losses stay inside the partnership until it is dissolved
+- C. Income is reported on Form 1099-DIV like a mutual fund dividend
+- D. Income and losses flow through to her and are reported on Schedule K-1
 
 <details><summary>Answer</summary>
 
-**D.** Basis = cash + share of recourse debt = $35,000 + $25,000 = $60,000. Deductible losses can't exceed basis, so $60,000 is the limit.
+**D.** A DPP is a pass-through: the partnership itself pays no entity-level tax, and each partner reports their share of income and losses from Schedule K-1.
 
-1. Basis = 35,000 + 25,000 = 60,000
-2. Loss share 75,000 > basis 60,000
-3. Deductible = 60,000
+1. DPP = partnership
+2. Partnerships don't pay entity tax
+3. Each partner's share reported on K-1
 
-*Remember:* LP basis = cash invested + share of recourse debt; losses can't exceed basis.
+*Remember:* DPP = flow-through; partners get a K-1, the partnership pays no tax.
 
 </details>
 
@@ -13468,22 +13473,21 @@ IV. Receiving the margin risk disclosure statement
 
 </details>
 
-**Q11305** (§13.4.3 · FINRA section 3) — A customer buys $16,000 of stock in a margin account and receives the Reg T call. He wants to meet the entire call by depositing fully paid marginable stock instead of cash. What value of stock must he deposit?
+**Q11305** (§13.4.2 · FINRA section 3) — A customer buys $16,000 of stock in a new margin account. Under Regulation T, how much must the customer deposit?
 
-- A. $8,000
-- B. $16,000
-- C. $4,000
-- D. $10,667
+- A. $2,000
+- B. $8,000
+- C. $16,000
+- D. $4,000
 
 <details><summary>Answer</summary>
 
-**B.** The Reg T call is 50% of $16,000, or $8,000. Deposited securities have loan value of only 50%, so he must deposit twice the call: $16,000.
+**B.** Reg T requires 50% of the purchase price: 50% × $16,000 = $8,000. The $2,000 FINRA minimum doesn't apply here because the Reg T amount is larger.
 
-1. Reg T call = 50% × $16,000 = $8,000
-2. Securities count at 50%
-3. $8,000 × 2 = $16,000
+1. Reg T = 50%
+2. 50% × $16,000 = $8,000
 
-*Remember:* Meet a Reg T call with securities worth 2 × the call.
+*Remember:* Reg T initial requirement = 50% of purchase (but at least the $2,000 FINRA minimum).
 
 </details>
 
