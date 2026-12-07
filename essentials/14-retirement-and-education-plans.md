@@ -37,7 +37,7 @@
 
 ### Variable life
 - **Guaranteed** — minimum death benefit (if premiums paid). **Not guaranteed** — cash value.
-- **Exchange right** — swap to fixed whole life within 24 months, no insurability evidence. **Sales charge cap** — 9%.
+- **Exchange right** — swap to fixed whole life within 24 months, no insurability evidence.
 - **1035 exchanges** — life→life, life→annuity, annuity→annuity; **not annuity→life**.
 
 ### Annuities
@@ -51,6 +51,8 @@
 - **Payouts** — **life only** = highest payment; **joint and last survivor** = lowest.
 - **Taxes** — withdrawals LIFO (earnings first, ordinary income); 10% penalty on earnings before 59½.
 - **Death benefit** — at least premiums paid (less withdrawals).
+- **Surrender charges** — declining fee on early withdrawals, often 6–8 years; a big reason a VA swap can be unsuitable.
+- **FINRA 2330 (deferred VAs)** — rep must have a reasonable basis that the customer understands the features and benefits from them; principal review within 7 business days; extra scrutiny for exchanges.
 
 ### Education and other
 | | **529** | **Coverdell ESA** |
@@ -60,7 +62,11 @@
 | Age limits | None | Contribute to 18, use by 30 |
 | Control | Account owner | Custodian |
 
-- **529** — tax-free for qualified education; owner may change beneficiary within the family; MSRB rules apply.
+- **529** — municipal fund securities (MSRB rules); tax-free for qualified college costs and up to $20,000/yr of K–12 tuition (2026+); owner may change beneficiary within the family; non-qualified earnings → tax + 10%.
+- **529 types** — **prepaid tuition** locks in today's tuition; **savings plan** invests in portfolios (no guarantee). Sold **direct** or **adviser-sold** (with loads).
+- **529 disclosure** — **program disclosure document** (official statement), not a prospectus; state tax breaks may favor the home-state plan.
+- **ABLE account** — 529A for disability that began before age 46 (2026+); same annual limit as the gift exclusion; tax-free for qualified disability expenses.
+- **LGIP** — local government investment pool; a municipal fund security for state and local governments' cash, not individuals.
 
 ## Numbers to memorize
 
@@ -78,7 +84,9 @@
 | 401(k)/403(b)/457 deferral 2026 | $24,500 + $8,000 at 50+ |
 | SEP max 2026 | 25% of pay, $72,000 |
 | SIMPLE 2026 | $17,000; 25% penalty first 2 years |
-| VLI exchange / sales cap | 24 months / 9% |
+| VLI exchange right | 24 months |
+| 529 K–12 tuition (2026+) | $20,000 per year |
+| ABLE onset age (2026+) | Before 46 |
 | 529 gift exclusion / front-load | $19,000 / $95,000 |
 | Coverdell | $2,000; 18; 30 |
 
