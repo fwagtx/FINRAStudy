@@ -20789,27 +20789,27 @@
 "sec": "8.3",
 "fs": 2,
 "ess": 8,
-"q": "An investor contributes $35,000 cash to an equipment leasing partnership and is responsible for $25,000 of its recourse debt. Her share of this year's losses is $75,000. Ignoring passive-loss rules, how much can she deduct?",
+"q": "An investor in a limited partnership DPP wants to know how the partnership's income and losses will reach her tax return. Which statement is correct?",
 "o": [
-"$35,000",
-"$75,000",
-"$25,000",
-"$60,000"
+"The partnership pays corporate tax first, then distributes after-tax income",
+"Losses stay inside the partnership until it is dissolved",
+"Income is reported on Form 1099-DIV like a mutual fund dividend",
+"Income and losses flow through to her and are reported on Schedule K-1"
 ],
 "a": 3,
-"e": "Basis = cash + share of recourse debt = $35,000 + $25,000 = $60,000. Deductible losses can't exceed basis, so $60,000 is the limit.",
-"k": "LP basis = cash invested + share of recourse debt; losses can't exceed basis.",
+"e": "A DPP is a pass-through: the partnership itself pays no entity-level tax, and each partner reports their share of income and losses from Schedule K-1.",
+"k": "DPP = flow-through; partners get a K-1, the partnership pays no tax.",
 "w": [
-"Leaves out her share of recourse debt, which is part of basis.",
-"Losses can't exceed her $60,000 basis.",
-"Counts only the recourse debt and ignores her cash.",
+"That is double taxation of a C corporation, which a DPP avoids.",
+"Losses flow through each year; they aren't trapped until dissolution.",
+"1099-DIV is for corporations and funds; partners get a K-1.",
 ""
 ],
-"m": "Basis caps deductible losses.",
+"m": "DPP: Direct Pass-through → K-1.",
 "steps": [
-"Basis = 35,000 + 25,000 = 60,000",
-"Loss share 75,000 > basis 60,000",
-"Deductible = 60,000"
+"DPP = partnership",
+"Partnerships don't pay entity tax",
+"Each partner's share reported on K-1"
 ]
 },
 {

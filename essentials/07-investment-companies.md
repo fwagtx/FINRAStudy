@@ -18,7 +18,7 @@
 - **Board** — ≥ 40% independent; hires adviser, custodian, transfer agent.
 - **Transfer agent** — issues/redeems shares, keeps records, sends distributions; **custodian** holds assets.
 - **Shareholder vote** — needed to change the investment objective, adviser contract or 12b-1 plan.
-- **Money market** — $1.00 NAV, not guaranteed; **index fund** — lowest expenses; **muni fund** — never in an IRA.
+- **Money market** — aims for a stable $1.00 NAV (institutional prime funds float), not FDIC-insured or guaranteed; **index fund** — passive, lowest expenses; **muni fund** — never in an IRA.
 
 ### Open-end vs closed-end vs ETF
 
@@ -33,12 +33,13 @@
 ### Mutual fund transactions
 - **Forward pricing** — fills at the next NAV computed after receipt (4:00 pm ET).
 - **Redemption** — next NAV less any CDSC; paid within 7 days; taxable.
-- **Prospectus** — always required (continuous offering).
+- **Disclosures** — prospectus (or summary prospectus) delivered no later than the confirmation; always required because the offering is continuous; SAI on request; shareholder reports semiannually.
 - **Breakpoints** — individuals, spouses, minor children, trusts; NOT investment clubs.
 - **Letter of intent** — reduced charge now; 13 months; backdate 90 days; new money only.
 - **Rights of accumulation** — current value (appreciation counts) earns breakpoints on future purchases.
 - **Breakpoint sale** — selling just below a breakpoint or splitting across families: prohibited.
 - **Exchange privilege** — same family at NAV, no new load, still taxable.
+- **Costs** — expense ratio (management fee + 12b-1 + other) is paid every year; loads are one-time.
 
 ### Share classes
 
@@ -53,18 +54,17 @@
 - **Reinvested distributions** — taxable; raise cost basis.
 - **LT gain distributions** — long-term regardless of shareholder's holding period.
 
-### ETFs, ETNs, UITs, risk measures
+### ETFs, ETNs, UITs
+- **ETF vs mutual fund** — intraday trading, margin/short sales, usually lower expense ratios and better tax efficiency, but commissions and bid-ask spreads; most are passive (index), some actively managed.
 - **Leveraged/inverse ETFs** — reset daily; not buy-and-hold.
 - **ETN** — unsecured bank debt → issuer credit risk.
 - **UIT** — fixed, unmanaged; no board/adviser; redeemable units; terminates.
-- **Beta** — market risk (market = 1.0); **alpha** — return beyond what beta predicts; **standard deviation** — total volatility.
 
 ## Numbers to memorize
 
 | What | Number |
 |---|---|
 | Diversified test | 75-5-10 |
-| Net worth to go public | $100,000 |
 | Independent directors | ≥ 40% |
 | Max sales charge | 8.5% of POP |
 | 12b-1 max / "no-load" max | 1.00% / 0.25% |

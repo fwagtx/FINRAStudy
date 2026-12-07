@@ -14,7 +14,7 @@
 ### Contract basics
 - **Call** — right to buy; **put** — right to sell.
 - **Contract** — 100 shares; premium × 100 = dollar cost (premium 3 = $300).
-- **Expiration** — third Friday of the month.
+- **Expiration** — standard monthly options expire the third Friday; unexercised OTM options expire worthless.
 - **American style** — exercise anytime (equity options); **European** — only at expiration (most index options).
 - **OCC** — issues and guarantees listed options; no counterparty risk.
 - **ODD** — *Characteristics and Risks of Standardized Options*, delivered at or before account approval.
@@ -33,6 +33,7 @@
 - **Premium rises with** — more time, more volatility, deeper in the money.
 
 ### Exercise and closing
+- **Opening vs closing** — buy/sell to open creates a position; most positions end with an offsetting closing trade (sell/buy to close), not exercise.
 - **Assignment** — random or FIFO, never by largest position.
 - **Automatic exercise** — at $0.01 or more ITM at expiration.
 - **Taxes** — exercised call: buyer's basis = strike + premium; exercised put: buyer's proceeds = strike − premium.
@@ -40,7 +41,7 @@
 ### Corporate action adjustments
 - **Even split (2:1)** — more contracts, lower strike: 1 × 60 call → 2 × 30 calls.
 - **Uneven split (3:2) / stock dividend** — same contracts, more shares: 1 × 60 call → 1 × 40 call for 150 shares.
-- **Reverse split** — fewer shares per contract, higher strike.
+- **Reverse split** — fewer shares per contract (1-for-2 → 50 shares); total exercise value unchanged.
 - **Ordinary cash dividend** — no adjustment.
 
 ### The four positions
@@ -67,12 +68,10 @@
 |---|---|
 | Shares per contract / multiplier | 100 |
 | Expiration | Third Friday |
-| Last trading / exercise cut-off | 4:00 pm / 5:30 pm ET |
 | Automatic exercise | $0.01 ITM |
 | Option and exercise settlement | T+1 |
 | Index option cash settlement | Next business day |
 | LEAPS maximum | 39 months |
-| Broad-based index option tax | 60% long-term / 40% short-term |
 
 ## Formulas
 

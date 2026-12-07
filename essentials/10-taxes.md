@@ -18,7 +18,6 @@
 - **Ordinary dividends** — REITs, money market funds, bond funds, fund short-term gain distributions → ordinary rates.
 - **Stock dividends/splits** — not taxed; same total basis spread over more shares.
 - **Fund LTCG distributions** — long-term regardless of how long the fund shares were held.
-- **Dividends-received deduction** — corporations exclude 50% (65% if 20%+ owned) of domestic dividends; why corporations favor preferred.
 
 ### Interest
 | Source | Federal | State |
@@ -29,9 +28,6 @@
 | Munis | **Exempt** (private activity → AMT) | Exempt in-state; territories exempt everywhere |
 
 - **OID / zero-coupon accretion** — corporate and Treasury zeros: taxed yearly with no cash received (phantom income); basis rises. Muni OID accretion: tax-exempt.
-- **Market discount** — taxed as ordinary income at sale/maturity, even on munis.
-- **Muni premium** — must be amortized; the amortization is not deductible.
-- **EE/I savings bonds** — tax-deferred until redemption; can be tax-free for qualified education.
 
 ### Capital gains and losses
 - **Short-term** — held 1 year or less → ordinary rates. **Long-term** — more than 1 year.
@@ -39,6 +35,7 @@
 - **Netting** — net ST, net LT, then net together; excess loss deducts $3,000/yr against ordinary income; rest carries forward indefinitely.
 - **Wash sale** — loss disallowed if substantially identical security (same stock, its calls, convertibles, same fund) bought 30 days before or after; disallowed loss is added to the new basis. Never applies to gains or to a different company.
 - **Lot ID** — FIFO is the IRS default; specific ID is most flexible; average cost for mutual funds.
+- **Cost basis reporting** — broker-dealers report proceeds plus cost basis and short/long-term status of covered securities to the IRS on Form 1099-B.
 - **Return of capital** — not taxed when received; lowers basis.
 
 | | Gift | Inheritance |
@@ -55,7 +52,6 @@
 
 - **Progressive tax** — higher marginal rates at higher income. **Effective rate** = total tax ÷ income. Sales tax is regressive.
 - **AMT** — adds back private activity muni interest; AMT payers avoid those bonds.
-- **Backup withholding** — 24% if no TIN (W-9).
 - **Tax-deferred vs. tax-free** — deferred = taxed later (traditional IRA, annuity); free = never (qualified Roth, muni interest).
 
 ## Numbers to memorize
@@ -68,10 +64,6 @@
 | Net capital loss vs. ordinary income | $3,000/yr ($1,500 married filing separately) |
 | Wash sale window | 30 days before or after (61 days) |
 | Annual gift exclusion (2026) | $19,000 per recipient; $38,000 per couple |
-| Backup withholding | 24% |
-| Dividends-received deduction | 50% (65% if 20%+ owned) |
-| Index options/futures | 60% long-term / 40% short-term |
-| Collectibles LTCG max | 28% |
 
 ## Formulas
 
@@ -84,11 +76,6 @@ Buy 100 at $30 + $20 commission ($3,020 basis); sell at $40 − $20 ($3,980) →
 Wash sale new basis = Purchase price of new shares + Disallowed loss
 ```
 Sell at a $500 loss, rebuy 100 at $28 within 30 days → basis $2,800 + $500 = $3,300.
-
-```
-Effective tax rate = Total tax ÷ Total taxable income
-```
-$18,000 tax on $120,000 → 15%.
 
 ## Exam traps
 

@@ -1,6 +1,6 @@
 # Chapter 8: Alternative Pooled Investments
 
-> **In one line:** REITs, hedge funds and DPPs pool money outside the 1940 Act, and the exam tests who can buy them, what flows through for taxes, and how illiquid they are.
+> **In one line:** REITs, hedge funds, private equity and DPPs pool money outside the 1940 Act, and the exam tests who can buy them, what flows through for taxes, and how illiquid they are.
 
 ## The big ideas
 
@@ -19,16 +19,18 @@
 - **Dividends** — taxed as ordinary income, not qualified rates.
 - **Losses** — NOT passed through.
 - **Listed REIT** — trades on exchanges, liquid; **non-traded REIT** — illiquid, high fees (often 10%+); **private REIT** — accredited only.
-- **Not a 1940 Act investment company** — registered under the 1933 Act; trades like stock, not redeemable.
+- **Not a 1940 Act investment company** — public REITs register under the 1933 Act; listed shares trade like stock, not redeemable.
 - **Rising rates** — hurt REIT prices, especially mortgage REITs.
 
 ### Hedge funds
-- **Structure** — private limited partnership sold under Reg D; not 1933 Act registered; exempt from the 1940 Act.
-- **Investors** — accredited only; offering memorandum instead of a prospectus.
-- **3(c)(1)** — ≤ 100 investors; **3(c)(7)** — qualified purchasers only, no 100 cap.
-- **Fees** — "2 and 20"; **high-water mark** = incentive fee only on new gains.
+- **Structure** — private limited partnership (or LLC) sold under Reg D; not 1933 Act registered; exempt from the 1940 Act; aggressive strategies (leverage, short selling, derivatives).
+- **Investors** — accredited only; high minimum investments; offering memorandum instead of a prospectus.
+- **Fees** — "2 and 20" (2% of assets + 20% of profits); **high-water mark** = no incentive fee until losses are recovered.
 - **Lock-ups** — often 1 year+; redemptions only at set windows.
 - **Fund of hedge funds** — can be sold to retail with lower minimums, but adds a second layer of fees.
+
+### Private equity
+- **Private equity funds** — pool accredited/institutional money to buy private companies (venture capital, buyouts); LP structure, long lock-ups (often 10 years), illiquid.
 
 ### DPPs (limited partnerships)
 
@@ -40,15 +42,13 @@
 | Cannot | Compete with the partnership | Participate in management |
 
 - **Subscription agreement** — investor becomes an LP only when the GP accepts it.
+- **Pass-through** — no entity-level tax; income and losses flow to partners (Schedule K-1).
 - **Passive losses** — offset only passive income, not wages or portfolio income; unused losses carry forward.
-- **Basis** — cash invested + share of recourse debt; losses can't exceed basis.
-- **Depreciation** (real estate, equipment), **depletion** and **IDCs** (oil and gas) — key deductions.
-- **Recapture** — depreciation taken may be taxed as ordinary income on sale.
-- **Raw land** — appreciation only, no depreciation.
+- **Deductions** — depreciation (real estate, equipment), depletion and drilling costs (oil and gas); raw land has none.
 - **Oil and gas risk** — exploratory (wildcat) highest → developmental → income lowest.
 - **Evaluation** — economic viability comes first, before tax benefits.
-- **Not for IRAs** — tax benefits wasted.
-- **Dissolution order** — secured creditors → general creditors → LPs → GP.
+- **Unlisted** — no secondary market; illiquidity is the top risk. **Not for IRAs** — tax benefits wasted.
+- **Tenants in common (TIC)** — each investor owns an undivided fractional interest in a property (often used for 1031 exchanges); illiquid, sponsor-managed.
 
 ### Comparison
 
@@ -65,26 +65,11 @@
 | REIT distribution requirement | ≥ 90% of taxable income |
 | REIT real estate assets / income | ≥ 75% |
 | Hedge fund fees | 2% management + 20% of profits |
-| Accredited investor net worth | > $1 million (excluding home) |
-| Accredited investor income | > $200,000 single / $300,000 joint, last 2 years |
-| 3(c)(1) investor limit | 100 |
-| Qualified purchaser | $5 million+ in investments |
-| GP minimum interest | 1% |
+| Accredited investor net worth | > $1 million (excluding primary home) |
+| Accredited investor income | > $200,000 single / $300,000 joint, last 2 years + expected this year |
+| Accredited by credential | Series 7, 65 or 82 holder in good standing |
 | Typical hedge fund lock-up | 1 year+ |
-| Typical DPP holding period | 7–15 years |
 | Non-traded REIT upfront fees | often 10%+ |
-
-## Formulas
-
-```
-LP cost basis = Cash invested + Share of recourse debt
-```
-$50,000 cash + $30,000 recourse debt = $80,000 basis.
-
-```
-Hedge fund fee = 2% × assets + 20% × profit
-```
-$1M up 15%: $20,000 + $30,000 = $50,000 (one simple convention).
 
 ## Exam traps
 

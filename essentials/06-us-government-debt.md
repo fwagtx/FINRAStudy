@@ -8,38 +8,34 @@
 2. **Treasury taxation is the mirror of munis.** Federal tax yes, state and local no — except mortgage-backed agency securities, taxed at every level.
 3. **Mortgage securities move against the borrower's incentive.** Rates fall → homeowners refinance (prepayment risk); rates rise → payments slow (extension risk).
 4. **Fed buys = money in = easier.** Every Fed tool either adds reserves (ease) or drains them (tighten); open-market operations are the everyday lever.
-5. **Who acts decides the policy type.** Fed → monetary (fast, money supply/rates); Congress & President → fiscal (slow, taxes/spending).
+5. **Who acts decides the policy type.** Fed → monetary (money supply/rates); Congress & President → fiscal (taxes/spending).
 
 ## Must-know facts
 
 ### Treasury products
 | Security | Maturity | Key fact |
 |---|---|---|
-| **T-bill** | ≤ 52 weeks | Discount, matures at par; quoted on discount yield |
+| **T-bill** | 1 year or less | Issued at a discount, matures at par; quoted on discount yield |
 | **T-note** | 2–10 years | Semiannual coupon; quoted in 32nds |
 | **T-bond** | 20–30 years | Semiannual coupon; quoted in 32nds |
-| **TIPS** | 5, 10, 30 years | Principal adjusts with CPI; fixed rate × adjusted principal; phantom income taxed yearly; get greater of adjusted or original principal at maturity |
+| **TIPS** | 5, 10, 30 years | Principal adjusts with CPI; adjustment taxed yearly (phantom income); at maturity get the greater of adjusted or original principal |
 | **STRIPS** | Various | Zero-coupon, **direct** Treasury obligation; no reinvestment risk; most rate-sensitive |
-| **Treasury receipts** | Various | Dealer-created zeros; **not** direct Treasury obligations |
-| **FRN** | 2 years | Resets weekly to 13-week bill rate |
-| **Savings bonds (EE, I)** | Up to 30 years | **Non-negotiable**; tax-deferred until redeemed |
+| **Treasury receipts** | Various | Broker-dealer-created zeros backed by Treasuries; **not** direct Treasury obligations |
 
-- **Auctions** — non-competitive bids accept the auction yield and are filled first; competitive bids name a yield.
-- **Book-entry only**; minimum **$100**; settle T+1; accrued interest **actual/365**.
+- **Auctions** — competitive bids name a yield; non-competitive bids accept the auction yield and are guaranteed to be filled.
+- **Book-entry only**; minimum **$100**; settle T+1; accrued interest **actual/actual**.
 - **T-bill quotes** — higher discount yield = lower price; the bid yield is higher than the ask yield.
-- **10-year Treasury** — benchmark for mortgage rates; corporate spread over Treasuries = credit risk.
 
 ### Agencies & MBS
-- **Ginnie Mae (GNMA)** — part of HUD; **only** agency with full faith and credit backing; monthly payments; $25,000 minimum.
-- **Fannie Mae / Freddie Mac** — publicly traded GSEs in conservatorship; implied, not legal, backing.
+- **Ginnie Mae (GNMA)** — part of HUD; **only** agency with full faith and credit backing; pass-throughs pay **monthly**; $25,000 minimum.
+- **Fannie Mae / Freddie Mac** — shareholder-owned GSEs (in conservatorship since 2008); implied, not explicit, government backing → slightly higher yields.
 - **FHLB & Farm Credit** — interest exempt from state/local tax.
-- **MBS & CMO interest** — taxable at federal, state and local levels; monthly payments of interest (taxable) plus principal (return of capital).
-- **CMO tranches** — **PAC** most predictable; **companion/support** absorbs prepayment swings; **Z-tranche** accrues like a zero.
+- **MBS & CMO payments** — monthly interest (taxable at all levels) plus principal (return of capital).
+- **CMOs** — repackage MBS into tranches; **PAC** tranches are most predictable; **companion/support** tranches absorb prepayment swings.
 
 ### Monetary policy & rates
 - **Fed's dual mandate** — stable prices and maximum employment.
-- **FOMC** — 12 voters: 7 governors + NY Fed president + 4 rotating regional presidents; meets 8 times a year.
-- **Money supply** — M1 = currency + checking (+ savings); M2 = M1 + small time deposits + retail money funds.
+- **FOMC** — 12 voters (7 governors + NY Fed president + 4 rotating regional presidents); sets the fed funds target; meets 8 times a year.
 
 | Rate | Who lends to whom | Set by |
 |---|---|---|
@@ -55,36 +51,31 @@
 | **Reserve requirement** | Lower | Raise | Most powerful, least used |
 | **Interest on reserves** | Lower | Raise | Steers fed funds |
 
-- **QE** — buy long Treasuries/MBS to push long rates down; **QT** — let holdings run off.
-
 ### Economy & fiscal policy
 - **Business cycle** — expansion → peak → contraction → trough.
 - **GDP** — output inside the US regardless of owner (GNP = US-owned output anywhere).
-- **CPI** — consumer inflation; **PPI** — wholesale, tends to lead CPI. **Stagflation** — stagnant growth + high inflation.
-- **Leading** — stock market, building permits, durable-goods orders, initial jobless claims, M2, yield curve.
+- **CPI** — consumer inflation; **PPI** — wholesale. **Stagflation** — stagnant growth + high inflation.
+- **Leading** — stock prices, building permits, new orders, initial jobless claims, yield curve.
 - **Coincident** — GDP, industrial production, personal income, payrolls.
 - **Lagging** — unemployment rate, CPI, prime rate, corporate profits, consumer debt.
-- **Weak dollar** helps exporters; **strong dollar** helps importers and US travelers.
-- **Theories** — Keynesian = government spending; Monetarist = money supply; Supply-side = cut taxes and regulation.
-- **Fiscal policy** — taxes and spending; deficits can crowd out private borrowing.
+- **Balance of payments** — net flow of money between the US and the world; imports > exports = trade (current account) deficit.
+- **Weak dollar** helps exporters; **strong dollar** helps importers.
+- **Theories** — Keynesian = government spending/demand; Monetarist = money supply.
+- **Fiscal policy** — taxes and spending; expansionary = cut taxes/spend more, contractionary = raise taxes/spend less.
 
 ## Numbers to memorize
 
 | What | Number |
 |---|---|
-| T-bill maturities | 4, 8, 13, 17, 26, 52 weeks |
+| T-bill maturities | 1 year or less (4–52 weeks) |
 | T-note maturities | 2–10 years |
 | T-bond maturities | 20–30 years |
 | TIPS maturities | 5, 10, 30 years |
-| Treasury FRN | 2 years, resets weekly |
 | Treasury minimum | $100 |
-| 1/32 of a point | $0.3125 per $1,000 |
-| Treasury accrued interest | Actual/365 |
 | Settlement | T+1 |
 | GNMA minimum | $25,000 |
-| FOMC | 12 members, 8 meetings a year |
-| Recession | 2 consecutive quarters of falling GDP |
-| Prime rate | ≈ fed funds + 3% |
+| FOMC | 12 voters, 8 meetings a year |
+| Recession (rule of thumb) | 2 consecutive quarters of falling GDP |
 | Reserve requirement | 0% since 2020 |
 
 ## Formulas
@@ -104,9 +95,9 @@ TIPS interest = Coupon rate × CPI-adjusted principal
 - **Trap:** Treasury interest is state-taxable → **Truth:** federal only; state and local exempt.
 - **Trap:** Ginnie Mae interest is state-exempt like Treasuries → **Truth:** MBS interest is taxed at all levels.
 - **Trap:** Fannie Mae and Freddie Mac carry full US backing → **Truth:** only Ginnie Mae does.
+- **Trap:** Treasury receipts are direct Treasury obligations → **Truth:** only STRIPS are.
 - **Trap:** The Fed sells securities to stimulate → **Truth:** it buys to ease, sells to tighten.
 - **Trap:** The discount rate is what banks charge each other → **Truth:** that's fed funds; discount is the Fed lending to banks.
-- **Trap:** Reserve requirements are the most-used tool → **Truth:** open-market operations; reserve changes are least used.
 - **Trap:** The unemployment rate is leading → **Truth:** it lags; initial jobless claims lead.
 - **Trap:** MBS prepayment risk rises when rates rise → **Truth:** when rates fall; rising rates bring extension risk.
 - **Trap:** A higher T-bill quote means a higher price → **Truth:** bills quote on yield; higher yield = lower price.

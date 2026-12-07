@@ -75,11 +75,11 @@ TEY = yield ÷ (1 − bracket). G-37: **$250**/election to candidates you can vo
 
 ## Government
 
-Treasuries: fed taxable, state exempt; quoted 1/32nds; $100 min; actual/365. Bills ≤ 52 wks (discount); notes 2–10 yrs; bonds 20–30 yrs. Ginnie Mae = only full-faith agency; MBS taxed at all levels; prepayment risk when rates fall. Fed tools: open-market ops (most used; buy = ease), discount rate, reserve requirements (least used). Fed funds = bank-to-bank overnight; discount = Fed to banks; prime = banks to best customers; broker call = banks to BDs. Recession = 2 quarters negative GDP. Leading: stock market, housing starts, M2, claims. Lagging: unemployment, CPI, prime rate. Fiscal = Congress/President (taxes, spending).
+Treasuries: fed taxable, state exempt; quoted 1/32nds; $100 min; actual/actual. Bills ≤ 52 wks (discount); notes 2–10 yrs; bonds 20–30 yrs. Ginnie Mae = only full-faith agency; MBS taxed at all levels; prepayment risk when rates fall. Fed tools: open-market ops (most used; buy = ease), discount rate, reserve requirements (least used). Fed funds = bank-to-bank overnight; discount = Fed to banks; prime = banks to best customers; broker call = banks to BDs. Recession = 2 quarters negative GDP. Leading: stock market, housing starts, building permits, claims. Lagging: unemployment, CPI, prime rate. Fiscal = Congress/President (taxes, spending).
 
 ## Taxes
 
-LT > 1 year: 0/15/20%. Net loss deduction **$3,000**/yr, carry forward. Wash sale **30 days** before/after. Gift: donor's basis carries. Inheritance: **stepped-up**, auto long-term. Gift exclusion **$19,000** (2026). Backup withholding **24%**. Qualified dividends = LT rates. Passive losses only vs. passive income. Earned income needed for IRA.
+LT > 1 year: 0/15/20%. Net loss deduction **$3,000**/yr, carry forward. Wash sale **30 days** before/after. Gift: donor's basis carries. Inheritance: **stepped-up**, auto long-term. Gift exclusion **$19,000** (2026). Qualified dividends = LT rates. Passive losses only vs. passive income. Earned income needed for IRA.
 
 ## Retirement (2026)
 

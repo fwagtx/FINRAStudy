@@ -14,13 +14,13 @@
 
 ### Basics and quotes
 - **Par** — $1,000; **coupon** fixed, usually paid semiannually (5% = $25 every six months).
-- **Indenture** — the contract, enforced by a **trustee**; required by the **Trust Indenture Act of 1939** for corporate issues over $50 million.
+- **Indenture** — the contract, enforced by a **trustee**; required for registered corporate issues by the **Trust Indenture Act of 1939** (munis and Treasuries exempt).
 - **Term bond** — one maturity date, quoted on **price**. **Serial bond** — staggered maturities (munis), quoted on **yield (basis)**.
 - **Quotes** — % of par; 1 point = $10. Corporates/munis in **1/8ths**; Treasuries in **1/32nds** (101.24 = 101 24/32 = $1,017.50).
-- **Accrued interest** — buyer pays seller from last coupon **up to but not including settlement**. Corporate/muni **30/360**; government **actual/365**. Defaulted bonds and zeros trade **flat**.
-- **Form** — registered/book-entry today; **bearer** bonds no longer issued (since 1982).
+- **Accrued interest** — buyer pays seller from last coupon **up to but not including settlement**. Corporate/muni **30/360**; Treasuries **actual/actual**. Defaulted bonds and zeros trade **flat**.
 
 ### Ratings and risks
+- **Rating agencies** — S&P, Moody's, Fitch (SEC-registered NRSROs); ratings measure **credit (default) risk** only.
 - **Investment grade** — AAA, AA, A, **BBB** (S&P/Fitch) = Aaa, Aa, A, **Baa** (Moody's). Below = junk/high-yield.
 - **Interest-rate risk** — worst for long-term, low-coupon bonds.
 - **Reinvestment risk** — worst for callable, high-coupon bonds when rates fall; **zeros have none**.
@@ -28,16 +28,17 @@
 - **Credit spread** — corporate minus Treasury yield; **widens** when defaults are feared, narrows in good times.
 
 ### Features
-- **Callable** — higher coupon; called when rates fall. **Sinking fund** retires bonds over time. **Pre-refunded** bonds are backed by escrowed Treasuries — very safe.
+- **Callable** — higher coupon; called when rates fall. **Sinking fund** — issuer sets money aside to retire bonds over time.
 - **Puttable** — investor sells back at par; lower coupon; put when rates rise.
 - **Convertible** — exchange into common; lower coupon; **anti-dilution** adjusts for splits.
 - **Zero-coupon** — deep discount, matures at par; most rate-sensitive; annual accretion taxed as **phantom income** (not for muni zeros) → good in tax-deferred accounts.
 - **Floating-rate** — coupon resets; price stays near par.
 
 ### Trading
-- **Mostly OTC** — dealer bid/ask; markups must be fair; FINRA **5% policy** is a guideline, not a rule.
-- **Reporting** — corporates to **TRACE** within 15 minutes; munis to **MSRB** (RTRS/EMMA).
-- **Issuance** — corporates need a prospectus ('33 Act); munis are exempt and use an **official statement**; Treasuries sold at auction.
+- **Mostly OTC** — dealer bid/ask; markups must be fair (FINRA **5% policy** is a guideline, not a rule).
+- **Reporting** — within 15 minutes: corporates to **TRACE**, munis to the **MSRB** (RTRS).
+- **Issuance** — corporates need a prospectus ('33 Act); munis are exempt and use an **official statement**; Treasuries sold at **auction**.
+- **Negotiated vs. competitive** — issuer picks one syndicate and negotiates terms (most corporates, revenue bonds) vs. syndicates submit sealed bids, lowest interest cost wins (G.O. munis).
 - **Yield to worst** — confirmation of a callable bond must show the lowest yield.
 
 ### Yield relationships
@@ -48,9 +49,9 @@
 | **Par** | All equal |
 | **Premium** | Nominal > CY > YTM > YTC |
 
-### Yield curve and strategies
+### Yield curve
 - **Normal** — long > short (typical). **Flat** — roughly equal. **Inverted** — short > long; recession signal.
-- **Ladder** — staggered maturities. **Barbell** — short + long only. **Bullet** — all mature together.
+- **Ladder** — spread holdings across staggered maturities to reduce interest-rate and reinvestment risk.
 
 ## Numbers to memorize
 
@@ -60,13 +61,11 @@
 | 1 point | $10 (1% of par) |
 | 1/8 point | $1.25 |
 | 1 basis point | 0.01% (100 bp = 1%) |
-| Coupon payments | Semiannual |
 | Corporate/muni day count | 30/360 |
-| Government day count | Actual/365 |
+| Treasury day count | Actual/actual |
 | Settlement (corporate, muni, Treasury) | T+1 |
-| TRACE reporting | Within 15 minutes |
+| TRACE / MSRB trade reporting | Within 15 minutes |
 | Lowest investment grade | BBB / Baa |
-| Trust Indenture Act threshold | Over $50 million |
 | Markup guideline | 5% |
 
 ## Formulas
@@ -82,14 +81,9 @@ Current yield = Annual interest ÷ Market price
 6% bond at $900 → $60 ÷ $900 = 6.67%.
 
 ```
-Accrued interest = Par × Coupon × Days ÷ 360   (count to the day BEFORE settlement)
+Accrued interest (corp/muni) = Par × Coupon × Days ÷ 360   (count to the day BEFORE settlement)
 ```
 6% bond, last coupon Jan 1, settles Mar 16 → 30 + 30 + 15 = 75 days → $60 × 75/360 = $12.50.
-
-```
-YTM ≈ [Annual interest + (Par − Price) ÷ Years] ÷ [(Par + Price) ÷ 2]
-```
-6%, 10 years, price $900 → ($60 + $10) ÷ $950 ≈ 7.37%.
 
 ```
 Conversion ratio = Par ÷ Conversion price;  Bond parity = Stock price × Ratio
@@ -106,7 +100,6 @@ $1,000 ÷ $40 = 25 shares; stock at $44 → parity $1,100.
 - **Trap:** BB is the lowest investment grade → **Truth:** BBB/Baa is; BB/Ba is junk.
 - **Trap:** Accrued interest counts through settlement date → **Truth:** up to but not including settlement.
 - **Trap:** Treasury 98.16 means $981.60 → **Truth:** 16/32 → 98.5% = $985.00.
-- **Trap:** An inverted curve signals expansion → **Truth:** short above long is a classic recession warning.
 
 ## Memory hooks
 

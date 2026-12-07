@@ -15,7 +15,7 @@
 - **Par value** — usually **$100**; dividend is a % of par (6% of $100 = $6/year, $1.50 quarterly).
 - **Not guaranteed** — the board must declare preferred dividends, but unpaid preferred blocks any common dividend.
 - **Usually lacks** — voting rights, preemptive rights, a maturity date, and growth potential (except convertible).
-- **Dividends-received deduction** — corporations exclude much of the dividends they receive from other domestic corporations; makes preferred ideal for **corporate** investors.
+- **Dividends-received deduction** — corporations exclude at least 50% of dividends received from other domestic corporations; makes preferred ideal for **corporate** investors (individuals get no DRD).
 - **Risks** — interest-rate risk and inflation (purchasing-power) risk from the fixed payment.
 
 ### Features
