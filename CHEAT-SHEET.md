@@ -21,12 +21,7 @@
 | Working capital | Current assets − Current liabilities |
 | Long margin equity | LMV − Debit balance |
 | Short margin equity | Credit balance − SMV |
-| Long maintenance call point | Debit ÷ 0.75 |
-| Short maintenance call point | Credit ÷ 1.30 |
-| Buying power | SMA × 2 |
 | Rule 144 volume limit | Greater of 1% outstanding or 4-week avg weekly volume (per 90 days) |
-| CAPM expected return | Rf + β × (Rm − Rf) |
-| Alpha | Actual return − CAPM expected return |
 | Split (A-for-B) | Shares × A/B; price × B/A |
 | Accrued interest (corp/muni) | Coupon × days/360 (30-day months) |
 
@@ -64,11 +59,11 @@ Call Up / Put Down. Even split → more contracts, lower strike. Uneven split �
 
 ## Margin
 
-Reg T **50%** (Fed). FINRA: min deposit **$2,000**; maintenance **25% long / 30% short**. Rehypothecation **140%** of debit. Pattern day trader **$25,000**. Mutual funds/IPOs not marginable for **30 days**. No margin: custodial, IRA, most trusts.
+Reg T **50%** (Fed). FINRA: min deposit **$2,000**; maintenance **25% long / 30% short**. Pattern day trader **$25,000**. Mutual funds/IPOs not marginable for **30 days**. No margin: custodial, IRA, most trusts.
 
 ## Mutual funds
 
-Max sales charge **8.5%** (needs breakpoints + ROA + reinvestment at NAV). No-load → 12b-1 ≤ **0.25%**; 12b-1 max **1.00%**. LOI **13 months**, backdate **90 days**. Diversified = **75-5-10**. Subchapter M: distribute ≥ **90%**. Board ≥ **40%** independent. $100,000 net worth to go public. Class A = front load (big/long); B = CDSC → converts to A; C = level (short-term). REIT: 90% distribution, 75% real estate, no loss pass-through.
+Max sales charge **8.5%** (needs breakpoints + ROA + reinvestment at NAV). No-load → 12b-1 ≤ **0.25%**; 12b-1 max **1.00%**. LOI **13 months**, backdate **90 days**. Diversified = **75-5-10**. Subchapter M: distribute ≥ **90%**. Board ≥ **40%** independent. Class A = front load (big/long); B = CDSC → converts to A; C = level (short-term). REIT: 90% distribution, 75% real estate, no loss pass-through.
 
 ## Primary market
 

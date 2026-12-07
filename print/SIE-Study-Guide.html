@@ -1,0 +1,3400 @@
+<!doctype html><html><head><meta charset="utf-8"><title>SIE Study Guide</title><style>
+@page { size: Letter; margin: 0.95in 1in 0.9in 1in; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: 'Liberation Serif', 'Times New Roman', serif; font-size: 10.8pt; line-height: 1.42; color: #111; margin: 0; }
+p { margin: 0 0 7pt; text-align: justify; hyphens: auto; }
+strong, b { font-weight: 700; }
+h1, h2, h3 { font-weight: 700; page-break-after: avoid; break-after: avoid; }
+.article { page-break-before: always; break-before: page; }
+.article > h1 { text-align: center; font-size: 13pt; letter-spacing: .06em; text-transform: uppercase; margin: 0 0 12pt;
+  padding: 7pt 0; border-top: 2.2pt double #111; border-bottom: 2.2pt double #111; }
+.article > h1 .an { display: block; font-size: 10pt; letter-spacing: .18em; margin-bottom: 2pt; }
+h2 { font-size: 11.2pt; margin: 14pt 0 6pt; padding-bottom: 2pt; border-bottom: .6pt solid #777; }
+h2 .sn, h3 .sn { margin-right: 8pt; font-variant: small-caps; letter-spacing: .03em; }
+h3 { font-size: 10.8pt; font-style: italic; margin: 10pt 0 4pt; }
+h1.plain, h2.plain { text-align: left; border: none; text-transform: none; letter-spacing: 0; padding: 0; }
+.purpose { border: .8pt solid #111; border-left: 4pt solid #111; padding: 7pt 10pt; margin: 0 0 10pt; font-size: 11pt; }
+.purpose .lbl { font-weight: 700; font-variant: small-caps; letter-spacing: .05em; margin-right: 4pt; }
+/* lettered clauses (a), (b) ... and roman (i), (ii) for numbered lists */
+ul { list-style: none; counter-reset: clause; padding-left: 26pt; margin: 0 0 8pt; }
+ul > li { counter-increment: clause; position: relative; margin: 0 0 3.5pt; text-align: justify; }
+ul > li::before { content: "(" counter(clause, lower-alpha) ")"; position: absolute; left: -24pt; width: 20pt; text-align: right; }
+ol { list-style: none; counter-reset: rc; padding-left: 28pt; margin: 0 0 8pt; }
+ol > li { counter-increment: rc; position: relative; margin: 0 0 4pt; text-align: justify; }
+ol > li::before { content: "(" counter(rc, lower-roman) ")"; position: absolute; left: -28pt; width: 24pt; text-align: right; }
+li p { margin: 0; }
+table { width: 100%; border-collapse: collapse; margin: 4pt 0 10pt; font-size: 9.6pt; line-height: 1.3; page-break-inside: auto; }
+tr { page-break-inside: avoid; break-inside: avoid; }
+th, td { border: .6pt solid #333; padding: 3.5pt 5pt; vertical-align: top; text-align: left; }
+thead th { background: #e6e6e6; font-weight: 700; }
+thead { display: table-header-group; }
+pre { border: .6pt solid #333; background: #f4f4f4; padding: 6pt 8pt; margin: 4pt 0 6pt; white-space: pre-wrap; page-break-inside: avoid; }
+code { font-family: 'Liberation Mono', monospace; font-size: 9.2pt; }
+em { font-style: italic; }
+.fine { font-size: 8.6pt; color: #333; text-align: left; }
+/* cover */
+.cover { padding-top: .4in; }
+.cover .rule { border-top: 2.5pt double #111; margin: 10pt 0; }
+.cover .kicker { text-align: center; font-variant: small-caps; letter-spacing: .2em; font-size: 11pt; margin: 6pt 0; }
+.cover h1.ct { text-align: center; font-size: 25pt; line-height: 1.2; margin: 8pt 0 4pt; text-transform: uppercase; letter-spacing: .04em; }
+.cover .sub { text-align: center; font-size: 14pt; font-style: italic; margin: 0 0 6pt; }
+.cover table.meta { width: 72%; margin: 18pt auto 16pt; font-size: 10.6pt; }
+.cover table.meta td { border: none; padding: 4pt 4pt; }
+.cover table.meta td:first-child { width: 36%; font-variant: small-caps; letter-spacing: .05em; font-weight: 700; }
+.line { border-bottom: .7pt solid #111; height: 16pt; margin-bottom: 2pt; }
+.recitals { margin-top: 8pt; }
+.recitals h2 { text-align: center; font-variant: small-caps; letter-spacing: .15em; font-size: 12pt; border: none; }
+.recitals p { margin-bottom: 6pt; }
+/* toc */
+.toc h1 { font-size: 14pt; text-align: center; text-transform: uppercase; letter-spacing: .1em; margin: 0 0 14pt; }
+table.toctab { font-size: 10.8pt; }
+table.toctab td { border: none; padding: 3.2pt 2pt; }
+table.toctab td.tk { width: 92pt; font-variant: small-caps; letter-spacing: .04em; font-weight: 700; }
+table.toctab td.tt { position: relative; overflow: hidden; white-space: nowrap; }
+table.toctab td.tt span { background: #fff; padding-right: 4pt; position: relative; z-index: 1; }
+table.toctab td.tt::after { content: ""; position: absolute; left: 0; right: 0; bottom: 6pt; border-bottom: 1pt dotted #555; }
+table.toctab td.tp { width: 30pt; text-align: right; }
+/* register + signature */
+table.register td { height: 21pt; }
+table.register td:nth-child(2) { width: 34%; }
+table.sig { margin-top: 18pt; }
+table.sig td { border: none; padding: 14pt 14pt 4pt 0; font-size: 9.6pt; width: 50%; }
+</style></head><body><div class="cover">
+<div class="rule"></div>
+<p class="kicker">Study Agreement and Reference Manual</p>
+<h1 class="ct">Securities Industry Essentials<br>(SIE) Examination</h1>
+<p class="sub">Comprehensive Study Guide</p>
+<div class="rule"></div>
+<table class="meta">
+<tr><td>Document No.</td><td>SIE-SG-2026-12</td></tr>
+<tr><td>Effective Date</td><td>December 7, 2026</td></tr>
+<tr><td>Prepared for</td><td><div class="line"></div>(the &ldquo;Candidate&rdquo;)</td></tr>
+<tr><td>Target Exam Date</td><td><div class="line"></div></td></tr>
+</table>
+<div class="recitals">
+<h2 class="plain">Recitals</h2>
+<p><b>WHEREAS</b>, the Candidate intends to sit for the Securities Industry Essentials (&ldquo;SIE&rdquo;) examination administered by the Financial Industry Regulatory Authority (&ldquo;FINRA&rdquo;), consisting of 75 scored questions and 10 unscored pretest questions to be completed within 105 minutes, with a passing score of 70;</p>
+<p><b>WHEREAS</b>, the examination tests knowledge of capital markets, products and their risks, trading and customer accounts, prohibited activities, and the regulatory framework, in the proportions set out in Section 1.2;</p>
+<p><b>WHEREAS</b>, the Candidate desires a single printed reference that sets out, in an orderly and numbered form, the facts, figures, formulas and rules most likely to be tested;</p>
+<p><b>NOW, THEREFORE</b>, the Candidate agrees to study the Articles and Schedules that follow, complete the Progress Register at Exhibit 1, and execute the Candidate Acknowledgment.</p>
+</div>
+<p class="fine">Independent study material. Not affiliated with or endorsed by FINRA.</p>
+</div><section class="toc"><h1 class="plain">Table of Contents</h1><table class="toctab"><tr><td class="tk">Article I</td><td class="tt"><span>Definitions and Examination Terms</span></td><td class="tp">2</td></tr><tr><td class="tk">Article II</td><td class="tt"><span>Common Stock</span></td><td class="tp">4</td></tr><tr><td class="tk">Article III</td><td class="tt"><span>Preferred Stock</span></td><td class="tp">8</td></tr><tr><td class="tk">Article IV</td><td class="tt"><span>Debt Securities (Bond Fundamentals)</span></td><td class="tp">11</td></tr><tr><td class="tk">Article V</td><td class="tt"><span>Corporate Debt</span></td><td class="tp">15</td></tr><tr><td class="tk">Article VI</td><td class="tt"><span>Municipal Debt</span></td><td class="tp">19</td></tr><tr><td class="tk">Article VII</td><td class="tt"><span>US Government Debt (and the Economy)</span></td><td class="tp">23</td></tr><tr><td class="tk">Article VIII</td><td class="tt"><span>Investment Companies</span></td><td class="tp">27</td></tr><tr><td class="tk">Article IX</td><td class="tt"><span>Alternative Pooled Investments</span></td><td class="tp">31</td></tr><tr><td class="tk">Article X</td><td class="tt"><span>Options</span></td><td class="tp">34</td></tr><tr><td class="tk">Article XI</td><td class="tt"><span>Taxes</span></td><td class="tp">38</td></tr><tr><td class="tk">Article XII</td><td class="tt"><span>The Primary Market</span></td><td class="tp">42</td></tr><tr><td class="tk">Article XIII</td><td class="tt"><span>The Secondary Market</span></td><td class="tp">46</td></tr><tr><td class="tk">Article XIV</td><td class="tt"><span>Brokerage Accounts</span></td><td class="tp">50</td></tr><tr><td class="tk">Article XV</td><td class="tt"><span>Retirement & Education Plans</span></td><td class="tp">54</td></tr><tr><td class="tk">Article XVI</td><td class="tt"><span>Rules & Ethics</span></td><td class="tp">58</td></tr><tr><td class="tk">Schedule A</td><td class="tt"><span>Formulas, Numbers and Dates</span></td><td class="tp">62</td></tr><tr><td class="tk">Schedule B</td><td class="tt"><span>Study Plan and Examination-Day Protocol</span></td><td class="tp">66</td></tr><tr><td class="tk">Exhibit 1</td><td class="tt"><span>Progress Register</span></td><td class="tp">67</td></tr><tr><td class="tk">Execution</td><td class="tt"><span>Candidate Acknowledgment</span></td><td class="tp">68</td></tr></table></section><section class="article"><h1><span class="an">Article I</span>Definitions and Examination Terms</h1>
+<h2><span class="sn">Section 1.1</span>The Examination at a Glance</h2>
+<table><thead><tr><th>Term</th><th>Provision</th></tr></thead><tbody>
+<tr><td>Questions</td><td>75 scored plus 10 unscored pretest questions (85 total); pretest questions are not identified</td></tr>
+<tr><td>Time allowed</td><td>1 hour 45 minutes (105 minutes)</td></tr>
+<tr><td>Passing score</td><td>70 (scaled)</td></tr>
+<tr><td>Fee</td><td>$100</td></tr>
+<tr><td>Eligibility</td><td>Any person aged 18 or older; no firm sponsorship required</td></tr>
+<tr><td>Validity of result</td><td>4 years; registration also requires passing a qualification (&ldquo;top-off&rdquo;) exam with firm sponsorship</td></tr>
+<tr><td>Retake waiting periods</td><td>30 days after the first and second failed attempts; 180 days after the third and each later failure</td></tr>
+<tr><td>Format</td><td>Multiple choice with four options; computer-based at a test center or online proctored</td></tr>
+</tbody></table>
+<h2><span class="sn">Section 1.2</span>Content Outline and Weighting</h2>
+<table><thead><tr><th>Outline section</th><th>Weight</th><th>&asymp; Questions</th><th>Governing Articles</th></tr></thead><tbody>
+<tr><td>1. Knowledge of Capital Markets</td><td>16%</td><td>12</td><td>VII (economy and the Fed), XII, XIII, XVI (regulators)</td></tr>
+<tr><td>2. Understanding Products and Their Risks</td><td>44%</td><td>33</td><td>II&ndash;X, XV</td></tr>
+<tr><td>3. Trading, Customer Accounts and Prohibited Activities</td><td>31%</td><td>23</td><td>XI, XIII (orders), XIV, XV, XVI</td></tr>
+<tr><td>4. Overview of the Regulatory Framework</td><td>9%</td><td>7</td><td>XVI</td></tr>
+</tbody></table>
+<h2><span class="sn">Section 1.3</span>Rules of Construction</h2>
+<p>In reading any examination question, the Candidate shall observe the following rules:</p>
+<ul>
+<li><strong>Read twice.</strong> Read every stem twice before reading the options, and identify what is actually being asked.</li>
+<li><strong>Qualifiers control.</strong> The words EXCEPT, NOT, FIRST, MOST and LEAST govern the question; circle them mentally before answering.</li>
+<li><strong>Eliminate first.</strong> Strike the two least defensible options before choosing between the remaining two.</li>
+<li><strong>No penalty for guessing.</strong> Every question shall be answered; an unanswered question is scored as incorrect.</li>
+<li><strong>Pace.</strong> Approximately 1 minute 20 seconds per question leaves at least 10 minutes for review of flagged items.</li>
+<li><strong>Best answer.</strong> Where more than one option appears correct, select the one that is most complete and most specific to the facts given.</li>
+</ul>
+<h2><span class="sn">Section 1.4</span>How to Use This Guide</h2>
+<p>Articles II through XVI each correspond to one chapter of the full study guide, condensed to the facts most frequently tested. Each Article states its <em>Purpose</em>, the governing <em>big ideas</em>, the <em>must-know facts</em>, a table of <em>numbers to memorize</em>, applicable <em>formulas</em>, common <em>exam traps</em>, and <em>memory hooks</em>. Schedule A consolidates every number and formula; Schedule B sets out the study plan and examination-day protocol. Upon completing each Article, the Candidate should take the matching 12-question Must-knows check in the study app and record the score in the Progress Register at Exhibit 1.</p>
+</section><section class="article"><h1><span class="an">Article II</span>Common Stock</h1><div class="purpose"><span class="lbl">Purpose.</span> Common stock is ownership with limited liability — the most growth potential, a vote, and a residual claim that is paid dead last.</div>
+<h2><span class="sn">Section 2.1</span>The big ideas</h2>
+<ol>
+<li><strong>Owners, not lenders</strong> — stockholders get upside, votes and dividends only if the board declares them, so they are last in line in liquidation and carry the most risk.</li>
+<li><strong>Splits and stock dividends change the slices, not the pie</strong> — total value and ownership % never change, which lets you check any split math instantly.</li>
+<li><strong>T+1 drives the calendar</strong> — settlement, the ex-date (= record date) and the Reg T deadline all hang off trade date.</li>
+<li><strong>Short = borrow and sell</strong> — gain is capped at the sale price, loss is unlimited, and it must be done in margin.</li>
+<li><strong>Fundamentals vs. technicals</strong> — fundamental analysts read financial statements to value the company; technical analysts read charts.</li>
+</ol>
+<h2><span class="sn">Section 2.2</span>Must-know facts</h2>
+<h3><span class="sn">2.2.1</span>Shares and basics</h3>
+<ul>
+<li><strong>Outstanding shares</strong> — issued minus treasury; <strong>treasury stock</strong> has no vote and gets no dividend.</li>
+<li><strong>Limited liability</strong> — maximum loss is the amount invested.</li>
+<li><strong>Market vs. business risk</strong> — market (systematic) risk cannot be diversified away; business (non-systematic) risk can.</li>
+<li><strong>Penny stock</strong> — unlisted stock under $5; special disclosure rules (SEC Rule 15g-9).</li>
+<li><strong>Cyclical vs. defensive</strong> — cyclicals (autos, airlines) follow the economy; defensives (food, utilities, drugs) hold up in recessions.</li>
+</ul>
+<h3><span class="sn">2.2.2</span>Stockholder rights</h3>
+<ul>
+<li><strong>Vote</strong> — elect the board; approve mergers, splits, charter changes. <strong>Not</strong> dividends (the board decides).</li>
+<li><strong>Statutory voting</strong> — shares per seat. <strong>Cumulative voting</strong> — shares × seats, can stack on one candidate; favors small holders.</li>
+<li><strong>Proxy</strong> — written authorization for someone else to vote your shares; SEC regulates under the '34 Act.</li>
+<li><strong>Preemptive right</strong> — keep your % via a <strong>rights offering</strong>.</li>
+<li><strong>Inspect</strong> — annual report, financials, shareholder list (not daily internal records).</li>
+<li><strong>Liquidation order</strong> — secured creditors → admin costs/wages/taxes → unsecured creditors → subordinated debt → preferred → <strong>common</strong>.</li>
+<li><strong>Transfer agent</strong> — keeps shareholder records, issues/cancels certificates. <strong>Registrar</strong> — ensures outstanding never exceeds authorized.</li>
+<li><strong>Street name</strong> — registered to the broker-dealer, customer is the beneficial owner.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Rights</th>
+<th>Warrants</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Term</td>
+<td>Weeks (30–60 days)</td>
+<td>Years (can be perpetual)</td>
+</tr>
+<tr>
+<td>Exercise price</td>
+<td><strong>Below</strong> market</td>
+<td><strong>Above</strong> market at issue</td>
+</tr>
+<tr>
+<td>Given to</td>
+<td>Existing shareholders</td>
+<td>Bond/preferred buyers (sweetener)</td>
+</tr>
+</tbody>
+</table>
+<h3><span class="sn">2.2.3</span>Trading</h3>
+<ul>
+<li><strong>Negotiable</strong> (sell to another investor: stock, closed-end funds, ETFs) vs. <strong>redeemable</strong> (sell back to issuer: open-end funds, UITs).</li>
+<li><strong>Primary market</strong> — proceeds go to the issuer ('33 Act). <strong>Secondary market</strong> — proceeds go to the selling investor ('34 Act).</li>
+<li><strong>Dividend dates (DERP)</strong> — Declaration → Ex → Record → Payable. Buy <strong>before</strong> the ex-date to get the dividend; on the ex-date the price drops by the dividend.</li>
+<li><strong>Short sale</strong> — margin account required; Reg SHO <strong>locate</strong> before selling; short seller pays dividends to the lender.</li>
+<li><strong>ADR</strong> — US bank receipt for foreign shares; priced and paid in <strong>US dollars</strong>; holder bears <strong>currency risk</strong>; usually no vote; foreign tax credit possible.</li>
+<li><strong>Tender offer</strong> — usually at a premium; tender only shares you own (<strong>net long</strong>).</li>
+<li><strong>Buyback</strong> — outstanding shares become treasury; EPS rises.</li>
+</ul>
+<h3><span class="sn">2.2.4</span>Fundamental analysis</h3>
+<ul>
+<li><strong>Balance sheet</strong> — a snapshot: assets = liabilities + equity. <strong>Income statement</strong> — performance over a period.</li>
+<li><strong>High P/E</strong> → growth stock; <strong>low P/E</strong> → value stock.</li>
+<li><strong>Efficient market hypothesis</strong> — weak (past prices), semi-strong (all public info), strong (even inside info) priced in.</li>
+</ul>
+<h2><span class="sn">Section 2.3</span>Numbers to memorize</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Regular-way settlement (stocks, bonds, Treasuries, options)</td>
+<td>T+1</td>
+</tr>
+<tr>
+<td>T+1 effective date</td>
+<td>May 28, 2024</td>
+</tr>
+<tr>
+<td>Reg T payment deadline</td>
+<td>S+2 = T+3</td>
+</tr>
+<tr>
+<td>Freeze after Reg T failure</td>
+<td>90 days</td>
+</tr>
+<tr>
+<td>Ex-date vs. record date</td>
+<td>Same day</td>
+</tr>
+<tr>
+<td>Tender offer minimum</td>
+<td>20 business days</td>
+</tr>
+<tr>
+<td>Penny stock</td>
+<td>Under $5, not exchange-listed</td>
+</tr>
+<tr>
+<td>Large / mid / small cap</td>
+<td>$10B+ / $2B–$10B / under $2B</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="sn">Section 2.4</span>Formulas</h2>
+<pre><code>Outstanding = Issued − Treasury
+</code></pre>
+<p>6M issued − 1M treasury = 5M outstanding.</p>
+<pre><code>Split A-for-B: new shares = shares × A/B; new price = price × B/A
+</code></pre>
+<p>3-for-2 on 100 shares @ $60 → 150 shares @ $40.</p>
+<pre><code>Cumulative votes = shares × seats
+</code></pre>
+<p>200 shares, 4 seats → 800 votes, all on one candidate if desired.</p>
+<pre><code>EPS = (Net income − Preferred dividends) ÷ Common shares;  P/E = Price ÷ EPS
+</code></pre>
+<p>($5M − $1M) ÷ 2M = $2.00; $40 ÷ $2 = P/E 20.</p>
+<pre><code>Dividend yield = Annual dividend ÷ Price;  Payout ratio = DPS ÷ EPS
+</code></pre>
+<p>$0.50 quarterly on a $40 stock → $2 ÷ $40 = 5%.</p>
+<pre><code>Current ratio = CA ÷ CL;  Quick ratio = (CA − Inventory) ÷ CL;  Working capital = CA − CL
+Book value/share = (Equity − Preferred) ÷ Common shares
+</code></pre>
+<p>CA $900k (inventory $300k), CL $400k → current 2.25, quick 1.5, working capital $500k.</p>
+<h2><span class="sn">Section 2.5</span>Exam traps</h2>
+<ul>
+<li><strong>Trap:</strong> Shareholders vote on dividends → <strong>Truth:</strong> the board declares dividends; shareholders vote on splits, mergers and the board.</li>
+<li><strong>Trap:</strong> Statutory voting helps small investors → <strong>Truth:</strong> cumulative voting does.</li>
+<li><strong>Trap:</strong> Rights are long-term, priced above market → <strong>Truth:</strong> that's warrants; rights are short-term and below market.</li>
+<li><strong>Trap:</strong> A split changes what your position is worth → <strong>Truth:</strong> value and ownership % are unchanged.</li>
+<li><strong>Trap:</strong> Buy on the ex-date and you get the dividend → <strong>Truth:</strong> the seller gets it; buy before the ex-date.</li>
+<li><strong>Trap:</strong> A short seller's max loss is the sale proceeds → <strong>Truth:</strong> that's max <em>gain</em>; max loss is unlimited.</li>
+<li><strong>Trap:</strong> ADRs remove currency risk because they trade in dollars → <strong>Truth:</strong> a weaker foreign currency still lowers ADR value.</li>
+<li><strong>Trap:</strong> The registrar keeps the shareholder list → <strong>Truth:</strong> that's the transfer agent; the registrar audits share counts.</li>
+<li><strong>Trap:</strong> Diversification eliminates market risk → <strong>Truth:</strong> it only reduces business (non-systematic) risk.</li>
+</ul>
+<h2><span class="sn">Section 2.6</span>Memory hooks</h2>
+<ul>
+<li><strong>DERP</strong> — Declaration, Ex, Record, Payable.</li>
+<li><strong>Rights = Right now, Reduced price; Warrants = Wait years.</strong></li>
+<li><strong>Cumulative = Concentrate</strong> your votes.</li>
+<li><strong>Short = Sky's the limit</strong> for losses.</li>
+</ul></section><section class="article"><h1><span class="an">Article III</span>Preferred Stock</h1><div class="purpose"><span class="lbl">Purpose.</span> Preferred stock is equity that acts like a bond — a fixed dividend with priority over common, but price moves inversely to interest rates.</div>
+<h2><span class="sn">Section 3.1</span>The big ideas</h2>
+<ol>
+<li><strong>A hybrid</strong> — legally equity (dividends not a legal obligation, no maturity), economically a fixed-income security, so it sits between bonds and common in every comparison.</li>
+<li><strong>"Preferred" = first in line ahead of common</strong> — for dividends and in liquidation, but always behind creditors.</li>
+<li><strong>Fixed payment = interest-rate risk</strong> — rates up, price down; the only escape is a dividend that floats (adjustable-rate).</li>
+<li><strong>Who does the feature help?</strong> — investor-friendly features (cumulative, participating, convertible) mean a <strong>lower</strong> dividend; issuer-friendly features (callable) mean a <strong>higher</strong> one.</li>
+</ol>
+<h2><span class="sn">Section 3.2</span>Must-know facts</h2>
+<h3><span class="sn">3.2.1</span>Basics</h3>
+<ul>
+<li><strong>Par value</strong> — usually <strong>$100</strong>; dividend is a % of par (6% of $100 = $6/year, $1.50 quarterly).</li>
+<li><strong>Not guaranteed</strong> — the board must declare preferred dividends, but unpaid preferred blocks any common dividend.</li>
+<li><strong>Usually lacks</strong> — voting rights, preemptive rights, a maturity date, and growth potential (except convertible).</li>
+<li><strong>Dividends-received deduction</strong> — corporations exclude much of the dividends they receive from other domestic corporations; makes preferred ideal for <strong>corporate</strong> investors.</li>
+<li><strong>Risks</strong> — interest-rate risk and inflation (purchasing-power) risk from the fixed payment.</li>
+</ul>
+<h3><span class="sn">3.2.2</span>Features</h3>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Helps</th>
+<th>Dividend vs. straight</th>
+<th>Key point</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Straight</strong> (non-cumulative)</td>
+<td>—</td>
+<td>Highest of basics</td>
+<td>Skipped dividends are gone forever</td>
+</tr>
+<tr>
+<td><strong>Cumulative</strong></td>
+<td>Investor</td>
+<td>Lower</td>
+<td>All arrears + current paid before common</td>
+</tr>
+<tr>
+<td><strong>Participating</strong></td>
+<td>Investor</td>
+<td>Lower</td>
+<td>Fixed dividend + possible extra</td>
+</tr>
+<tr>
+<td><strong>Convertible</strong></td>
+<td>Investor</td>
+<td>Lower</td>
+<td>Converts to common; price tracks the common</td>
+</tr>
+<tr>
+<td><strong>Callable</strong></td>
+<td>Issuer</td>
+<td><strong>Higher</strong></td>
+<td>Called when rates <strong>fall</strong>; call/reinvestment risk</td>
+</tr>
+<tr>
+<td><strong>Adjustable-rate</strong></td>
+<td>Investor</td>
+<td>Floats</td>
+<td>Price stays near par; <strong>least</strong> rate risk</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Convertible</strong> — conversion is not taxable; the only preferred with real growth potential.</li>
+<li><strong>Call protection</strong> — a period when the issue can't be called; call premium partly compensates holders.</li>
+</ul>
+<h3><span class="sn">3.2.3</span>Preferred vs. common vs. bonds</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Common</th>
+<th>Preferred</th>
+<th>Bond</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Type</td>
+<td>Equity</td>
+<td>Equity</td>
+<td>Debt</td>
+</tr>
+<tr>
+<td>Payment</td>
+<td>Variable, not required</td>
+<td>Fixed, not required</td>
+<td>Fixed, <strong>legally required</strong></td>
+</tr>
+<tr>
+<td>Vote</td>
+<td>Yes</td>
+<td>Usually no</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Maturity</td>
+<td>None</td>
+<td>None</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Liquidation</td>
+<td>Last</td>
+<td>After creditors, before common</td>
+<td>Before all stockholders</td>
+</tr>
+<tr>
+<td>Rate sensitivity</td>
+<td>Low/indirect</td>
+<td>High</td>
+<td>High</td>
+</tr>
+</tbody>
+</table>
+<h3><span class="sn">3.2.4</span>Suitability</h3>
+<ul>
+<li><strong>Income, ahead of common</strong> → preferred. <strong>Income + growth</strong> → convertible preferred. <strong>Income + least rate risk</strong> → adjustable-rate.</li>
+<li><strong>Not suitable</strong> for capital appreciation (unless convertible) or for someone who needs a payment the issuer is legally bound to make (use a bond).</li>
+</ul>
+<h2><span class="sn">Section 3.3</span>Numbers to memorize</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Typical preferred par</td>
+<td>$100 (sometimes $25 or $50)</td>
+</tr>
+<tr>
+<td>Dividend frequency</td>
+<td>Quarterly</td>
+</tr>
+<tr>
+<td>6% on $100 par</td>
+<td>$6/year = $1.50/quarter</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="sn">Section 3.4</span>Formulas</h2>
+<pre><code>Annual dividend = Rate × Par
+</code></pre>
+<p>7% × $100 par = $7/year ($1.75 quarterly).</p>
+<pre><code>Current yield = Annual dividend ÷ Market price
+</code></pre>
+<p>$7 ÷ $87.50 = 8%.</p>
+<pre><code>Price after a rate change ≈ Annual dividend ÷ New market yield
+</code></pre>
+<p>$6 dividend, yields rise to 8% → $6 ÷ 0.08 = $75.</p>
+<pre><code>Cumulative payout before common = Arrears + Current
+</code></pre>
+<p>$5 cumulative, 2 years skipped → $5 + $5 + $5 = $15 before any common dividend.</p>
+<pre><code>Conversion ratio = Par ÷ Conversion price;  Parity of common = Preferred price ÷ Ratio
+</code></pre>
+<p>$100 par at $25 → 4 shares; preferred at $120 → common parity $30.</p>
+<h2><span class="sn">Section 3.5</span>Exam traps</h2>
+<ul>
+<li><strong>Trap:</strong> Preferred dividends are guaranteed like bond interest → <strong>Truth:</strong> they must be declared; only bond interest is a legal obligation.</li>
+<li><strong>Trap:</strong> Callable preferred pays less because it's "safer" → <strong>Truth:</strong> callable helps the issuer, so it pays <strong>more</strong>.</li>
+<li><strong>Trap:</strong> Issuers call preferred when rates rise → <strong>Truth:</strong> they call when rates <strong>fall</strong>, to refinance cheaper.</li>
+<li><strong>Trap:</strong> Non-cumulative holders get missed dividends later → <strong>Truth:</strong> only cumulative preferred builds arrears.</li>
+<li><strong>Trap:</strong> Preferred is the best choice for capital growth → <strong>Truth:</strong> fixed dividend caps growth; only convertible tracks the common.</li>
+<li><strong>Trap:</strong> Preferred has the same rate risk whatever the type → <strong>Truth:</strong> adjustable-rate preferred stays near par.</li>
+<li><strong>Trap:</strong> Individuals benefit most from preferred's tax treatment → <strong>Truth:</strong> the dividends-received deduction is for corporations.</li>
+</ul>
+<h2><span class="sn">Section 3.6</span>Memory hooks</h2>
+<ul>
+<li><strong>"Cumulative catches up"</strong> — arrears pile up and must be cleared first.</li>
+<li><strong>Investor perk = issuer pays less; issuer perk = issuer pays more.</strong></li>
+<li><strong>Adjustable = Anchored at par.</strong></li>
+<li><strong>Preferred sits in the middle</strong> — bonds above it, common below.</li>
+</ul></section><section class="article"><h1><span class="an">Article IV</span>Debt Securities (Bond Fundamentals)</h1><div class="purpose"><span class="lbl">Purpose.</span> A bond is a loan with a fixed coupon, so its price moves opposite to interest rates — and every yield, risk and feature follows from that.</div>
+<h2><span class="sn">Section 4.1</span>The big ideas</h2>
+<ol>
+<li><strong>Rates up, prices down</strong> — the fixed coupon becomes less attractive as rates rise; long maturities and low coupons swing the most (zeros most of all).</li>
+<li><strong>Discount bonds earn a bonus at maturity, premium bonds give some back</strong> — which fixes the order of nominal, current, YTM and YTC yields.</li>
+<li><strong>Who controls the option?</strong> — a call helps the issuer (higher coupon, exercised when rates fall); a put helps the investor (lower coupon, exercised when rates rise).</li>
+<li><strong>Bondholders are creditors</strong> — no vote, but paid before all stockholders; credit ratings measure the chance they won't be paid.</li>
+<li><strong>Match the risk to the need</strong> — rising rates → short/floating/puttable; known future lump sum → zero-coupon; maximum safety → Treasuries.</li>
+</ol>
+<h2><span class="sn">Section 4.2</span>Must-know facts</h2>
+<h3><span class="sn">4.2.1</span>Basics and quotes</h3>
+<ul>
+<li><strong>Par</strong> — $1,000; <strong>coupon</strong> fixed, usually paid semiannually (5% = $25 every six months).</li>
+<li><strong>Indenture</strong> — the contract, enforced by a <strong>trustee</strong>; required by the <strong>Trust Indenture Act of 1939</strong> for corporate issues over $50 million.</li>
+<li><strong>Term bond</strong> — one maturity date, quoted on <strong>price</strong>. <strong>Serial bond</strong> — staggered maturities (munis), quoted on <strong>yield (basis)</strong>.</li>
+<li><strong>Quotes</strong> — % of par; 1 point = $10. Corporates/munis in <strong>1/8ths</strong>; Treasuries in <strong>1/32nds</strong> (101.24 = 101 24/32 = $1,017.50).</li>
+<li><strong>Accrued interest</strong> — buyer pays seller from last coupon <strong>up to but not including settlement</strong>. Corporate/muni <strong>30/360</strong>; government <strong>actual/365</strong>. Defaulted bonds and zeros trade <strong>flat</strong>.</li>
+<li><strong>Form</strong> — registered/book-entry today; <strong>bearer</strong> bonds no longer issued (since 1982).</li>
+</ul>
+<h3><span class="sn">4.2.2</span>Ratings and risks</h3>
+<ul>
+<li><strong>Investment grade</strong> — AAA, AA, A, <strong>BBB</strong> (S&amp;P/Fitch) = Aaa, Aa, A, <strong>Baa</strong> (Moody's). Below = junk/high-yield.</li>
+<li><strong>Interest-rate risk</strong> — worst for long-term, low-coupon bonds.</li>
+<li><strong>Reinvestment risk</strong> — worst for callable, high-coupon bonds when rates fall; <strong>zeros have none</strong>.</li>
+<li><strong>Inflation risk</strong> — worst for long-term fixed bonds.</li>
+<li><strong>Credit spread</strong> — corporate minus Treasury yield; <strong>widens</strong> when defaults are feared, narrows in good times.</li>
+</ul>
+<h3><span class="sn">4.2.3</span>Features</h3>
+<ul>
+<li><strong>Callable</strong> — higher coupon; called when rates fall. <strong>Sinking fund</strong> retires bonds over time. <strong>Pre-refunded</strong> bonds are backed by escrowed Treasuries — very safe.</li>
+<li><strong>Puttable</strong> — investor sells back at par; lower coupon; put when rates rise.</li>
+<li><strong>Convertible</strong> — exchange into common; lower coupon; <strong>anti-dilution</strong> adjusts for splits.</li>
+<li><strong>Zero-coupon</strong> — deep discount, matures at par; most rate-sensitive; annual accretion taxed as <strong>phantom income</strong> (not for muni zeros) → good in tax-deferred accounts.</li>
+<li><strong>Floating-rate</strong> — coupon resets; price stays near par.</li>
+</ul>
+<h3><span class="sn">4.2.4</span>Trading</h3>
+<ul>
+<li><strong>Mostly OTC</strong> — dealer bid/ask; markups must be fair; FINRA <strong>5% policy</strong> is a guideline, not a rule.</li>
+<li><strong>Reporting</strong> — corporates to <strong>TRACE</strong> within 15 minutes; munis to <strong>MSRB</strong> (RTRS/EMMA).</li>
+<li><strong>Issuance</strong> — corporates need a prospectus ('33 Act); munis are exempt and use an <strong>official statement</strong>; Treasuries sold at auction.</li>
+<li><strong>Yield to worst</strong> — confirmation of a callable bond must show the lowest yield.</li>
+</ul>
+<h3><span class="sn">4.2.5</span>Yield relationships</h3>
+<table>
+<thead>
+<tr>
+<th>Bond at</th>
+<th>Yield order</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Discount</strong></td>
+<td>Nominal &lt; CY &lt; YTM &lt; YTC</td>
+</tr>
+<tr>
+<td><strong>Par</strong></td>
+<td>All equal</td>
+</tr>
+<tr>
+<td><strong>Premium</strong></td>
+<td>Nominal &gt; CY &gt; YTM &gt; YTC</td>
+</tr>
+</tbody>
+</table>
+<h3><span class="sn">4.2.6</span>Yield curve and strategies</h3>
+<ul>
+<li><strong>Normal</strong> — long &gt; short (typical). <strong>Flat</strong> — roughly equal. <strong>Inverted</strong> — short &gt; long; recession signal.</li>
+<li><strong>Ladder</strong> — staggered maturities. <strong>Barbell</strong> — short + long only. <strong>Bullet</strong> — all mature together.</li>
+</ul>
+<h2><span class="sn">Section 4.3</span>Numbers to memorize</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Par value</td>
+<td>$1,000</td>
+</tr>
+<tr>
+<td>1 point</td>
+<td>$10 (1% of par)</td>
+</tr>
+<tr>
+<td>1/8 point</td>
+<td>$1.25</td>
+</tr>
+<tr>
+<td>1 basis point</td>
+<td>0.01% (100 bp = 1%)</td>
+</tr>
+<tr>
+<td>Coupon payments</td>
+<td>Semiannual</td>
+</tr>
+<tr>
+<td>Corporate/muni day count</td>
+<td>30/360</td>
+</tr>
+<tr>
+<td>Government day count</td>
+<td>Actual/365</td>
+</tr>
+<tr>
+<td>Settlement (corporate, muni, Treasury)</td>
+<td>T+1</td>
+</tr>
+<tr>
+<td>TRACE reporting</td>
+<td>Within 15 minutes</td>
+</tr>
+<tr>
+<td>Lowest investment grade</td>
+<td>BBB / Baa</td>
+</tr>
+<tr>
+<td>Trust Indenture Act threshold</td>
+<td>Over $50 million</td>
+</tr>
+<tr>
+<td>Markup guideline</td>
+<td>5%</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="sn">Section 4.4</span>Formulas</h2>
+<pre><code>Dollar price = Quote (% of par) × $10
+</code></pre>
+<p>98 1/8 → 98.125 × $10 = $981.25.</p>
+<pre><code>Current yield = Annual interest ÷ Market price
+</code></pre>
+<p>6% bond at $900 → $60 ÷ $900 = 6.67%.</p>
+<pre><code>Accrued interest = Par × Coupon × Days ÷ 360   (count to the day BEFORE settlement)
+</code></pre>
+<p>6% bond, last coupon Jan 1, settles Mar 16 → 30 + 30 + 15 = 75 days → $60 × 75/360 = $12.50.</p>
+<pre><code>YTM ≈ [Annual interest + (Par − Price) ÷ Years] ÷ [(Par + Price) ÷ 2]
+</code></pre>
+<p>6%, 10 years, price $900 → ($60 + $10) ÷ $950 ≈ 7.37%.</p>
+<pre><code>Conversion ratio = Par ÷ Conversion price;  Bond parity = Stock price × Ratio
+</code></pre>
+<p>$1,000 ÷ $40 = 25 shares; stock at $44 → parity $1,100.</p>
+<h2><span class="sn">Section 4.5</span>Exam traps</h2>
+<ul>
+<li><strong>Trap:</strong> Rising rates raise bond prices → <strong>Truth:</strong> rates and prices move inversely; yields and rates move together.</li>
+<li><strong>Trap:</strong> A high-coupon or short bond is most rate-sensitive → <strong>Truth:</strong> long maturity, low coupon (zeros) swing most.</li>
+<li><strong>Trap:</strong> For a premium bond, YTM is the lowest yield → <strong>Truth:</strong> YTC is lowest, and dealers quote yield to worst.</li>
+<li><strong>Trap:</strong> Zeros are tax-free until maturity → <strong>Truth:</strong> the yearly accretion is taxed as phantom income (except muni zeros).</li>
+<li><strong>Trap:</strong> Puttable bonds pay more because of the extra feature → <strong>Truth:</strong> a put helps the investor, so the coupon is <strong>lower</strong>.</li>
+<li><strong>Trap:</strong> BB is the lowest investment grade → <strong>Truth:</strong> BBB/Baa is; BB/Ba is junk.</li>
+<li><strong>Trap:</strong> Accrued interest counts through settlement date → <strong>Truth:</strong> up to but not including settlement.</li>
+<li><strong>Trap:</strong> Treasury 98.16 means $981.60 → <strong>Truth:</strong> 16/32 → 98.5% = $985.00.</li>
+<li><strong>Trap:</strong> An inverted curve signals expansion → <strong>Truth:</strong> short above long is a classic recession warning.</li>
+</ul>
+<h2><span class="sn">Section 4.6</span>Memory hooks</h2>
+<ul>
+<li><strong>See-saw</strong> — rates on one end, prices on the other.</li>
+<li><strong>"Discount climbs, premium declines"</strong> — reading left to right N, CY, YTM, YTC.</li>
+<li><strong>Call = Company's choice; Put = Purchaser's protection.</strong></li>
+<li><strong>Zeros: zero coupons, zero reinvestment risk, max rate risk.</strong></li>
+</ul></section><section class="article"><h1><span class="an">Article V</span>Corporate Debt</h1><div class="purpose"><span class="lbl">Purpose.</span> Corporate debt is ranked by what backs it and when it matures — short-term discount paper, secured vs. unsecured bonds, convertibles that track the stock, and a strict pecking order in bankruptcy.</div>
+<h2><span class="sn">Section 5.1</span>The big ideas</h2>
+<ol>
+<li><strong>Collateral sets safety and yield.</strong> Secured bonds (real estate, equipment, securities) are safer and pay less than unsecured debentures; subordinated debt pays the most because it stands last among creditors.</li>
+<li><strong>Money market = one year or less, bought at a discount.</strong> If you know the issuer (corporation, bank, dealer, Treasury) you can pick the instrument.</li>
+<li><strong>A convertible is a bond with a stock option inside.</strong> Lower coupon in exchange for upside; its price follows the bond floor when the stock is low and parity when the stock is high.</li>
+<li><strong>Liquidation is strict priority.</strong> Each class is paid in full before the next gets anything; creditors always beat owners.</li>
+<li><strong>"Euro" means "outside the home country," not the euro.</strong> Where a bond is issued decides SEC registration; the currency decides currency risk.</li>
+</ol>
+<h2><span class="sn">Section 5.2</span>Must-know facts</h2>
+<h3><span class="sn">5.2.1</span>Money-market instruments</h3>
+<table>
+<thead>
+<tr>
+<th>Instrument</th>
+<th>Issuer</th>
+<th>Key fact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Commercial paper</strong></td>
+<td>Corporations</td>
+<td>Unsecured; ≤ 270 days → exempt from 1933 Act registration</td>
+</tr>
+<tr>
+<td><strong>Negotiable (jumbo) CD</strong></td>
+<td>Banks</td>
+<td>$100,000+; tradable; interest at maturity</td>
+</tr>
+<tr>
+<td><strong>Banker's acceptance</strong></td>
+<td>Bank-guaranteed draft</td>
+<td>Finances <strong>import/export</strong></td>
+</tr>
+<tr>
+<td><strong>Repo</strong></td>
+<td>Dealers</td>
+<td>Sell now, buy back higher = collateralized loan; reverse repo = other side</td>
+</tr>
+<tr>
+<td><strong>Fed funds</strong></td>
+<td>Banks</td>
+<td>Overnight loans of excess reserves</td>
+</tr>
+</tbody>
+</table>
+<h3><span class="sn">5.2.2</span>Secured vs. unsecured bonds</h3>
+<ul>
+<li><strong>Mortgage bond</strong> — backed by real estate/plant; common for utilities.</li>
+<li><strong>Equipment trust certificate</strong> — backed by <em>movable</em> equipment (railcars, aircraft); trustee holds title.</li>
+<li><strong>Collateral trust bond</strong> — backed by securities the issuer owns, held by a trustee.</li>
+<li><strong>Debenture</strong> — unsecured, full faith and credit of issuer; holders are general creditors.</li>
+<li><strong>Subordinated debenture</strong> — ranks behind other debentures; higher yield; often convertible.</li>
+<li><strong>Guaranteed bond</strong> — another company (usually the parent) guarantees; quality = guarantor's.</li>
+<li><strong>Income (adjustment) bond</strong> — pays only if earned; issued in reorganization; <strong>trades flat</strong>.</li>
+<li><strong>Debt vs. equity for the issuer</strong> — interest is tax-deductible and doesn't dilute; but it's a fixed obligation that adds leverage.</li>
+</ul>
+<h3><span class="sn">5.2.3</span>Convertibles</h3>
+<ul>
+<li><strong>Lower coupon</strong> than straight debt; issuer saves interest and conversion retires the debt.</li>
+<li><strong>Investment value (bond floor)</strong> — when stock is far below conversion price, the bond trades on its yield.</li>
+<li><strong>Anti-dilution</strong> — conversion price adjusts for splits/stock dividends.</li>
+<li><strong>Conversion is not taxable</strong> — bond's cost basis carries to the shares.</li>
+<li><strong>Forced conversion</strong> — issuer calls the bond when conversion value exceeds the call price.</li>
+<li><strong>Arbitrage</strong> — bond price below parity → buy bond, convert.</li>
+</ul>
+<h3><span class="sn">5.2.4</span>Liquidation order</h3>
+<ol>
+<li><strong>Secured creditors</strong> (to the value of collateral; any shortfall becomes a general claim)</li>
+<li><strong>Administrative costs, wages, taxes</strong></li>
+<li><strong>General creditors</strong> (debentures, suppliers)</li>
+<li><strong>Subordinated debentures</strong></li>
+<li><strong>Preferred stock</strong></li>
+<li><strong>Common stock</strong>
+- <strong>Chapter 11</strong> — reorganize and keep operating; <strong>Chapter 7</strong> — liquidate.</li>
+</ol>
+<h3><span class="sn">5.2.5</span>Trading &amp; bank products</h3>
+<ul>
+<li><strong>Corporates trade mostly OTC</strong>; reported to <strong>TRACE</strong> within 15 minutes; markups disclosed on retail confirms.</li>
+<li><strong>"XYZ 5s of '38"</strong> — 5% coupon, matures 2038, $25 every six months.</li>
+<li><strong>FDIC</strong> — $250,000 per depositor, per bank, per ownership category; CDs are not SIPC-covered.</li>
+<li><strong>Brokered CDs</strong> — FDIC-insured, may be callable, secondary-market price can be below par.</li>
+<li><strong>Market-linked CDs</strong> — principal protected only if held to maturity.</li>
+</ul>
+<h3><span class="sn">5.2.6</span>Offshore bonds</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Issued</th>
+<th>Currency</th>
+<th>SEC-registered?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Eurodollar bond</strong></td>
+<td>Outside US</td>
+<td>USD</td>
+<td>No; pays <strong>annual</strong> interest</td>
+</tr>
+<tr>
+<td><strong>Yankee bond</strong></td>
+<td>In US, foreign issuer</td>
+<td>USD</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>- <strong>Eurodollars</strong> — USD deposits in banks outside the US; no FDIC, no US reserve requirements; benchmark now SOFR (replaced LIBOR).</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2><span class="sn">Section 5.3</span>Numbers to memorize</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Money-market maturity</td>
+<td>1 year or less</td>
+</tr>
+<tr>
+<td>Commercial paper max maturity</td>
+<td>270 days</td>
+</tr>
+<tr>
+<td>Banker's acceptance max maturity</td>
+<td>270 days</td>
+</tr>
+<tr>
+<td>Negotiable CD minimum</td>
+<td>$100,000</td>
+</tr>
+<tr>
+<td>FDIC coverage</td>
+<td>$250,000 per depositor/bank/category</td>
+</tr>
+<tr>
+<td>Corporate bond quote increment</td>
+<td>1/8 point = $1.25 per $1,000</td>
+</tr>
+<tr>
+<td>1 bond point</td>
+<td>$10</td>
+</tr>
+<tr>
+<td>TRACE reporting</td>
+<td>15 minutes</td>
+</tr>
+<tr>
+<td>Settlement</td>
+<td>T+1</td>
+</tr>
+<tr>
+<td>Accrued interest basis</td>
+<td>30/360</td>
+</tr>
+<tr>
+<td>Eurodollar bond interest</td>
+<td>Annual</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="sn">Section 5.4</span>Formulas</h2>
+<pre><code>Conversion ratio = Par ÷ Conversion price
+</code></pre>
+<p>$1,000 ÷ $40 = 25 shares.</p>
+<pre><code>Parity price of bond = Stock price × Conversion ratio
+Parity price of stock = Bond price ÷ Conversion ratio
+</code></pre>
+<p>Ratio 25, stock $44 → bond parity $1,100; bond $1,050 → stock parity $42.</p>
+<pre><code>Accrued interest = Annual interest × Days ÷ 360   (count to the day BEFORE settlement)
+</code></pre>
+<p>6% bond, J&amp;J 1, settles Mar 16: 30 + 30 + 15 = 75 days → $60 × 75/360 = $12.50.</p>
+<pre><code>Dollar price = Quote (% of par) × $10
+</code></pre>
+<p>97 ⅝ → $976.25.</p>
+<h2><span class="sn">Section 5.5</span>Exam traps</h2>
+<ul>
+<li><strong>Trap:</strong> Commercial paper stops at 270 days because of a Fed rule → <strong>Truth:</strong> 270 days or less is exempt from SEC registration.</li>
+<li><strong>Trap:</strong> Equipment trust certificates are backed by real estate → <strong>Truth:</strong> movable equipment; mortgage bonds use real estate, collateral trust bonds use securities.</li>
+<li><strong>Trap:</strong> Subordinated debentures are paid before ordinary debentures → <strong>Truth:</strong> they rank behind general creditors, just ahead of preferred.</li>
+<li><strong>Trap:</strong> Converting a bond to stock is a taxable sale → <strong>Truth:</strong> no tax; the basis carries over.</li>
+<li><strong>Trap:</strong> Income bonds pay accrued interest like other bonds → <strong>Truth:</strong> they trade flat.</li>
+<li><strong>Trap:</strong> Corporate bonds are quoted in 32nds → <strong>Truth:</strong> corporates in 1/8ths; Treasuries in 32nds.</li>
+<li><strong>Trap:</strong> Eurodollar bonds are SEC-registered or carry currency risk for a dollar investor → <strong>Truth:</strong> unregistered, and no currency risk in USD.</li>
+<li><strong>Trap:</strong> A $1 million jumbo CD is fully FDIC-insured → <strong>Truth:</strong> insurance still caps at $250,000.</li>
+</ul>
+<h2><span class="sn">Section 5.6</span>Memory hooks</h2>
+<ul>
+<li><strong>"BA = Buy Abroad"</strong> — banker's acceptances finance foreign trade.</li>
+<li><strong>"ETC = Equipment That Can move."</strong></li>
+<li><strong>Lenders before owners; collateral before everyone</strong> — common stock is always last.</li>
+<li><strong>Yankee comes to America</strong> (registered here); <strong>Eurodollar leaves America</strong> (unregistered).</li>
+<li><strong>Parity: stock × ratio up, bond ÷ ratio down.</strong></li>
+</ul></section><section class="article"><h1><span class="an">Article VI</span>Municipal Debt</h1><div class="purpose"><span class="lbl">Purpose.</span> Munis trade lower yields for federally tax-free interest, so suitability hinges on tax bracket and account type, credit hinges on G.O. (taxes) vs. revenue (project), and the rules come from the MSRB but are enforced by others.</div>
+<h2><span class="sn">Section 6.1</span>The big ideas</h2>
+<ol>
+<li><strong>The tax exemption is the product.</strong> Only the <em>interest</em> is federally tax-free; everything about who should buy munis (high bracket, taxable account) follows from that.</li>
+<li><strong>Ask "what pays the bondholder?"</strong> Taxes → G.O. (voter approval, debt limits, safer). Project user fees → revenue bond (feasibility study, coverage, higher yield).</li>
+<li><strong>Compare with TEY, not raw yield.</strong> A lower muni yield can beat a higher taxable yield once the bracket is applied.</li>
+<li><strong>Exempt from registration, not from fraud rules.</strong> Official statement replaces the prospectus; the MSRB writes rules but cannot enforce them.</li>
+<li><strong>Notes are named for their repayment source.</strong> TAN = taxes, RAN = revenues, BAN = future bond sale, GAN = grants.</li>
+</ol>
+<h2><span class="sn">Section 6.2</span>Must-know facts</h2>
+<h3><span class="sn">6.2.1</span>Taxation</h3>
+<ul>
+<li><strong>Interest</strong> — exempt from federal tax; state/local exempt usually only for <strong>in-state</strong> residents.</li>
+<li><strong>Territory bonds</strong> (Puerto Rico, Guam, USVI) — triple tax-exempt for <strong>all</strong> US investors.</li>
+<li><strong>Capital gains</strong> — fully taxable.</li>
+<li><strong>Private activity bonds</strong> (stadiums, IDRs) — may be subject to <strong>AMT</strong>.</li>
+<li><strong>OID muni</strong> — discount accretes tax-free; <strong>market discount</strong> — taxed as ordinary income when realized.</li>
+<li><strong>Premium muni</strong> — premium must be amortized, lowers basis, not deductible; held to maturity at par → no gain, no loss.</li>
+</ul>
+<h3><span class="sn">6.2.2</span>G.O. vs. revenue</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><strong>G.O. bond</strong></th>
+<th><strong>Revenue bond</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Backing</td>
+<td>Full faith, credit &amp; taxing power</td>
+<td>Revenue of a specific project</td>
+</tr>
+<tr>
+<td>Voter approval / debt limits</td>
+<td>Usually yes</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Key analysis</td>
+<td>Tax base, debt per capita, overlapping debt</td>
+<td>Feasibility study, coverage ratio, covenants</td>
+</tr>
+<tr>
+<td>Usual sale method</td>
+<td>Competitive bid</td>
+<td>Negotiated</td>
+</tr>
+<tr>
+<td>Yield</td>
+<td>Lower</td>
+<td>Higher</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Ad valorem (property) tax</strong> — main source for local G.O.s; states rely on income and sales taxes.</li>
+<li><strong>Overlapping debt</strong> — debt of other jurisdictions (county, school district) on the same taxpayers.</li>
+<li><strong>Double-barreled</strong> — revenue bond also backed by taxing power; analyzed as a G.O.</li>
+<li><strong>Rate covenant</strong> — fees will cover expenses and debt service; <strong>additional-bonds test</strong> limits new parity debt.</li>
+<li><strong>Flow of funds (net revenue pledge)</strong> — operations &amp; maintenance first, then debt service, then reserves.</li>
+</ul>
+<h3><span class="sn">6.2.3</span>Revenue-bond variants</h3>
+<ul>
+<li><strong>IDR/IDB</strong> — lease payments from a private company; credit = the company; usually AMT.</li>
+<li><strong>Special tax</strong> — a specific tax (gas, tobacco, hotel); <strong>special assessment</strong> — charges on benefited properties only.</li>
+<li><strong>Moral obligation</strong> — legislature <em>may</em> appropriate if short; not legally binding.</li>
+<li><strong>PHA/NHA</strong> — backed by the US government; safest muni.</li>
+</ul>
+<h3><span class="sn">6.2.4</span>Short-term notes</h3>
+<ul>
+<li><strong>TAN</strong> — future taxes; <strong>RAN</strong> — non-tax revenues; <strong>TRAN</strong> — both; <strong>BAN</strong> — proceeds of a future bond issue; <strong>GAN</strong> — grants; <strong>CLN</strong> — permanent financing after construction.</li>
+<li><strong>Ratings</strong> — Moody's MIG 1–3 (VMIG for variable-rate demand notes); S&amp;P SP-1 to SP-3.</li>
+<li><strong>VRDO</strong> — rate resets daily/weekly with a <strong>put</strong> at par → treated as money-market.</li>
+</ul>
+<h3><span class="sn">6.2.5</span>Regulation &amp; trading</h3>
+<ul>
+<li><strong>Official statement</strong> — the disclosure document; final OS due by settlement (G-32).</li>
+<li><strong>Legal opinion</strong> — bond counsel; <strong>unqualified</strong> = no reservations (good).</li>
+<li><strong>MSRB</strong> — rulemaker, no enforcement; <strong>FINRA, SEC, bank regulators</strong> enforce.</li>
+<li><strong>EMMA</strong> — official statements, disclosures, trade prices; <strong>RTRS</strong> receives trade reports.</li>
+<li><strong>Syndicate order priority</strong> — pre-sale → group net → designated → member.</li>
+<li><strong>Quotes</strong> — serial bonds on yield (basis); term bonds on price.</li>
+<li><strong>Key MSRB rules</strong> — G-17 fair dealing; G-19 suitability; G-20 gifts; G-30 fair pricing/markups; G-32 OS delivery; G-37 political contributions.</li>
+</ul>
+<h3><span class="sn">6.2.6</span>Suitability</h3>
+<ul>
+<li><strong>Best buyer</strong> — high bracket, taxable account, wants tax-free income, often in-state.</li>
+<li><strong>Poor fit</strong> — low bracket, IRA/401(k), growth seekers.</li>
+<li><strong>Muni-specific risks</strong> — legislative (tax-law change), liquidity (thin market), call (often 10 years after issue).</li>
+</ul>
+<h2><span class="sn">Section 6.3</span>Numbers to memorize</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>G-37 contribution limit</td>
+<td>$250 per election, only to candidates you can vote for</td>
+</tr>
+<tr>
+<td>G-37 penalty</td>
+<td>2-year ban on negotiated business with that issuer</td>
+</tr>
+<tr>
+<td>G-20 gift limit</td>
+<td>$300 per person per year</td>
+</tr>
+<tr>
+<td>1 mill</td>
+<td>$1 per $1,000 of assessed value (0.1%)</td>
+</tr>
+<tr>
+<td>Trade reporting to RTRS</td>
+<td>15 minutes</td>
+</tr>
+<tr>
+<td>Settlement</td>
+<td>T+1</td>
+</tr>
+<tr>
+<td>Accrued interest basis</td>
+<td>30/360</td>
+</tr>
+<tr>
+<td>Note maturity</td>
+<td>Typically under 12 months (up to 3 years)</td>
+</tr>
+<tr>
+<td>Typical first call</td>
+<td>10 years after issue</td>
+</tr>
+<tr>
+<td>Bank-qualified bonds</td>
+<td>≤ $10 million per year; banks deduct 80% of carrying cost</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="sn">Section 6.4</span>Formulas</h2>
+<pre><code>Tax-equivalent yield = Muni yield ÷ (1 − Tax bracket)
+</code></pre>
+<p>3.4% muni, 32% bracket → 3.4 ÷ 0.68 = 5.0%.</p>
+<pre><code>Tax-free equivalent = Taxable yield × (1 − Tax bracket)
+</code></pre>
+<p>6% corporate, 24% bracket → 6 × 0.76 = 4.56%.</p>
+<pre><code>Debt service coverage = Net revenue ÷ Annual debt service
+</code></pre>
+<p>($12M revenue − $4M O&amp;M) ÷ $4M debt service = 2.0×.</p>
+<pre><code>Property tax = Assessed value ÷ 1,000 × Mills
+</code></pre>
+<p>$300,000 at 10 mills → $3,000.</p>
+<h2><span class="sn">Section 6.5</span>Exam traps</h2>
+<ul>
+<li><strong>Trap:</strong> Selling a muni at a profit is tax-free → <strong>Truth:</strong> only interest is exempt; capital gains are taxed.</li>
+<li><strong>Trap:</strong> Any muni is state-tax-free for everyone → <strong>Truth:</strong> only in-state residents, except territory bonds.</li>
+<li><strong>Trap:</strong> The MSRB enforces its rules → <strong>Truth:</strong> FINRA, the SEC and bank regulators enforce them.</li>
+<li><strong>Trap:</strong> Revenue bonds need voter approval → <strong>Truth:</strong> G.O.s do; revenue bonds don't pledge taxes.</li>
+<li><strong>Trap:</strong> Munis are a safe choice for an IRA → <strong>Truth:</strong> the exemption is wasted in a tax-deferred account.</li>
+<li><strong>Trap:</strong> An MFP may give $250 to any candidate → <strong>Truth:</strong> only to one the MFP can vote for; any other gift triggers the ban.</li>
+<li><strong>Trap:</strong> Market discount on a muni is tax-free like OID → <strong>Truth:</strong> market discount is ordinary income.</li>
+<li><strong>Trap:</strong> A moral obligation bond legally binds the state → <strong>Truth:</strong> the legislature may, not must, appropriate.</li>
+</ul>
+<h2><span class="sn">Section 6.6</span>Memory hooks</h2>
+<ul>
+<li><strong>G.O. = Go to the voters</strong> (taxes pledged, so voters approve).</li>
+<li><strong>BAN = Bonds Are Next</strong> — repaid by the coming bond sale.</li>
+<li><strong>TEY: divide to go up</strong> — the taxable equivalent is always higher than the muni yield.</li>
+<li><strong>"Can't vote, can't give"</strong> — G-37.</li>
+<li><strong>Unqualified opinion = unquestioned</strong> (good).</li>
+</ul></section><section class="article"><h1><span class="an">Article VII</span>US Government Debt (and the Economy)</h1><div class="purpose"><span class="lbl">Purpose.</span> Treasuries carry no credit risk and are federally taxed but state-exempt; agency MBS add prepayment risk; and the Fed (monetary) and Congress/President (fiscal) steer rates and the economy that every other price reacts to.</div>
+<h2><span class="sn">Section 7.1</span>The big ideas</h2>
+<ol>
+<li><strong>Treasuries are the risk-free benchmark — for credit only.</strong> They still carry interest-rate, inflation and reinvestment risk; every other yield is a spread over them.</li>
+<li><strong>Treasury taxation is the mirror of munis.</strong> Federal tax yes, state and local no — except mortgage-backed agency securities, taxed at every level.</li>
+<li><strong>Mortgage securities move against the borrower's incentive.</strong> Rates fall → homeowners refinance (prepayment risk); rates rise → payments slow (extension risk).</li>
+<li><strong>Fed buys = money in = easier.</strong> Every Fed tool either adds reserves (ease) or drains them (tighten); open-market operations are the everyday lever.</li>
+<li><strong>Who acts decides the policy type.</strong> Fed → monetary (fast, money supply/rates); Congress &amp; President → fiscal (slow, taxes/spending).</li>
+</ol>
+<h2><span class="sn">Section 7.2</span>Must-know facts</h2>
+<h3><span class="sn">7.2.1</span>Treasury products</h3>
+<table>
+<thead>
+<tr>
+<th>Security</th>
+<th>Maturity</th>
+<th>Key fact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>T-bill</strong></td>
+<td>≤ 52 weeks</td>
+<td>Discount, matures at par; quoted on discount yield</td>
+</tr>
+<tr>
+<td><strong>T-note</strong></td>
+<td>2–10 years</td>
+<td>Semiannual coupon; quoted in 32nds</td>
+</tr>
+<tr>
+<td><strong>T-bond</strong></td>
+<td>20–30 years</td>
+<td>Semiannual coupon; quoted in 32nds</td>
+</tr>
+<tr>
+<td><strong>TIPS</strong></td>
+<td>5, 10, 30 years</td>
+<td>Principal adjusts with CPI; fixed rate × adjusted principal; phantom income taxed yearly; get greater of adjusted or original principal at maturity</td>
+</tr>
+<tr>
+<td><strong>STRIPS</strong></td>
+<td>Various</td>
+<td>Zero-coupon, <strong>direct</strong> Treasury obligation; no reinvestment risk; most rate-sensitive</td>
+</tr>
+<tr>
+<td><strong>Treasury receipts</strong></td>
+<td>Various</td>
+<td>Dealer-created zeros; <strong>not</strong> direct Treasury obligations</td>
+</tr>
+<tr>
+<td><strong>FRN</strong></td>
+<td>2 years</td>
+<td>Resets weekly to 13-week bill rate</td>
+</tr>
+<tr>
+<td><strong>Savings bonds (EE, I)</strong></td>
+<td>Up to 30 years</td>
+<td><strong>Non-negotiable</strong>; tax-deferred until redeemed</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Auctions</strong> — non-competitive bids accept the auction yield and are filled first; competitive bids name a yield.</li>
+<li><strong>Book-entry only</strong>; minimum <strong>$100</strong>; settle T+1; accrued interest <strong>actual/365</strong>.</li>
+<li><strong>T-bill quotes</strong> — higher discount yield = lower price; the bid yield is higher than the ask yield.</li>
+<li><strong>10-year Treasury</strong> — benchmark for mortgage rates; corporate spread over Treasuries = credit risk.</li>
+</ul>
+<h3><span class="sn">7.2.2</span>Agencies &amp; MBS</h3>
+<ul>
+<li><strong>Ginnie Mae (GNMA)</strong> — part of HUD; <strong>only</strong> agency with full faith and credit backing; monthly payments; $25,000 minimum.</li>
+<li><strong>Fannie Mae / Freddie Mac</strong> — publicly traded GSEs in conservatorship; implied, not legal, backing.</li>
+<li><strong>FHLB &amp; Farm Credit</strong> — interest exempt from state/local tax.</li>
+<li><strong>MBS &amp; CMO interest</strong> — taxable at federal, state and local levels; monthly payments of interest (taxable) plus principal (return of capital).</li>
+<li><strong>CMO tranches</strong> — <strong>PAC</strong> most predictable; <strong>companion/support</strong> absorbs prepayment swings; <strong>Z-tranche</strong> accrues like a zero.</li>
+</ul>
+<h3><span class="sn">7.2.3</span>Monetary policy &amp; rates</h3>
+<ul>
+<li><strong>Fed's dual mandate</strong> — stable prices and maximum employment.</li>
+<li><strong>FOMC</strong> — 12 voters: 7 governors + NY Fed president + 4 rotating regional presidents; meets 8 times a year.</li>
+<li><strong>Money supply</strong> — M1 = currency + checking (+ savings); M2 = M1 + small time deposits + retail money funds.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Rate</th>
+<th>Who lends to whom</th>
+<th>Set by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Fed funds</strong></td>
+<td>Bank → bank, overnight</td>
+<td>Market; FOMC sets <strong>target range</strong></td>
+</tr>
+<tr>
+<td><strong>Discount rate</strong></td>
+<td>Fed → member banks</td>
+<td>Fed <strong>directly</strong></td>
+</tr>
+<tr>
+<td><strong>Broker call</strong></td>
+<td>Bank → broker-dealer (margin loans)</td>
+<td>Banks</td>
+</tr>
+<tr>
+<td><strong>Prime</strong></td>
+<td>Bank → best corporate customers</td>
+<td>Banks</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Fed tool</th>
+<th>Ease</th>
+<th>Tighten</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Open-market operations</strong></td>
+<td>Buy securities</td>
+<td>Sell securities</td>
+<td>Most used</td>
+</tr>
+<tr>
+<td><strong>Discount rate</strong></td>
+<td>Lower</td>
+<td>Raise</td>
+<td>Signal</td>
+</tr>
+<tr>
+<td><strong>Reserve requirement</strong></td>
+<td>Lower</td>
+<td>Raise</td>
+<td>Most powerful, least used</td>
+</tr>
+<tr>
+<td><strong>Interest on reserves</strong></td>
+<td>Lower</td>
+<td>Raise</td>
+<td>Steers fed funds</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>QE</strong> — buy long Treasuries/MBS to push long rates down; <strong>QT</strong> — let holdings run off.</li>
+</ul>
+<h3><span class="sn">7.2.4</span>Economy &amp; fiscal policy</h3>
+<ul>
+<li><strong>Business cycle</strong> — expansion → peak → contraction → trough.</li>
+<li><strong>GDP</strong> — output inside the US regardless of owner (GNP = US-owned output anywhere).</li>
+<li><strong>CPI</strong> — consumer inflation; <strong>PPI</strong> — wholesale, tends to lead CPI. <strong>Stagflation</strong> — stagnant growth + high inflation.</li>
+<li><strong>Leading</strong> — stock market, building permits, durable-goods orders, initial jobless claims, M2, yield curve.</li>
+<li><strong>Coincident</strong> — GDP, industrial production, personal income, payrolls.</li>
+<li><strong>Lagging</strong> — unemployment rate, CPI, prime rate, corporate profits, consumer debt.</li>
+<li><strong>Weak dollar</strong> helps exporters; <strong>strong dollar</strong> helps importers and US travelers.</li>
+<li><strong>Theories</strong> — Keynesian = government spending; Monetarist = money supply; Supply-side = cut taxes and regulation.</li>
+<li><strong>Fiscal policy</strong> — taxes and spending; deficits can crowd out private borrowing.</li>
+</ul>
+<h2><span class="sn">Section 7.3</span>Numbers to memorize</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T-bill maturities</td>
+<td>4, 8, 13, 17, 26, 52 weeks</td>
+</tr>
+<tr>
+<td>T-note maturities</td>
+<td>2–10 years</td>
+</tr>
+<tr>
+<td>T-bond maturities</td>
+<td>20–30 years</td>
+</tr>
+<tr>
+<td>TIPS maturities</td>
+<td>5, 10, 30 years</td>
+</tr>
+<tr>
+<td>Treasury FRN</td>
+<td>2 years, resets weekly</td>
+</tr>
+<tr>
+<td>Treasury minimum</td>
+<td>$100</td>
+</tr>
+<tr>
+<td>1/32 of a point</td>
+<td>$0.3125 per $1,000</td>
+</tr>
+<tr>
+<td>Treasury accrued interest</td>
+<td>Actual/365</td>
+</tr>
+<tr>
+<td>Settlement</td>
+<td>T+1</td>
+</tr>
+<tr>
+<td>GNMA minimum</td>
+<td>$25,000</td>
+</tr>
+<tr>
+<td>FOMC</td>
+<td>12 members, 8 meetings a year</td>
+</tr>
+<tr>
+<td>Recession</td>
+<td>2 consecutive quarters of falling GDP</td>
+</tr>
+<tr>
+<td>Prime rate</td>
+<td>≈ fed funds + 3%</td>
+</tr>
+<tr>
+<td>Reserve requirement</td>
+<td>0% since 2020</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="sn">Section 7.4</span>Formulas</h2>
+<pre><code>Treasury price = (Handle + 32nds ÷ 32) × $10
+</code></pre>
+<p>99-16 → 99.5 × $10 = $995.</p>
+<pre><code>TIPS interest = Coupon rate × CPI-adjusted principal
+</code></pre>
+<p>2% coupon, CPI +5% → $1,050 × 2% = $21.</p>
+<h2><span class="sn">Section 7.5</span>Exam traps</h2>
+<ul>
+<li><strong>Trap:</strong> Treasury interest is state-taxable → <strong>Truth:</strong> federal only; state and local exempt.</li>
+<li><strong>Trap:</strong> Ginnie Mae interest is state-exempt like Treasuries → <strong>Truth:</strong> MBS interest is taxed at all levels.</li>
+<li><strong>Trap:</strong> Fannie Mae and Freddie Mac carry full US backing → <strong>Truth:</strong> only Ginnie Mae does.</li>
+<li><strong>Trap:</strong> The Fed sells securities to stimulate → <strong>Truth:</strong> it buys to ease, sells to tighten.</li>
+<li><strong>Trap:</strong> The discount rate is what banks charge each other → <strong>Truth:</strong> that's fed funds; discount is the Fed lending to banks.</li>
+<li><strong>Trap:</strong> Reserve requirements are the most-used tool → <strong>Truth:</strong> open-market operations; reserve changes are least used.</li>
+<li><strong>Trap:</strong> The unemployment rate is leading → <strong>Truth:</strong> it lags; initial jobless claims lead.</li>
+<li><strong>Trap:</strong> MBS prepayment risk rises when rates rise → <strong>Truth:</strong> when rates fall; rising rates bring extension risk.</li>
+<li><strong>Trap:</strong> A higher T-bill quote means a higher price → <strong>Truth:</strong> bills quote on yield; higher yield = lower price.</li>
+</ul>
+<h2><span class="sn">Section 7.6</span>Memory hooks</h2>
+<ul>
+<li><strong>Munis and Treasuries swap exemptions</strong> — munis skip federal tax, Treasuries skip state tax.</li>
+<li><strong>Ginnie = Government</strong> — the only one with the government's guarantee.</li>
+<li><strong>"Buy = Bigger money supply."</strong></li>
+<li><strong>Fed funds = bank to bank; Discount = Fed's window.</strong></li>
+<li><strong>Monetary = Money (Fed); Fiscal = Federal budget (Congress).</strong></li>
+</ul></section><section class="article"><h1><span class="an">Article VIII</span>Investment Companies</h1><div class="purpose"><span class="lbl">Purpose.</span> Funds pool investor money under the 1940 Act, and most questions turn on how a fund is bought, priced, charged for and taxed.</div>
+<h2><span class="sn">Section 8.1</span>The big ideas</h2>
+<ol>
+<li><strong>Where you trade it defines the fund.</strong> Open-end trades with the fund at NAV; closed-end and ETFs trade on an exchange at market price.</li>
+<li><strong>Sales charges are a percentage of POP.</strong> Every load and breakpoint calculation depends on that denominator.</li>
+<li><strong>Share class follows amount and horizon.</strong> A for big or long, C for short, B never for large sums.</li>
+<li><strong>Funds are tax conduits.</strong> Under Subchapter M the shareholder pays tax, even on reinvested distributions.</li>
+<li><strong>Structure creates the risk.</strong> UIT = no manager, ETN = no portfolio, leveraged ETF = daily reset.</li>
+</ol>
+<h2><span class="sn">Section 8.2</span>Must-know facts</h2>
+<h3><span class="sn">8.2.1</span>1940 Act structure</h3>
+<ul>
+<li><strong>Three types</strong> — face-amount certificate companies, UITs, management companies (open- or closed-end).</li>
+<li><strong>Diversified</strong> — 75-5-10: on 75% of assets, ≤ 5% in one issuer and ≤ 10% of its voting stock.</li>
+<li><strong>Board</strong> — ≥ 40% independent; hires adviser, custodian, transfer agent.</li>
+<li><strong>Transfer agent</strong> — issues/redeems shares, keeps records, sends distributions; <strong>custodian</strong> holds assets.</li>
+<li><strong>Shareholder vote</strong> — needed to change the investment objective, adviser contract or 12b-1 plan.</li>
+<li><strong>Money market</strong> — $1.00 NAV, not guaranteed; <strong>index fund</strong> — lowest expenses; <strong>muni fund</strong> — never in an IRA.</li>
+</ul>
+<h3><span class="sn">8.2.2</span>Open-end vs closed-end vs ETF</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Mutual fund</th>
+<th>Closed-end</th>
+<th>ETF</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shares</td>
+<td>Continuous</td>
+<td>Fixed, one IPO</td>
+<td>Created/redeemed by APs</td>
+</tr>
+<tr>
+<td>Traded</td>
+<td>With the fund</td>
+<td>Exchange</td>
+<td>Exchange</td>
+</tr>
+<tr>
+<td>Price</td>
+<td>Next NAV (+ load)</td>
+<td>Premium/discount to NAV</td>
+<td>Market ≈ NAV</td>
+</tr>
+<tr>
+<td>Cost</td>
+<td>Sales charge</td>
+<td>Commission</td>
+<td>Commission + spread</td>
+</tr>
+<tr>
+<td>Margin/short</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
+<h3><span class="sn">8.2.3</span>Mutual fund transactions</h3>
+<ul>
+<li><strong>Forward pricing</strong> — fills at the next NAV computed after receipt (4:00 pm ET).</li>
+<li><strong>Redemption</strong> — next NAV less any CDSC; paid within 7 days; taxable.</li>
+<li><strong>Prospectus</strong> — always required (continuous offering).</li>
+<li><strong>Breakpoints</strong> — individuals, spouses, minor children, trusts; NOT investment clubs.</li>
+<li><strong>Letter of intent</strong> — reduced charge now; 13 months; backdate 90 days; new money only.</li>
+<li><strong>Rights of accumulation</strong> — current value (appreciation counts) earns breakpoints on future purchases.</li>
+<li><strong>Breakpoint sale</strong> — selling just below a breakpoint or splitting across families: prohibited.</li>
+<li><strong>Exchange privilege</strong> — same family at NAV, no new load, still taxable.</li>
+</ul>
+<h3><span class="sn">8.2.4</span>Share classes</h3>
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>Load</th>
+<th>12b-1</th>
+<th>Fits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A</strong></td>
+<td>Front-end, breakpoints</td>
+<td>Low</td>
+<td>Large or long-term</td>
+</tr>
+<tr>
+<td><strong>B</strong></td>
+<td>Declining CDSC → converts to A</td>
+<td>~1%</td>
+<td>Small, long-term; never large</td>
+</tr>
+<tr>
+<td><strong>C</strong></td>
+<td>Level; 1% CDSC year 1</td>
+<td>~1%, never converts</td>
+<td>Short-term</td>
+</tr>
+</tbody>
+</table>
+<h3><span class="sn">8.2.5</span>Taxes</h3>
+<ul>
+<li><strong>Subchapter M</strong> — distribute ≥ 90% of net investment income → taxed only on what's kept.</li>
+<li><strong>Reinvested distributions</strong> — taxable; raise cost basis.</li>
+<li><strong>LT gain distributions</strong> — long-term regardless of shareholder's holding period.</li>
+</ul>
+<h3><span class="sn">8.2.6</span>ETFs, ETNs, UITs, risk measures</h3>
+<ul>
+<li><strong>Leveraged/inverse ETFs</strong> — reset daily; not buy-and-hold.</li>
+<li><strong>ETN</strong> — unsecured bank debt → issuer credit risk.</li>
+<li><strong>UIT</strong> — fixed, unmanaged; no board/adviser; redeemable units; terminates.</li>
+<li><strong>Beta</strong> — market risk (market = 1.0); <strong>alpha</strong> — return beyond what beta predicts; <strong>standard deviation</strong> — total volatility.</li>
+</ul>
+<h2><span class="sn">Section 8.3</span>Numbers to memorize</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diversified test</td>
+<td>75-5-10</td>
+</tr>
+<tr>
+<td>Net worth to go public</td>
+<td>$100,000</td>
+</tr>
+<tr>
+<td>Independent directors</td>
+<td>≥ 40%</td>
+</tr>
+<tr>
+<td>Max sales charge</td>
+<td>8.5% of POP</td>
+</tr>
+<tr>
+<td>12b-1 max / "no-load" max</td>
+<td>1.00% / 0.25%</td>
+</tr>
+<tr>
+<td>Redemption paid within</td>
+<td>7 days</td>
+</tr>
+<tr>
+<td>LOI window / backdate</td>
+<td>13 months / 90 days</td>
+</tr>
+<tr>
+<td>Subchapter M</td>
+<td>≥ 90%</td>
+</tr>
+<tr>
+<td>Class C CDSC</td>
+<td>1%, first year</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="sn">Section 8.4</span>Formulas</h2>
+<pre><code>NAV = (Total assets − Total liabilities) ÷ Shares outstanding
+</code></pre>
+<p>($520M − $20M) ÷ 25M = $20.00.</p>
+<pre><code>POP = NAV ÷ (1 − Sales charge %)
+</code></pre>
+<p>19 ÷ 0.95 = $20.00.</p>
+<pre><code>Sales charge % = (POP − NAV) ÷ POP
+</code></pre>
+<p>(25 − 23) ÷ 25 = 8%.</p>
+<pre><code>Total return = (End NAV − Begin NAV + Distributions) ÷ Begin NAV
+</code></pre>
+<p>(42 − 40 + 1.20) ÷ 40 = 8%.</p>
+<pre><code>Expense ratio = Operating expenses ÷ Average net assets
+</code></pre>
+<p>$6M ÷ $800M = 0.75%.</p>
+<h2><span class="sn">Section 8.5</span>Exam traps</h2>
+<ul>
+<li><strong>Trap:</strong> Sales charge % uses NAV → <strong>Truth:</strong> it uses POP.</li>
+<li><strong>Trap:</strong> Reinvested distributions aren't taxed → <strong>Truth:</strong> taxable; they raise basis.</li>
+<li><strong>Trap:</strong> A fund held 3 months pays short-term gains → <strong>Truth:</strong> LT distributions are long-term regardless.</li>
+<li><strong>Trap:</strong> ROA lowers charges on past purchases → <strong>Truth:</strong> ROA is prospective only.</li>
+<li><strong>Trap:</strong> Appreciation counts toward an LOI → <strong>Truth:</strong> only new money counts.</li>
+<li><strong>Trap:</strong> Class C suits a 20-year hold → <strong>Truth:</strong> its 12b-1 never ends — costliest long-term.</li>
+<li><strong>Trap:</strong> Closed-end funds redeem at NAV → <strong>Truth:</strong> they trade at a premium or discount.</li>
+<li><strong>Trap:</strong> A 3× ETF returns 3× the index for the year → <strong>Truth:</strong> only 3× the <em>daily</em> return.</li>
+</ul>
+<h2><span class="sn">Section 8.6</span>Memory hooks</h2>
+<ul>
+<li><strong>POP is on top</strong> — sales-charge math always divides by POP.</li>
+<li><strong>A = Amount, C = Close-out soon.</strong></li>
+<li><strong>LOI = new money, looking forward; ROA = rides appreciation.</strong></li>
+<li><strong>ETN = Exchange-Traded IOU</strong> — a promise, so credit risk.</li>
+</ul></section><section class="article"><h1><span class="an">Article IX</span>Alternative Pooled Investments</h1><div class="purpose"><span class="lbl">Purpose.</span> REITs, hedge funds and DPPs pool money outside the 1940 Act, and the exam tests who can buy them, what flows through for taxes, and how illiquid they are.</div>
+<h2><span class="sn">Section 9.1</span>The big ideas</h2>
+<ol>
+<li><strong>Losses flow through only in partnerships.</strong> REITs pass income but never losses; DPPs (and hedge fund LPs) pass both — the most-tested distinction.</li>
+<li><strong>Illiquidity is the headline risk.</strong> Non-traded REITs, hedge fund lock-ups and DPPs can't be sold easily — suitability hinges on it.</li>
+<li><strong>Private = accredited only.</strong> Hedge funds are Reg D private placements, so no prospectus and only wealthy investors.</li>
+<li><strong>Limited liability depends on staying passive.</strong> An LP who manages risks becoming liable like the GP.</li>
+</ol>
+<h2><span class="sn">Section 9.2</span>Must-know facts</h2>
+<h3><span class="sn">9.2.1</span>REITs</h3>
+<ul>
+<li><strong>Equity REIT</strong> — owns properties; income from rents.</li>
+<li><strong>Mortgage REIT</strong> — makes or buys mortgages; income from interest; most rate-sensitive.</li>
+<li><strong>Hybrid</strong> — both.</li>
+<li><strong>Tax rule</strong> — distribute ≥ 90% of taxable income and hold ≥ 75% of assets in real estate → no corporate tax.</li>
+<li><strong>Dividends</strong> — taxed as ordinary income, not qualified rates.</li>
+<li><strong>Losses</strong> — NOT passed through.</li>
+<li><strong>Listed REIT</strong> — trades on exchanges, liquid; <strong>non-traded REIT</strong> — illiquid, high fees (often 10%+); <strong>private REIT</strong> — accredited only.</li>
+<li><strong>Not a 1940 Act investment company</strong> — registered under the 1933 Act; trades like stock, not redeemable.</li>
+<li><strong>Rising rates</strong> — hurt REIT prices, especially mortgage REITs.</li>
+</ul>
+<h3><span class="sn">9.2.2</span>Hedge funds</h3>
+<ul>
+<li><strong>Structure</strong> — private limited partnership sold under Reg D; not 1933 Act registered; exempt from the 1940 Act.</li>
+<li><strong>Investors</strong> — accredited only; offering memorandum instead of a prospectus.</li>
+<li><strong>3(c)(1)</strong> — ≤ 100 investors; <strong>3(c)(7)</strong> — qualified purchasers only, no 100 cap.</li>
+<li><strong>Fees</strong> — "2 and 20"; <strong>high-water mark</strong> = incentive fee only on new gains.</li>
+<li><strong>Lock-ups</strong> — often 1 year+; redemptions only at set windows.</li>
+<li><strong>Fund of hedge funds</strong> — can be sold to retail with lower minimums, but adds a second layer of fees.</li>
+</ul>
+<h3><span class="sn">9.2.3</span>DPPs (limited partnerships)</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>General partner</th>
+<th>Limited partner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Role</td>
+<td>Manages, fiduciary duty</td>
+<td>Passive capital</td>
+</tr>
+<tr>
+<td>Liability</td>
+<td>Unlimited</td>
+<td>Limited to investment</td>
+</tr>
+<tr>
+<td>Can</td>
+<td>Run the business</td>
+<td>Vote on major matters, inspect books, sue the GP</td>
+</tr>
+<tr>
+<td>Cannot</td>
+<td>Compete with the partnership</td>
+<td>Participate in management</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Subscription agreement</strong> — investor becomes an LP only when the GP accepts it.</li>
+<li><strong>Passive losses</strong> — offset only passive income, not wages or portfolio income; unused losses carry forward.</li>
+<li><strong>Basis</strong> — cash invested + share of recourse debt; losses can't exceed basis.</li>
+<li><strong>Depreciation</strong> (real estate, equipment), <strong>depletion</strong> and <strong>IDCs</strong> (oil and gas) — key deductions.</li>
+<li><strong>Recapture</strong> — depreciation taken may be taxed as ordinary income on sale.</li>
+<li><strong>Raw land</strong> — appreciation only, no depreciation.</li>
+<li><strong>Oil and gas risk</strong> — exploratory (wildcat) highest → developmental → income lowest.</li>
+<li><strong>Evaluation</strong> — economic viability comes first, before tax benefits.</li>
+<li><strong>Not for IRAs</strong> — tax benefits wasted.</li>
+<li><strong>Dissolution order</strong> — secured creditors → general creditors → LPs → GP.</li>
+</ul>
+<h3><span class="sn">9.2.4</span>Comparison</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>REIT</th>
+<th>Hedge fund</th>
+<th>DPP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Loss pass-through</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Liquidity</td>
+<td>Listed high; non-traded low</td>
+<td>Low (lock-ups)</td>
+<td>Very low</td>
+</tr>
+<tr>
+<td>Who can buy</td>
+<td>Anyone (listed)</td>
+<td>Accredited</td>
+<td>Income/net-worth minimums</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="sn">Section 9.3</span>Numbers to memorize</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>REIT distribution requirement</td>
+<td>≥ 90% of taxable income</td>
+</tr>
+<tr>
+<td>REIT real estate assets / income</td>
+<td>≥ 75%</td>
+</tr>
+<tr>
+<td>Hedge fund fees</td>
+<td>2% management + 20% of profits</td>
+</tr>
+<tr>
+<td>Accredited investor net worth</td>
+<td>&gt; $1 million (excluding home)</td>
+</tr>
+<tr>
+<td>Accredited investor income</td>
+<td>&gt; $200,000 single / $300,000 joint, last 2 years</td>
+</tr>
+<tr>
+<td>3(c)(1) investor limit</td>
+<td>100</td>
+</tr>
+<tr>
+<td>Qualified purchaser</td>
+<td>$5 million+ in investments</td>
+</tr>
+<tr>
+<td>GP minimum interest</td>
+<td>1%</td>
+</tr>
+<tr>
+<td>Typical hedge fund lock-up</td>
+<td>1 year+</td>
+</tr>
+<tr>
+<td>Typical DPP holding period</td>
+<td>7–15 years</td>
+</tr>
+<tr>
+<td>Non-traded REIT upfront fees</td>
+<td>often 10%+</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="sn">Section 9.4</span>Formulas</h2>
+<pre><code>LP cost basis = Cash invested + Share of recourse debt
+</code></pre>
+<p>$50,000 cash + $30,000 recourse debt = $80,000 basis.</p>
+<pre><code>Hedge fund fee = 2% × assets + 20% × profit
+</code></pre>
+<p>$1M up 15%: $20,000 + $30,000 = $50,000 (one simple convention).</p>
+<h2><span class="sn">Section 9.5</span>Exam traps</h2>
+<ul>
+<li><strong>Trap:</strong> REIT losses flow through like a partnership → <strong>Truth:</strong> REITs pass through income only, never losses.</li>
+<li><strong>Trap:</strong> REIT dividends get the 15% qualified rate → <strong>Truth:</strong> generally ordinary income.</li>
+<li><strong>Trap:</strong> A REIT is an investment company like a closed-end fund → <strong>Truth:</strong> not under the 1940 Act.</li>
+<li><strong>Trap:</strong> DPP losses can offset salary → <strong>Truth:</strong> passive losses offset only passive income.</li>
+<li><strong>Trap:</strong> Signing the subscription agreement makes you an LP → <strong>Truth:</strong> the GP must accept it.</li>
+<li><strong>Trap:</strong> Tax benefits are the top DPP consideration → <strong>Truth:</strong> economic viability comes first.</li>
+<li><strong>Trap:</strong> Biggest DPP risk is tax law → <strong>Truth:</strong> illiquidity is the number-one risk.</li>
+<li><strong>Trap:</strong> Hedge funds come with a prospectus → <strong>Truth:</strong> Reg D private placement — offering memorandum.</li>
+</ul>
+<h2><span class="sn">Section 9.6</span>Memory hooks</h2>
+<ul>
+<li><strong>"REITs Report profits, Partnerships Pass losses."</strong></li>
+<li><strong>90/75</strong> — REITs give away 90, keep 75 in real estate.</li>
+<li><strong>Wildcat = wild risk; income program = income now, lowest risk.</strong></li>
+<li><strong>GP = Gets Penalized (unlimited liability); LP = Lies low (passive).</strong></li>
+</ul></section><section class="article"><h1><span class="an">Article X</span>Options</h1><div class="purpose"><span class="lbl">Purpose.</span> Buyers pay a premium for rights and risk only that premium, writers collect it and take on obligations — master the four positions and their gain, loss and breakeven.</div>
+<h2><span class="sn">Section 10.1</span>The big ideas</h2>
+<ol>
+<li><strong>Buyers have rights, writers have obligations.</strong> The buyer's max loss is the premium; the writer's max gain is the premium; only the holder can exercise.</li>
+<li><strong>Calls add, puts subtract.</strong> Every breakeven is strike + premium for calls and strike − premium for puts, whichever side you're on.</li>
+<li><strong>Sentiment follows the right.</strong> Long call and short put are bullish; long put and short call are bearish.</li>
+<li><strong>Hedge the opposite way.</strong> Long stock → buy a put; short stock → buy a call; own stock and want income → write a covered call.</li>
+</ol>
+<h2><span class="sn">Section 10.2</span>Must-know facts</h2>
+<h3><span class="sn">10.2.1</span>Contract basics</h3>
+<ul>
+<li><strong>Call</strong> — right to buy; <strong>put</strong> — right to sell.</li>
+<li><strong>Contract</strong> — 100 shares; premium × 100 = dollar cost (premium 3 = $300).</li>
+<li><strong>Expiration</strong> — third Friday of the month.</li>
+<li><strong>American style</strong> — exercise anytime (equity options); <strong>European</strong> — only at expiration (most index options).</li>
+<li><strong>OCC</strong> — issues and guarantees listed options; no counterparty risk.</li>
+<li><strong>ODD</strong> — <em>Characteristics and Risks of Standardized Options</em>, delivered at or before account approval.</li>
+<li><strong>Settlement</strong> — trades and exercised stock settle T+1.</li>
+<li><strong>Wasting asset</strong> — time value decays to zero at expiration.</li>
+</ul>
+<h3><span class="sn">10.2.2</span>Moneyness and value</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Call</th>
+<th>Put</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>In the money</td>
+<td>Stock &gt; strike</td>
+<td>Stock &lt; strike</td>
+</tr>
+<tr>
+<td>Out of the money</td>
+<td>Stock &lt; strike</td>
+<td>Stock &gt; strike</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Intrinsic value</strong> — the in-the-money amount, never negative.</li>
+<li><strong>Time value</strong> — premium − intrinsic value.</li>
+<li><strong>Premium rises with</strong> — more time, more volatility, deeper in the money.</li>
+</ul>
+<h3><span class="sn">10.2.3</span>Exercise and closing</h3>
+<ul>
+<li><strong>Assignment</strong> — random or FIFO, never by largest position.</li>
+<li><strong>Automatic exercise</strong> — at $0.01 or more ITM at expiration.</li>
+<li><strong>Taxes</strong> — exercised call: buyer's basis = strike + premium; exercised put: buyer's proceeds = strike − premium.</li>
+</ul>
+<h3><span class="sn">10.2.4</span>Corporate action adjustments</h3>
+<ul>
+<li><strong>Even split (2:1)</strong> — more contracts, lower strike: 1 × 60 call → 2 × 30 calls.</li>
+<li><strong>Uneven split (3:2) / stock dividend</strong> — same contracts, more shares: 1 × 60 call → 1 × 40 call for 150 shares.</li>
+<li><strong>Reverse split</strong> — fewer shares per contract, higher strike.</li>
+<li><strong>Ordinary cash dividend</strong> — no adjustment.</li>
+</ul>
+<h3><span class="sn">10.2.5</span>The four positions</h3>
+<table>
+<thead>
+<tr>
+<th>Position</th>
+<th>Sentiment</th>
+<th>Max gain</th>
+<th>Max loss</th>
+<th>Breakeven</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Long call</td>
+<td>Bullish</td>
+<td>Unlimited</td>
+<td>Premium</td>
+<td>Strike + premium</td>
+</tr>
+<tr>
+<td>Short call</td>
+<td>Bearish</td>
+<td>Premium</td>
+<td>Unlimited (naked)</td>
+<td>Strike + premium</td>
+</tr>
+<tr>
+<td>Long put</td>
+<td>Bearish</td>
+<td>Strike − premium</td>
+<td>Premium</td>
+<td>Strike − premium</td>
+</tr>
+<tr>
+<td>Short put</td>
+<td>Bullish</td>
+<td>Premium</td>
+<td>Strike − premium</td>
+<td>Strike − premium</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Naked call</strong> — riskiest basic strategy; highest approval level. <strong>Cash-secured put</strong> — writer holds cash equal to the strike.</li>
+</ul>
+<h3><span class="sn">10.2.6</span>Strategies</h3>
+<ul>
+<li><strong>Protective put</strong> — long stock + long put; best hedge for long stock.</li>
+<li><strong>Protective call</strong> — short stock + long call; best hedge for short stock.</li>
+<li><strong>Covered call</strong> — long stock + short call; income, neutral to mildly bullish; most conservative; caps upside.</li>
+<li><strong>Index options</strong> — cash settled, $100 multiplier, usually European; buy index puts to hedge a diversified portfolio.</li>
+<li><strong>LEAPS</strong> — long-term options up to 39 months.</li>
+</ul>
+<h2><span class="sn">Section 10.3</span>Numbers to memorize</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shares per contract / multiplier</td>
+<td>100</td>
+</tr>
+<tr>
+<td>Expiration</td>
+<td>Third Friday</td>
+</tr>
+<tr>
+<td>Last trading / exercise cut-off</td>
+<td>4:00 pm / 5:30 pm ET</td>
+</tr>
+<tr>
+<td>Automatic exercise</td>
+<td>$0.01 ITM</td>
+</tr>
+<tr>
+<td>Option and exercise settlement</td>
+<td>T+1</td>
+</tr>
+<tr>
+<td>Index option cash settlement</td>
+<td>Next business day</td>
+</tr>
+<tr>
+<td>LEAPS maximum</td>
+<td>39 months</td>
+</tr>
+<tr>
+<td>Broad-based index option tax</td>
+<td>60% long-term / 40% short-term</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="sn">Section 10.4</span>Formulas</h2>
+<pre><code>Call intrinsic = Stock − Strike;  Put intrinsic = Strike − Stock;  Time value = Premium − Intrinsic
+</code></pre>
+<p>Stock 54, 50 call @ 6: intrinsic 4, time value 2.</p>
+<pre><code>Breakeven: Calls = Strike + Premium;  Puts = Strike − Premium
+</code></pre>
+<p>50 put @ 3 → breakeven 47.</p>
+<pre><code>Protective put: Max loss = (Cost − Strike) + Premium;  Breakeven = Cost + Premium
+</code></pre>
+<p>Stock at 50, 45 put @ 2: max loss $700; breakeven 52.</p>
+<pre><code>Covered call: Max gain = (Strike − Cost) + Premium;  Breakeven = Cost − Premium
+</code></pre>
+<p>Stock at 48, 50 call @ 3: max gain $500; breakeven 45.</p>
+<pre><code>Index option payout = ITM points × $100
+</code></pre>
+<p>SPX 5,800 put, index 5,740: 60 × $100 = $6,000.</p>
+<h2><span class="sn">Section 10.5</span>Exam traps</h2>
+<ul>
+<li><strong>Trap:</strong> The writer can exercise → <strong>Truth:</strong> only the holder exercises; the writer is assigned.</li>
+<li><strong>Trap:</strong> A short put's breakeven is strike + premium → <strong>Truth:</strong> puts always subtract.</li>
+<li><strong>Trap:</strong> The short put's max loss is unlimited → <strong>Truth:</strong> strike − premium (stock stops at zero); naked <em>calls</em> are unlimited.</li>
+<li><strong>Trap:</strong> Premium decides in or out of the money → <strong>Truth:</strong> only strike vs. stock price.</li>
+<li><strong>Trap:</strong> A 3:2 split gives more contracts → <strong>Truth:</strong> uneven splits add shares per contract; even splits add contracts.</li>
+<li><strong>Trap:</strong> Options adjust for regular cash dividends → <strong>Truth:</strong> no adjustment.</li>
+<li><strong>Trap:</strong> Index option exercise delivers stock → <strong>Truth:</strong> cash settled.</li>
+<li><strong>Trap:</strong> Covered call protects against a decline → <strong>Truth:</strong> premium only cushions it; buy a put for protection.</li>
+</ul>
+<h2><span class="sn">Section 10.6</span>Memory hooks</h2>
+<ul>
+<li><strong>Call Up, Put Down</strong> — calls ITM above strike, puts ITM below.</li>
+<li><strong>Calls add, puts subtract</strong> — for every breakeven.</li>
+<li><strong>Hedge with the opposite</strong> — long stock buys a put, short stock buys a call.</li>
+</ul></section><section class="article"><h1><span class="an">Article XI</span>Taxes</h1><div class="purpose"><span class="lbl">Purpose.</span> Tax depends on what kind of income it is (interest, dividend, gain), who issued the security, and how long you held it — and losses can only offset income in the right bucket.</div>
+<h2><span class="sn">Section 11.1</span>The big ideas</h2>
+<ol>
+<li><strong>Character decides the rate</strong> — qualified dividends and long-term gains get 0/15/20%; interest, ordinary dividends and short-term gains are taxed as ordinary income.</li>
+<li><strong>The issuer decides the exemption</strong> — Treasuries skip state tax, munis skip federal tax, and corporate/MBS interest is taxed everywhere.</li>
+<li><strong>Nothing is taxed until it is realized</strong> — appreciation, stock dividends and splits only change basis; the sale is the taxable event.</li>
+<li><strong>Basis is the whole game</strong> — commissions, reinvested distributions, return of capital, gifts, inheritances and wash sales all work by moving cost basis.</li>
+<li><strong>Three income buckets don't mix</strong> — passive losses offset only passive income; earned income alone funds an IRA.</li>
+</ol>
+<h2><span class="sn">Section 11.2</span>Must-know facts</h2>
+<h3><span class="sn">11.2.1</span>Dividends</h3>
+<ul>
+<li><strong>Cash dividends</strong> — taxable in the year paid, even if reinvested.</li>
+<li><strong>Qualified dividends</strong> — US (or qualifying foreign) corporations, held 60+ days around the ex-date → LTCG rates.</li>
+<li><strong>Ordinary dividends</strong> — REITs, money market funds, bond funds, fund short-term gain distributions → ordinary rates.</li>
+<li><strong>Stock dividends/splits</strong> — not taxed; same total basis spread over more shares.</li>
+<li><strong>Fund LTCG distributions</strong> — long-term regardless of how long the fund shares were held.</li>
+<li><strong>Dividends-received deduction</strong> — corporations exclude 50% (65% if 20%+ owned) of domestic dividends; why corporations favor preferred.</li>
+</ul>
+<h3><span class="sn">11.2.2</span>Interest</h3>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Federal</th>
+<th>State</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Corporate bonds, CDs, money market</td>
+<td>Taxable</td>
+<td>Taxable</td>
+</tr>
+<tr>
+<td>Treasuries, FHLB, Farm Credit</td>
+<td>Taxable</td>
+<td><strong>Exempt</strong></td>
+</tr>
+<tr>
+<td>GNMA, FNMA, FHLMC</td>
+<td>Taxable</td>
+<td>Taxable</td>
+</tr>
+<tr>
+<td>Munis</td>
+<td><strong>Exempt</strong> (private activity → AMT)</td>
+<td>Exempt in-state; territories exempt everywhere</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>OID / zero-coupon accretion</strong> — corporate and Treasury zeros: taxed yearly with no cash received (phantom income); basis rises. Muni OID accretion: tax-exempt.</li>
+<li><strong>Market discount</strong> — taxed as ordinary income at sale/maturity, even on munis.</li>
+<li><strong>Muni premium</strong> — must be amortized; the amortization is not deductible.</li>
+<li><strong>EE/I savings bonds</strong> — tax-deferred until redemption; can be tax-free for qualified education.</li>
+</ul>
+<h3><span class="sn">11.2.3</span>Capital gains and losses</h3>
+<ul>
+<li><strong>Short-term</strong> — held 1 year or less → ordinary rates. <strong>Long-term</strong> — more than 1 year.</li>
+<li><strong>Holding period</strong> — starts the day after trade date; trade date (not settlement) sets the tax year.</li>
+<li><strong>Netting</strong> — net ST, net LT, then net together; excess loss deducts $3,000/yr against ordinary income; rest carries forward indefinitely.</li>
+<li><strong>Wash sale</strong> — loss disallowed if substantially identical security (same stock, its calls, convertibles, same fund) bought 30 days before or after; disallowed loss is added to the new basis. Never applies to gains or to a different company.</li>
+<li><strong>Lot ID</strong> — FIFO is the IRS default; specific ID is most flexible; average cost for mutual funds.</li>
+<li><strong>Return of capital</strong> — not taxed when received; lowers basis.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Gift</th>
+<th>Inheritance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Basis</td>
+<td>Donor's (carryover); for a loss, lower of donor basis or FMV at gift</td>
+<td>FMV at date of death (step-up)</td>
+</tr>
+<tr>
+<td>Holding period</td>
+<td>Donor's carries over</td>
+<td>Always long-term</td>
+</tr>
+</tbody>
+</table>
+<h3><span class="sn">11.2.4</span>Income types and other rules</h3>
+<table>
+<thead>
+<tr>
+<th>Bucket</th>
+<th>Examples</th>
+<th>Key rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Earned</td>
+<td>Wages, bonuses, self-employment</td>
+<td>Only income eligible for IRA contributions</td>
+</tr>
+<tr>
+<td>Portfolio</td>
+<td>Interest, dividends, capital gains</td>
+<td>Capital losses offset gains + $3,000</td>
+</tr>
+<tr>
+<td>Passive</td>
+<td>Limited partnerships/DPPs, passive rentals</td>
+<td>Passive losses offset only passive income</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Progressive tax</strong> — higher marginal rates at higher income. <strong>Effective rate</strong> = total tax ÷ income. Sales tax is regressive.</li>
+<li><strong>AMT</strong> — adds back private activity muni interest; AMT payers avoid those bonds.</li>
+<li><strong>Backup withholding</strong> — 24% if no TIN (W-9).</li>
+<li><strong>Tax-deferred vs. tax-free</strong> — deferred = taxed later (traditional IRA, annuity); free = never (qualified Roth, muni interest).</li>
+</ul>
+<h2><span class="sn">Section 11.3</span>Numbers to memorize</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LTCG / qualified dividend rates</td>
+<td>0%, 15%, 20%</td>
+</tr>
+<tr>
+<td>Long-term holding period</td>
+<td>More than 1 year</td>
+</tr>
+<tr>
+<td>Qualified dividend holding requirement</td>
+<td>More than 60 days</td>
+</tr>
+<tr>
+<td>Net capital loss vs. ordinary income</td>
+<td>$3,000/yr ($1,500 married filing separately)</td>
+</tr>
+<tr>
+<td>Wash sale window</td>
+<td>30 days before or after (61 days)</td>
+</tr>
+<tr>
+<td>Annual gift exclusion (2026)</td>
+<td>$19,000 per recipient; $38,000 per couple</td>
+</tr>
+<tr>
+<td>Backup withholding</td>
+<td>24%</td>
+</tr>
+<tr>
+<td>Dividends-received deduction</td>
+<td>50% (65% if 20%+ owned)</td>
+</tr>
+<tr>
+<td>Index options/futures</td>
+<td>60% long-term / 40% short-term</td>
+</tr>
+<tr>
+<td>Collectibles LTCG max</td>
+<td>28%</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="sn">Section 11.4</span>Formulas</h2>
+<pre><code>Gain (loss) = Net sale proceeds − Cost basis (price + commissions)
+</code></pre>
+<p>Buy 100 at $30 + $20 commission ($3,020 basis); sell at $40 − $20 ($3,980) → $960 gain.</p>
+<pre><code>Wash sale new basis = Purchase price of new shares + Disallowed loss
+</code></pre>
+<p>Sell at a $500 loss, rebuy 100 at $28 within 30 days → basis $2,800 + $500 = $3,300.</p>
+<pre><code>Effective tax rate = Total tax ÷ Total taxable income
+</code></pre>
+<p>$18,000 tax on $120,000 → 15%.</p>
+<h2><span class="sn">Section 11.5</span>Exam traps</h2>
+<ul>
+<li><strong>Trap:</strong> Reinvested dividends aren't taxed → <strong>Truth:</strong> they are taxed in the year paid.</li>
+<li><strong>Trap:</strong> Buying the stock's call options after a loss sale avoids the wash sale → <strong>Truth:</strong> options are substantially identical; loss disallowed.</li>
+<li><strong>Trap:</strong> A wash-sale loss is gone forever → <strong>Truth:</strong> it is added to the new shares' basis.</li>
+<li><strong>Trap:</strong> Gifted stock gets a stepped-up basis → <strong>Truth:</strong> gifts carry over the donor's basis; only inheritances step up.</li>
+<li><strong>Trap:</strong> Inherited stock sold a month later is short-term → <strong>Truth:</strong> inherited property is always long-term.</li>
+<li><strong>Trap:</strong> GNMA interest is state tax-free like Treasuries → <strong>Truth:</strong> GNMA/FNMA/FHLMC are taxed at every level.</li>
+<li><strong>Trap:</strong> Zeros pay no cash, so no tax until maturity → <strong>Truth:</strong> corporate/Treasury accretion is taxed annually.</li>
+<li><strong>Trap:</strong> LP losses can offset salary → <strong>Truth:</strong> passive losses offset only passive income.</li>
+</ul>
+<h2><span class="sn">Section 11.6</span>Memory hooks</h2>
+<ul>
+<li><strong>"T-bills skip the State; Munis skip the Feds; Mortgages pay Both."</strong></li>
+<li><strong>"Gift = Given basis; Death = Date-of-death."</strong></li>
+<li><strong>"Wash = 30 + 30."</strong> One month on each side of the loss sale.</li>
+<li><strong>"Three grand, then carry."</strong> $3,000 loss deduction, rest carries forward.</li>
+<li><strong>"Long = longer than a year"</strong> — exactly one year is still short-term.</li>
+</ul></section><section class="article"><h1><span class="an">Article XII</span>The Primary Market</h1><div class="purpose"><span class="lbl">Purpose.</span> Under the Securities Act of 1933, a new issue must be registered (the SEC checks completeness, never approves) and sold with a prospectus only after it is effective — unless an exemption applies.</div>
+<h2><span class="sn">Section 12.1</span>The big ideas</h2>
+<ol>
+<li><strong>Who gets the money defines the market</strong> — in a primary offering the issuer receives the proceeds; in a secondary offering selling shareholders do.</li>
+<li><strong>Who bears the risk defines the commitment</strong> — firm commitment: underwriter buys it all; best efforts: issuer keeps unsold shares.</li>
+<li><strong>Three registration periods, three rule sets</strong> — pre-filing: nothing; cooling-off: gauge interest only; effective: sell with a final prospectus.</li>
+<li><strong>Exempt security vs. exempt transaction</strong> — some securities never register; others skip registration only because of how they're sold. Anti-fraud rules always apply.</li>
+<li><strong>Insiders and IPOs are restricted</strong> — Rule 144 limits resale of restricted/control stock; Rule 5130 bars industry insiders from buying IPOs.</li>
+</ol>
+<h2><span class="sn">Section 12.2</span>Must-know facts</h2>
+<h3><span class="sn">12.2.1</span>Players and the spread</h3>
+<ul>
+<li><strong>SEC</strong> — reviews the registration for completeness; never approves or passes on merit.</li>
+<li><strong>Managing underwriter</strong> — forms the syndicate, runs the books, places the stabilizing bid.</li>
+<li><strong>Selling group</strong> — sells for the concession only; no underwriting risk.</li>
+<li><strong>Spread</strong> = manager's fee (smallest) + underwriting fee + selling concession (largest). Selling group earns only the concession.</li>
+</ul>
+<h3><span class="sn">12.2.2</span>Commitments</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Firm commitment</th>
+<th>Best efforts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Capacity</td>
+<td>Principal</td>
+<td>Agent</td>
+</tr>
+<tr>
+<td>Unsold-share risk</td>
+<td>Underwriter</td>
+<td>Issuer</td>
+</tr>
+<tr>
+<td>Variations</td>
+<td>Standby (rights offerings)</td>
+<td>All-or-none, mini-max (escrow)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Stabilizing bid</strong> — at or below the POP, never above; disclosed in the prospectus.</li>
+<li><strong>Green shoe</strong> — over-allotment up to 15% more shares.</li>
+</ul>
+<h3><span class="sn">12.2.3</span>Offerings</h3>
+<ul>
+<li><strong>IPO / follow-on</strong> — both primary: new shares, issuer paid. <strong>Secondary offering</strong> — existing holders sell; no new shares. <strong>Split</strong> — both.</li>
+<li><strong>Shelf (Rule 415)</strong> — register once, sell over up to 3 years.</li>
+</ul>
+<h3><span class="sn">12.2.4</span>Registration periods</h3>
+<table>
+<thead>
+<tr>
+<th>Period</th>
+<th>Allowed</th>
+<th>Not allowed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pre-filing</td>
+<td>Normal business advertising</td>
+<td>Any offer or solicitation</td>
+</tr>
+<tr>
+<td>Cooling-off (≥ 20 days)</td>
+<td>Red herring, tombstone ads, indications of interest, road shows, due diligence meeting</td>
+<td>Sales, orders, money, marked-up red herrings</td>
+</tr>
+<tr>
+<td>Effective</td>
+<td>Sales; final prospectus by confirmation</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Red herring</strong> — lacks final price and effective date (may show a range).</li>
+<li><strong>Indications of interest</strong> — non-binding on both sides.</li>
+<li><strong>Deficiency letter</strong> — pauses the 20-day clock.</li>
+<li><strong>Blue-sky</strong> — coordination (with SEC filing; IPOs), qualification (full state review), notice filing (federal covered securities).</li>
+</ul>
+<h3><span class="sn">12.2.5</span>Exemptions</h3>
+<ul>
+<li><strong>Exempt securities</strong> — US government/agency, munis, banks (not holding companies), commercial paper ≤ 270 days, non-profits, insurance and fixed annuities. Variable annuities are NOT exempt.</li>
+<li><strong>Reg D (private placement)</strong> — 506(b): unlimited accredited + 35 non-accredited; PPM, restricted stock, Form D within 15 days.</li>
+<li><strong>Accredited investor</strong> — net worth &gt; $1M excluding home, or income &gt; $200k ($300k joint) in each of the last 2 years.</li>
+<li><strong>Reg A+</strong> — Tier 1 $20M, Tier 2 $75M; offering circular.</li>
+<li><strong>Rule 147</strong> — one state, residents only; no resale to non-residents for 6 months.</li>
+<li><strong>Rule 144A</strong> — resale of restricted securities to QIBs (≥ $100M). <strong>Reg S</strong> — offshore. <strong>Crowdfunding</strong> — $5M/yr.</li>
+</ul>
+<h3><span class="sn">12.2.6</span>Rule 144</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Restricted (non-affiliate)</th>
+<th>Control (affiliate)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Holding</td>
+<td>6 months (reporting issuer)</td>
+<td>None for registered shares</td>
+</tr>
+<tr>
+<td>Volume per 90 days</td>
+<td>None</td>
+<td>Greater of 1% outstanding or 4-week avg weekly volume</td>
+</tr>
+<tr>
+<td>Form 144</td>
+<td>No</td>
+<td>Yes, at sale; good 90 days; not needed ≤ 5,000 sh and ≤ $50,000</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Affiliate</strong> — officer, director, 10%+ holder (and immediate family).</li>
+</ul>
+<h3><span class="sn">12.2.7</span>FINRA new-issue and other rules</h3>
+<ul>
+<li><strong>Rule 5130</strong> — no common-stock IPO shares to restricted persons: member firms, their employees and immediate family, broker-dealer owners, PMs buying for themselves. Eligibility representation within 12 months; ≤ 10% restricted ownership is de minimis.</li>
+<li><strong>Rule 5131</strong> — no spinning.</li>
+<li><strong>Penny stock</strong> — unlisted, &lt; $5: new customers sign a suitability statement and agreement.</li>
+</ul>
+<h2><span class="sn">Section 12.3</span>Numbers to memorize</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cooling-off minimum</td>
+<td>20 days</td>
+</tr>
+<tr>
+<td>Aftermarket prospectus: IPO non-listed / listed</td>
+<td>90 / 25 days</td>
+</tr>
+<tr>
+<td>Aftermarket prospectus: follow-on non-listed / listed</td>
+<td>40 / 0 days</td>
+</tr>
+<tr>
+<td>Green shoe</td>
+<td>15%</td>
+</tr>
+<tr>
+<td>Shelf registration</td>
+<td>3 years</td>
+</tr>
+<tr>
+<td>Commercial paper exemption</td>
+<td>≤ 270 days</td>
+</tr>
+<tr>
+<td>Reg D 506(b) non-accredited buyers</td>
+<td>35</td>
+</tr>
+<tr>
+<td>Form D</td>
+<td>15 days after first sale</td>
+</tr>
+<tr>
+<td>Accredited: net worth / income</td>
+<td>$1M (ex-home) / $200k, $300k joint</td>
+</tr>
+<tr>
+<td>Reg A+ Tier 1 / Tier 2</td>
+<td>$20M / $75M</td>
+</tr>
+<tr>
+<td>Crowdfunding</td>
+<td>$5M per year</td>
+</tr>
+<tr>
+<td>Rule 147 resale restriction</td>
+<td>6 months</td>
+</tr>
+<tr>
+<td>QIB</td>
+<td>≥ $100M in securities</td>
+</tr>
+<tr>
+<td>Rule 144 holding (reporting issuer)</td>
+<td>6 months (1 year non-reporting)</td>
+</tr>
+<tr>
+<td>Rule 144 volume / period</td>
+<td>1% or 4-week average / 90 days</td>
+</tr>
+<tr>
+<td>Form 144 exemption</td>
+<td>≤ 5,000 shares and ≤ $50,000</td>
+</tr>
+<tr>
+<td>Rule 5130 representation</td>
+<td>Within 12 months; 10% de minimis</td>
+</tr>
+<tr>
+<td>Penny stock</td>
+<td>&lt; $5; established = 1 year or 3 purchases</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="sn">Section 12.4</span>Formulas</h2>
+<pre><code>Spread = POP − Proceeds to issuer = Manager's fee + Underwriting fee + Selling concession
+</code></pre>
+<p>POP $20, issuer gets $18.70, manager $0.15, underwriting $0.35 → concession = $1.30 − $0.50 = $0.80.</p>
+<pre><code>Rule 144 limit (90 days) = Greater of (1% × shares outstanding) or (average of last 4 weeks' volume)
+</code></pre>
+<p>40M shares (1% = 400,000); weekly volume 350k, 450k, 500k, 300k (avg 400,000) → 400,000 shares.</p>
+<h2><span class="sn">Section 12.5</span>Exam traps</h2>
+<ul>
+<li><strong>Trap:</strong> An effective registration means the SEC approved the issue → <strong>Truth:</strong> the SEC never approves; saying so is a violation.</li>
+<li><strong>Trap:</strong> Cooling-off lets you take orders or deposits → <strong>Truth:</strong> only non-binding indications of interest.</li>
+<li><strong>Trap:</strong> A secondary offering is secondary-market trading, or pays the company → <strong>Truth:</strong> it's a registered sale by existing holders, who keep the proceeds.</li>
+<li><strong>Trap:</strong> Stabilizing bids may go above the POP → <strong>Truth:</strong> at or below only.</li>
+<li><strong>Trap:</strong> Variable annuities are exempt like fixed annuities → <strong>Truth:</strong> variable annuities are securities and must register.</li>
+<li><strong>Trap:</strong> Rule 144 volume is the lesser of the two tests → <strong>Truth:</strong> it's the greater.</li>
+<li><strong>Trap:</strong> An employee's spouse may buy an IPO if paid with her own money → <strong>Truth:</strong> immediate family of member employees are restricted persons.</li>
+<li><strong>Trap:</strong> Exempt from registration means exempt from anti-fraud → <strong>Truth:</strong> anti-fraud applies to every offer and sale.</li>
+</ul>
+<h2><span class="sn">Section 12.6</span>Memory hooks</h2>
+<ul>
+<li><strong>"Cool off, don't sell."</strong> Cooling-off = talk, tombstones, red herrings — no orders.</li>
+<li><strong>"90 / 25 / 40."</strong> Unlisted IPO, listed IPO, unlisted follow-on.</li>
+<li><strong>"Greater of the two, every 90."</strong> Rule 144 volume test resets each 90 days.</li>
+<li><strong>Concession is the Commission</strong> — whoever sells gets the biggest slice.</li>
+</ul></section><section class="article"><h1><span class="an">Article XIII</span>The Secondary Market</h1><div class="purpose"><span class="lbl">Purpose.</span> Existing securities trade between investors through broker-dealers acting as agent or principal, on exchanges or OTC, under the 1934 Act — and the customer controls execution through the order type.</div>
+<h2><span class="sn">Section 13.1</span>The big ideas</h2>
+<ol>
+<li><strong>Capacity sets the pay</strong> — agent earns a commission, principal a markup/markdown; never both on one trade.</li>
+<li><strong>Customers trade at the dealer's worse side</strong> — buy at the ask, sell at the bid; the spread is the dealer's profit.</li>
+<li><strong>Where the security is listed vs. where it trades</strong> — this defines the first, second, third and fourth markets.</li>
+<li><strong>The 1934 Act governs trading after issuance</strong> — it created the SEC and regulates firms, exchanges, insiders, reporting and margin.</li>
+<li><strong>Order type trades certainty of fill for certainty of price</strong> — market guarantees execution, limit guarantees price; stops only trigger.</li>
+</ol>
+<h2><span class="sn">Section 13.2</span>Must-know facts</h2>
+<h3><span class="sn">13.2.1</span>Capacity and markups</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Agent (broker)</th>
+<th>Principal (dealer)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trades</td>
+<td>For the customer</td>
+<td>From own inventory</td>
+</tr>
+<tr>
+<td>Paid by</td>
+<td>Commission</td>
+<td>Markup / markdown</td>
+</tr>
+<tr>
+<td>Risk</td>
+<td>None</td>
+<td>Market risk</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Capacity</strong> — always disclosed on the confirmation.</li>
+<li><strong>5% policy</strong> — a guideline, not a cap; applies to secondary trades, not to new issues or mutual funds.</li>
+<li><strong>Proceeds transaction</strong> — sell-and-buy with the proceeds counts as one trade for markup purposes.</li>
+</ul>
+<h3><span class="sn">13.2.2</span>Quotes</h3>
+<ul>
+<li><strong>Bid</strong> — dealer buys; customer sells. <strong>Ask (offer)</strong> — dealer sells; customer buys.</li>
+<li><strong>Size</strong> — round lots of 100: "6 × 3" = bid for 600, offer 300.</li>
+<li><strong>NBBO / inside market</strong> — highest bid and lowest ask anywhere; basis of best execution.</li>
+<li><strong>Firm quote</strong> — must be honored for displayed size; refusing = <strong>backing away</strong>. <strong>Nominal</strong> — informational only. <strong>Workout</strong> — approximate, for large/illiquid blocks.</li>
+</ul>
+<h3><span class="sn">13.2.3</span>Markets and venues</h3>
+<table>
+<thead>
+<tr>
+<th>Market</th>
+<th>What trades</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First</td>
+<td>Listed</td>
+<td>On the exchange</td>
+</tr>
+<tr>
+<td>Second</td>
+<td>Unlisted</td>
+<td>OTC</td>
+</tr>
+<tr>
+<td>Third</td>
+<td>Listed</td>
+<td>OTC by non-members</td>
+</tr>
+<tr>
+<td>Fourth</td>
+<td>Large blocks</td>
+<td>Institution-to-institution via ECNs</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>NYSE</strong> — auction market; <strong>DMM</strong> keeps a fair and orderly market, sets opening/closing prices, handles the book.</li>
+<li><strong>Nasdaq</strong> — exchange with competing market makers (no DMM). Level 1 = inside quote; Level 2 = every market maker's quote; Level 3 = market makers enter quotes.</li>
+<li><strong>OTC Markets</strong> — OTCQX (top), OTCQB (venture), Pink (anything). Corporate bond trades report to <strong>TRACE</strong>.</li>
+<li><strong>Cboe</strong> — largest options exchange; <strong>OCC</strong> issues and guarantees all listed options, making them fungible.</li>
+<li><strong>SROs</strong> — FINRA, exchanges, MSRB (MSRB writes rules but doesn't enforce).</li>
+<li><strong>Circuit breakers</strong> (S&amp;P 500 vs. prior close) — 7% and 13%: 15-minute halt, only before 3:25 pm; 20%: closed for the day. <strong>LULD</strong> — 5-minute pause for one stock.</li>
+</ul>
+<h3><span class="sn">13.2.4</span>Securities Exchange Act of 1934</h3>
+<ul>
+<li><strong>Created the SEC</strong> — 5 commissioners, 5-year staggered terms, ≤ 3 from one party.</li>
+<li><strong>Registers</strong> BDs, exchanges, SROs; requires 10-K, 10-Q, 8-K (4 business days).</li>
+<li><strong>Section 16</strong> — insiders report trades and return short-swing (6-month) profits.</li>
+<li><strong>Schedule 13D</strong> — &gt; 5% with intent to influence control, within 5 business days (13G if passive).</li>
+<li><strong>Rule 10b-5</strong> — anti-fraud for any security; basis of insider trading cases.</li>
+<li><strong>Fed sets margin</strong> — Regulation T (50%).</li>
+<li><strong>Reg SHO</strong> — mark long/short; locate before shorting; Rule 201 restricts shorts at or below the bid after a 10% drop (rest of day + next day).</li>
+</ul>
+<h3><span class="sn">13.2.5</span>Orders</h3>
+<table>
+<thead>
+<tr>
+<th>Order</th>
+<th>Placed</th>
+<th>When triggered</th>
+<th>Guarantees</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Market</td>
+<td>—</td>
+<td>Fills now</td>
+<td>Execution</td>
+<td>Immediacy</td>
+</tr>
+<tr>
+<td>Buy limit</td>
+<td>Below</td>
+<td>—</td>
+<td>Price</td>
+<td>Buy cheaper</td>
+</tr>
+<tr>
+<td>Sell limit</td>
+<td>Above</td>
+<td>—</td>
+<td>Price</td>
+<td>Take profit</td>
+</tr>
+<tr>
+<td>Buy stop</td>
+<td>Above</td>
+<td>Market order</td>
+<td>Neither</td>
+<td>Protect short</td>
+</tr>
+<tr>
+<td>Sell stop</td>
+<td>Below</td>
+<td>Market order</td>
+<td>Neither</td>
+<td>Protect long</td>
+</tr>
+<tr>
+<td>Stop-limit</td>
+<td>As stop</td>
+<td>Limit order</td>
+<td>Price, if filled</td>
+<td>May never fill</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Stop trigger</strong> — a trade at or through the stop price; executes at the next price.</li>
+<li><strong>Ex-date</strong> — orders below the market are reduced by the dividend unless <strong>DNR</strong>.</li>
+<li><strong>Qualifiers</strong> — <strong>FOK</strong>: all, immediately, or cancel; <strong>IOC</strong>: fill what you can now, cancel rest; <strong>AON</strong>: all, but can wait; <strong>GTC</strong>: open until filled/cancelled.</li>
+<li><strong>Not-held</strong> — time and price discretion only; no written authority needed. <strong>Discretionary</strong> (security, action or amount) — written authorization.</li>
+</ul>
+<h3><span class="sn">13.2.6</span>Order handling</h3>
+<ul>
+<li><strong>Best execution (5310)</strong> — most favorable terms reasonably available; payment for order flow (allowed if disclosed) never overrides it.</li>
+<li><strong>Front-running</strong> — trading ahead of a customer's block order; prohibited.</li>
+<li><strong>Manning rule (5320)</strong> — can't trade ahead of a customer limit order at that price or better.</li>
+<li><strong>Order tickets</strong> — kept 3 years.</li>
+</ul>
+<h2><span class="sn">Section 13.3</span>Numbers to memorize</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Markup guideline</td>
+<td>5% (not a cap)</td>
+</tr>
+<tr>
+<td>Round lot</td>
+<td>100 shares</td>
+</tr>
+<tr>
+<td>NYSE hours</td>
+<td>9:30 am – 4:00 pm ET</td>
+</tr>
+<tr>
+<td>Circuit breaker Level 1 / 2</td>
+<td>7% / 13% → 15-minute halt (before 3:25 pm)</td>
+</tr>
+<tr>
+<td>Circuit breaker Level 3</td>
+<td>20% → closed for the day</td>
+</tr>
+<tr>
+<td>LULD pause</td>
+<td>5 minutes</td>
+</tr>
+<tr>
+<td>SEC commissioners</td>
+<td>5; 5-year terms; ≤ 3 one party</td>
+</tr>
+<tr>
+<td>Form 8-K</td>
+<td>4 business days</td>
+</tr>
+<tr>
+<td>Schedule 13D</td>
+<td>&gt; 5%, within 5 business days</td>
+</tr>
+<tr>
+<td>Short-swing profit window</td>
+<td>6 months</td>
+</tr>
+<tr>
+<td>Reg T</td>
+<td>50%</td>
+</tr>
+<tr>
+<td>Reg SHO Rule 201</td>
+<td>10% drop from prior close</td>
+</tr>
+<tr>
+<td>Order ticket retention</td>
+<td>3 years</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="sn">Section 13.4</span>Formulas</h2>
+<pre><code>Spread = Ask − Bid
+</code></pre>
+<p>Quote 40.10–40.25 → spread $0.15; a market buy pays $40.25.</p>
+<pre><code>Order reduced on ex-date = Order price − Dividend (buy limits, sell stops only)
+</code></pre>
+<p>Sell stop at 45, $0.60 dividend → 44.40 (unless DNR).</p>
+<h2><span class="sn">Section 13.5</span>Exam traps</h2>
+<ul>
+<li><strong>Trap:</strong> A sell stop is placed above the market → <strong>Truth:</strong> sell stops go below to protect a long (BLiSS).</li>
+<li><strong>Trap:</strong> A stop-limit guarantees the investor gets out → <strong>Truth:</strong> it becomes a limit order and may never fill on a gap down.</li>
+<li><strong>Trap:</strong> A stop executes at the stop price → <strong>Truth:</strong> it becomes a market order at the next trade price.</li>
+<li><strong>Trap:</strong> The 5% policy is a hard cap and covers new issues → <strong>Truth:</strong> a guideline for secondary trades only.</li>
+<li><strong>Trap:</strong> Listed stock traded OTC is the second market → <strong>Truth:</strong> that's the third market.</li>
+<li><strong>Trap:</strong> Not-held orders need written discretionary authority → <strong>Truth:</strong> time/price discretion needs none.</li>
+<li><strong>Trap:</strong> A 7% drop at 3:40 pm halts trading → <strong>Truth:</strong> Levels 1–2 don't apply after 3:25; only 20% stops trading.</li>
+</ul>
+<h2><span class="sn">Section 13.6</span>Memory hooks</h2>
+<ul>
+<li><strong>BLiSS</strong> — Buy Limits and Sell Stops go below; everything else (sell limits, buy stops) above.</li>
+<li><strong>"The dealer always wins the spread"</strong> — you buy high (ask), sell low (bid).</li>
+<li><strong>"Stops start, limits lock."</strong> A stop starts a market order; a limit locks the price.</li>
+<li><strong>"7–13–20."</strong> Halt, halt, home.</li>
+</ul></section><section class="article"><h1><span class="an">Article XIV</span>Brokerage Accounts</h1><div class="purpose"><span class="lbl">Purpose.</span> Know who owns and who controls each account, what paperwork unlocks margin, options and discretion, how margin equity moves, and what SIPC does and doesn't protect.</div>
+<h2><span class="sn">Section 14.1</span>The big ideas</h2>
+<ol>
+<li><strong>Ownership and authority are separate</strong> — a minor, estate or trust may own the account while a custodian, executor or trustee gives orders, each with a specific document.</li>
+<li><strong>More risk, more paperwork</strong> — cash accounts need no customer signature; margin, options and discretion each need signed agreements plus principal approval.</li>
+<li><strong>Margin is a fixed loan</strong> — the debit (or credit) balance stays put, so every price move hits equity dollar for dollar.</li>
+<li><strong>Fiduciary accounts can't speculate</strong> — custodial, IRA and most trust accounts bar margin.</li>
+<li><strong>SIPC replaces missing assets, never lost value</strong> — it covers a failed broker-dealer, not a falling market.</li>
+</ol>
+<h2><span class="sn">Section 14.2</span>Must-know facts</h2>
+<h3><span class="sn">14.2.1</span>Records and opening</h3>
+<ul>
+<li><strong>Statements</strong> — at least quarterly. <strong>Confirms</strong> — at or before settlement.</li>
+<li><strong>Complaint</strong> — must be <strong>written</strong> (email counts); to a principal; kept 4 years; rep never settles privately.</li>
+<li><strong>Required info</strong> — name, residential address, DOB/legal age, SSN/TIN, rep's name, <strong>principal's signature</strong>. Customer signature <strong>not</strong> required for cash.</li>
+<li><strong>Investment profile</strong> — sought, but customer may refuse; account can still open.</li>
+<li><strong>Trusted contact</strong> — firm must <em>attempt</em> to get one; no account authority.</li>
+<li><strong>Employee of another member</strong> — prior written notice to the employer.</li>
+<li><strong>AML</strong> — SAR for suspicious $5,000+ within 30 days (don't tip off); CTR for cash over $10,000; placement → layering → integration; <strong>structuring</strong> (splitting cash to dodge CTRs) is illegal.</li>
+</ul>
+<h3><span class="sn">14.2.2</span>Registrations</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><strong>JTWROS</strong></th>
+<th><strong>Tenants in common</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shares</td>
+<td>Equal</td>
+<td>Can be unequal</td>
+</tr>
+<tr>
+<td>At a death</td>
+<td>To survivor(s)</td>
+<td>To deceased's <strong>estate</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Joint checks</strong> — payable to all owners.</li>
+<li><strong>Limited POA</strong> — trade only. <strong>Full POA</strong> — trade + withdraw. <strong>Durable</strong> survives incapacity; <strong>all end at death</strong>.</li>
+<li><strong>Discretion</strong> — rep picks security, action or amount → written authorization first, principal approval, prompt review. Time/price alone is <strong>not</strong> discretion.</li>
+<li><strong>UGMA/UTMA</strong> — one custodian, one minor, minor's SSN, <strong>irrevocable</strong> gift, no margin.</li>
+<li><strong>Documents</strong> — guardian: court papers; trust: trust document (margin only if allowed); corporation: resolution, plus charter for margin.</li>
+</ul>
+<h3><span class="sn">14.2.3</span>Margin</h3>
+<ul>
+<li><strong>Agreements</strong> — credit (interest), <strong>hypothecation</strong> (pledge; rehypothecate ≤ 140% of debit), <strong>loan consent</strong> (optional).</li>
+<li><strong>Not marginable</strong> — new issues/mutual funds for 30 days, most options, penny stocks.</li>
+<li><strong>Reg T call</strong> — cash, or fully paid securities worth <strong>2×</strong> the call; unmet → sell-out and 90-day freeze.</li>
+<li><strong>SMA</strong> — excess equity; buying power = 2 × SMA.</li>
+</ul>
+<h3><span class="sn">14.2.4</span>Options and SIPC</h3>
+<ul>
+<li><strong>Options account</strong> — ODD at or before approval → ROP approves → agreement signed within 15 days, else closing trades only.</li>
+<li><strong>SIPC</strong> — non-government; missing assets valued at the filing date; per <strong>separate customer</strong> (individual, joint, IRA, custodial each separate; two individual accounts in one name combine).</li>
+<li><strong>Not covered</strong> — market losses, commodities/futures, fixed annuities. <strong>FDIC</strong> covers bank deposits.</li>
+<li><strong>BCP</strong> — annual review, summary disclosed at opening.</li>
+</ul>
+<h2><span class="sn">Section 14.3</span>Numbers to memorize</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Statements (minimum)</td>
+<td>Quarterly</td>
+</tr>
+<tr>
+<td>Account record re-sent</td>
+<td>Every 36 months</td>
+</tr>
+<tr>
+<td>Complaint records</td>
+<td>4 years</td>
+</tr>
+<tr>
+<td>Arbitration filing window</td>
+<td>6 years</td>
+</tr>
+<tr>
+<td>SAR / CTR</td>
+<td>$5,000 (30 days) / cash over $10,000</td>
+</tr>
+<tr>
+<td>Reg T initial / payment</td>
+<td>50% / S+2</td>
+</tr>
+<tr>
+<td>FINRA minimum deposit</td>
+<td>$2,000 (or full price if less)</td>
+</tr>
+<tr>
+<td>Maintenance long / short</td>
+<td>25% / 30%</td>
+</tr>
+<tr>
+<td>Rehypothecation cap</td>
+<td>140% of debit</td>
+</tr>
+<tr>
+<td>Unpaid-call freeze</td>
+<td>90 days</td>
+</tr>
+<tr>
+<td>Pattern day trader</td>
+<td>4+ day trades in 5 days; $25,000</td>
+</tr>
+<tr>
+<td>Options agreement due</td>
+<td>15 days</td>
+</tr>
+<tr>
+<td>UGMA / UTMA majority</td>
+<td>18 / 21–25</td>
+</tr>
+<tr>
+<td>SIPC</td>
+<td>$500,000 total, $250,000 cash</td>
+</tr>
+<tr>
+<td>FDIC</td>
+<td>$250,000</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="sn">Section 14.4</span>Formulas</h2>
+<pre><code>Long:  Equity = LMV − Debit      Short: Equity = Credit − SMV
+</code></pre>
+<p>Short $10,000 + $5,000 deposit → CR $15,000; stock falls to $8,000 → EQ $7,000.</p>
+<pre><code>Deposit = greater of 50% or $2,000, never more than the price
+</code></pre>
+<p>Buy $3,000 → $2,000; buy $1,500 → $1,500.</p>
+<pre><code>SMA = Equity − 50% × LMV;  Buying power = 2 × SMA
+</code></pre>
+<p>LMV $24,000, DR $10,000 → $14,000 − $12,000 = $2,000 → $4,000.</p>
+<pre><code>Long call trigger = Debit ÷ 0.75     Short call trigger = Credit ÷ 1.30
+</code></pre>
+<p>DR $15,000 ÷ 0.75 → call below $20,000 LMV.</p>
+<pre><code>Maintenance call = 25% × LMV − Equity
+</code></pre>
+<p>LMV $12,000, DR $10,000 → $3,000 − $2,000 = $1,000.</p>
+<h2><span class="sn">Section 14.5</span>Exam traps</h2>
+<ul>
+<li><strong>Trap:</strong> The customer must sign a cash account form → <strong>Truth:</strong> only the principal's approval signature is required.</li>
+<li><strong>Trap:</strong> TIC passes to the co-owner → <strong>Truth:</strong> TIC goes to the estate; JTWROS goes to the survivor.</li>
+<li><strong>Trap:</strong> A durable POA survives death → <strong>Truth:</strong> durable survives incapacity; every POA ends at death.</li>
+<li><strong>Trap:</strong> "You pick the price" needs written discretion → <strong>Truth:</strong> time/price alone is not discretion.</li>
+<li><strong>Trap:</strong> A $3,000 Reg T call is met with $3,000 of stock → <strong>Truth:</strong> securities must be worth twice the call.</li>
+<li><strong>Trap:</strong> SIPC covers market losses → <strong>Truth:</strong> never; only missing assets of a failed firm.</li>
+<li><strong>Trap:</strong> SIPC covers $500,000 cash → <strong>Truth:</strong> $500,000 total, only $250,000 cash.</li>
+</ul>
+<h2><span class="sn">Section 14.6</span>Memory hooks</h2>
+<ul>
+<li><strong>JTWROS = "With Rights Of Survivor"</strong> — survivor wins; TIC → estate.</li>
+<li><strong>"Limited trades, full fetches funds."</strong></li>
+<li><strong>Margin papers "Credit, Hock, Lend"</strong> — only Lend is optional.</li>
+<li><strong>Options "D-A-S":</strong> Disclose (ODD) → Approve (ROP) → Sign (15 days).</li>
+<li><strong>"0.75 below, call below"</strong> — long call when LMV &lt; Debit ÷ 0.75.</li>
+</ul></section><section class="article"><h1><span class="an">Article XV</span>Retirement & Education Plans</h1><div class="purpose"><span class="lbl">Purpose.</span> Every plan is either "deduct now, tax later" or "tax now, tax-free later" — know who qualifies, the limits, the penalties, and how variable products pay.</div>
+<h2><span class="sn">Section 15.1</span>The big ideas</h2>
+<ol>
+<li><strong>Pre-tax in → ordinary income out; after-tax in → tax-free out</strong> — this one split answers most tax questions.</li>
+<li><strong>59½ and 73 bracket the withdrawal window</strong> — before 59½ costs a 10% penalty (with exceptions); RMDs start at 73, except for Roth IRA owners.</li>
+<li><strong>Who bears the investment risk decides the product</strong> — employer (DB pension), insurer (fixed annuity, whole life) or customer (DC plan, variable annuity, variable life).</li>
+<li><strong>Variable products are securities and insurance</strong> — prospectus, separate account, and both licenses.</li>
+<li><strong>Don't double up tax shelters</strong> — munis or annuities inside an IRA waste the tax break.</li>
+</ol>
+<h2><span class="sn">Section 15.2</span>Must-know facts</h2>
+<h3><span class="sn">15.2.1</span>Plan types</h3>
+<ul>
+<li><strong>Qualified</strong> — non-discriminatory, pre-tax, all taxable out. <strong>Non-qualified</strong> — can favor executives; only earnings taxed.</li>
+<li><strong>ERISA</strong> — private-sector plans only (not government or IRAs); age 21 + 1 year; employee money always vested.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Defined benefit</strong></th>
+<th><strong>Defined contribution</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fixed</td>
+<td>Benefit at retirement</td>
+<td>Money going in</td>
+</tr>
+<tr>
+<td>Risk</td>
+<td>Employer</td>
+<td>Employee</td>
+</tr>
+<tr>
+<td>Favors</td>
+<td>Older, highly paid</td>
+<td>Younger</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>403(b)</strong> — public schools, hospitals, 501(c)(3)s; annuities and mutual funds only.</li>
+<li><strong>457</strong> — state/local government; no 10% penalty after separation.</li>
+<li><strong>Profit-sharing</strong> — contributions discretionary. <strong>Money purchase</strong> — fixed % required yearly.</li>
+<li><strong>SEP</strong> — employer-only contributions. <strong>SIMPLE</strong> — ≤ 100 employees, no other plan; 25% penalty in first 2 years.</li>
+</ul>
+<h3><span class="sn">15.2.2</span>IRAs</h3>
+<ul>
+<li><strong>Earned income only</strong> — wages, self-employment; not dividends, interest, rent, pensions or Social Security.</li>
+<li><strong>Traditional</strong> — deductible unless covered by an employer plan <strong>and</strong> income too high (then non-deductible).</li>
+<li><strong>Roth</strong> — never deductible; income limits; contributions out anytime tax-free; earnings tax-free if 5 years <strong>and</strong> 59½; no owner RMDs.</li>
+<li><strong>Conversion</strong> — taxed as ordinary income, no 10% penalty.</li>
+<li><strong>Not allowed</strong> — collectibles, life insurance, margin. <strong>Unsuitable</strong> — munis.</li>
+<li><strong>Rollover</strong> — 60 days, once per 12 months; plan checks carry 20% withholding. <strong>Direct transfer</strong> — unlimited, no withholding.</li>
+</ul>
+<h3><span class="sn">15.2.3</span>Variable life</h3>
+<ul>
+<li><strong>Guaranteed</strong> — minimum death benefit (if premiums paid). <strong>Not guaranteed</strong> — cash value.</li>
+<li><strong>Exchange right</strong> — swap to fixed whole life within 24 months, no insurability evidence. <strong>Sales charge cap</strong> — 9%.</li>
+<li><strong>1035 exchanges</strong> — life→life, life→annuity, annuity→annuity; <strong>not annuity→life</strong>.</li>
+</ul>
+<h3><span class="sn">15.2.4</span>Annuities</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><strong>Fixed</strong></th>
+<th><strong>Variable</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Risk borne by</td>
+<td>Insurer (owner keeps inflation risk)</td>
+<td>Owner</td>
+</tr>
+<tr>
+<td>Security?</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Accumulation units</strong> → <strong>annuity units</strong> at annuitization (irrevocable).</li>
+<li><strong>AIR</strong> — return above AIR → next payment rises; below → falls; equal → unchanged.</li>
+<li><strong>Payouts</strong> — <strong>life only</strong> = highest payment; <strong>joint and last survivor</strong> = lowest.</li>
+<li><strong>Taxes</strong> — withdrawals LIFO (earnings first, ordinary income); 10% penalty on earnings before 59½.</li>
+<li><strong>Death benefit</strong> — at least premiums paid (less withdrawals).</li>
+</ul>
+<h3><span class="sn">15.2.5</span>Education and other</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><strong>529</strong></th>
+<th><strong>Coverdell ESA</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Contribution</td>
+<td>Gift-tax limit; 5-year front-load</td>
+<td>$2,000/beneficiary/yr</td>
+</tr>
+<tr>
+<td>Income limits</td>
+<td>None</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Age limits</td>
+<td>None</td>
+<td>Contribute to 18, use by 30</td>
+</tr>
+<tr>
+<td>Control</td>
+<td>Account owner</td>
+<td>Custodian</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>529</strong> — tax-free for qualified education; owner may change beneficiary within the family; MSRB rules apply.</li>
+</ul>
+<h2><span class="sn">Section 15.3</span>Numbers to memorize</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Early-withdrawal penalty age</td>
+<td>Before 59½ (10%)</td>
+</tr>
+<tr>
+<td>First-home IRA exception</td>
+<td>$10,000 lifetime</td>
+</tr>
+<tr>
+<td>RMD start</td>
+<td>April 1 after age 73 (75 if born 1960+)</td>
+</tr>
+<tr>
+<td>Missed RMD penalty</td>
+<td>25% (10% if fixed promptly)</td>
+</tr>
+<tr>
+<td>Excess contribution penalty</td>
+<td>6% per year</td>
+</tr>
+<tr>
+<td>Rollover deadline / frequency</td>
+<td>60 days / once per 12 months</td>
+</tr>
+<tr>
+<td>Plan-check withholding</td>
+<td>20%</td>
+</tr>
+<tr>
+<td>IRA limit 2026</td>
+<td>$7,500 + $1,100 at 50+</td>
+</tr>
+<tr>
+<td>IRA contribution deadline</td>
+<td>April 15 next year</td>
+</tr>
+<tr>
+<td>401(k)/403(b)/457 deferral 2026</td>
+<td>$24,500 + $8,000 at 50+</td>
+</tr>
+<tr>
+<td>SEP max 2026</td>
+<td>25% of pay, $72,000</td>
+</tr>
+<tr>
+<td>SIMPLE 2026</td>
+<td>$17,000; 25% penalty first 2 years</td>
+</tr>
+<tr>
+<td>VLI exchange / sales cap</td>
+<td>24 months / 9%</td>
+</tr>
+<tr>
+<td>529 gift exclusion / front-load</td>
+<td>$19,000 / $95,000</td>
+</tr>
+<tr>
+<td>Coverdell</td>
+<td>$2,000; 18; 30</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="sn">Section 15.4</span>Formulas</h2>
+<pre><code>Next variable annuity payment: return &gt; AIR → up; &lt; AIR → down; = AIR → same
+</code></pre>
+<p>AIR 4%: earns 6% → payment rises; earns 4% → unchanged; earns 3% → payment falls.</p>
+<pre><code>Full rollover = gross distribution (check + 20% withheld)
+</code></pre>
+<p>$100,000 distribution → $80,000 check; redeposit $100,000 within 60 days.</p>
+<h2><span class="sn">Section 15.5</span>Exam traps</h2>
+<ul>
+<li><strong>Trap:</strong> Annuity payments fall when returns drop → <strong>Truth:</strong> they fall only when returns are below the AIR.</li>
+<li><strong>Trap:</strong> Pre-tax plan withdrawals of stock gains are capital gains → <strong>Truth:</strong> always ordinary income.</li>
+<li><strong>Trap:</strong> Roth IRAs require RMDs at 73 → <strong>Truth:</strong> no lifetime RMDs for Roth owners.</li>
+<li><strong>Trap:</strong> Covered by a 401(k) means no traditional IRA → <strong>Truth:</strong> you can contribute; it may just be non-deductible.</li>
+<li><strong>Trap:</strong> Variable life guarantees cash value → <strong>Truth:</strong> only the minimum death benefit is guaranteed.</li>
+<li><strong>Trap:</strong> Annuity → life insurance is a 1035 exchange → <strong>Truth:</strong> it is not allowed.</li>
+<li><strong>Trap:</strong> The 529 beneficiary controls the account → <strong>Truth:</strong> the owner (donor) keeps control.</li>
+</ul>
+<h2><span class="sn">Section 15.6</span>Memory hooks</h2>
+<ul>
+<li><strong>"Life alone pays most; two lives pay least."</strong></li>
+<li><strong>"AIR is the bar"</strong> — beat it, payment up; miss it, payment down.</li>
+<li><strong>Roth "5 and 59½"</strong> — both must be met for tax-free earnings.</li>
+<li><strong>"Annuity can't go back to life"</strong> — 1035 is one-way from annuities.</li>
+</ul></section><section class="article"><h1><span class="an">Article XVI</span>Rules & Ethics</h1><div class="purpose"><span class="lbl">Purpose.</span> Know who regulates what, the bright-line prohibitions, the "notice vs. approval" rep rules, and the numbers behind communications, licensing and records.</div>
+<h2><span class="sn">Section 16.1</span>The big ideas</h2>
+<ol>
+<li><strong>SEC is government; FINRA and MSRB are SROs</strong> — the MSRB writes muni rules but can't enforce them or touch issuers.</li>
+<li><strong>Anything that fakes price or volume is manipulation</strong> — the lone legal exception is a disclosed stabilizing bid at or below the offering price.</li>
+<li><strong>Notice vs. approval</strong> — outside jobs need written notice; paid private securities deals and outside brokerage accounts need the firm's written approval/consent.</li>
+<li><strong>Audience size decides communication rules</strong> — 25 or fewer retail in 30 days is correspondence; more is retail communication needing principal pre-approval.</li>
+<li><strong>Retail recommendations = Reg BI</strong> — best interest, Form CRS, and conflicts disclosed or mitigated; advisers owe a full fiduciary duty.</li>
+</ol>
+<h2><span class="sn">Section 16.2</span>Must-know facts</h2>
+<h3><span class="sn">16.2.1</span>Regulators</h3>
+<ul>
+<li><strong>SEC</strong> — federal agency (1934 Act); civil actions; criminal cases go to DOJ.</li>
+<li><strong>FINRA</strong> — non-government SRO; exams, CRD, BrokerCheck, arbitration. Appeals: hearing panel → NAC → SEC → federal court.</li>
+<li><strong>MSRB</strong> — rules enforced by FINRA, SEC and bank regulators.</li>
+<li><strong>State Administrator</strong> — blue-sky laws (Uniform Securities Act); NASAA writes Series 63/65/66.</li>
+</ul>
+<h3><span class="sn">16.2.2</span>Prohibited activities</h3>
+<table>
+<thead>
+<tr>
+<th>Practice</th>
+<th>Key feature</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Wash trade</strong></td>
+<td>No change in beneficial ownership</td>
+</tr>
+<tr>
+<td><strong>Matched orders</strong></td>
+<td>Two parties coordinate trades</td>
+</tr>
+<tr>
+<td><strong>Front-running</strong></td>
+<td>Trading ahead of a customer block or research report</td>
+</tr>
+<tr>
+<td><strong>Spoofing</strong></td>
+<td>Orders never meant to fill</td>
+</tr>
+<tr>
+<td><strong>Marking the close</strong></td>
+<td>Trading near the close to set the price</td>
+</tr>
+<tr>
+<td><strong>Freeriding</strong></td>
+<td>Selling before paying in a cash account → 90-day freeze</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Churning</strong> — excessive trading measured by the rep's commissions vs. the customer's profile.</li>
+<li><strong>Guarantee against loss</strong> — always prohibited.</li>
+<li><strong>Sharing in an account</strong> — firm + customer written approval; proportional to the rep's investment (family exempt from proportionality).</li>
+<li><strong>Borrowing/lending</strong> — only if firm procedures allow and the customer is immediate family, a lending institution, a same-firm rep, or an outside personal/business relationship.</li>
+</ul>
+<h3><span class="sn">16.2.3</span>Insider trading</h3>
+<ul>
+<li><strong>MNPI</strong> — material + non-public; tipper liable even without trading; tippees down the chain liable.</li>
+<li><strong>Penalties</strong> — civil up to 3× profit gained/loss avoided; criminal up to 20 years and $5 million ($25 million firms).</li>
+<li><strong>Not insider trading</strong> — public info, rumors, mosaic analysis, 10b5-1 plans.</li>
+<li><strong>Firm duties</strong> — information barriers, watch/restricted lists.</li>
+</ul>
+<h3><span class="sn">16.2.4</span>Seniors and privacy</h3>
+<ul>
+<li><strong>Specified adult</strong> — 65+, or 18+ with an impairment.</li>
+<li><strong>Temporary hold</strong> — 15 business days + 10 (+30 if a regulator asks); notify trusted contact within 2 business days.</li>
+</ul>
+<h3><span class="sn">16.2.5</span>Rep rules</h3>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Requirement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Outside business activity</strong> (3270)</td>
+<td>Prior written <strong>notice</strong></td>
+</tr>
+<tr>
+<td><strong>Private securities transaction, paid</strong> (3280)</td>
+<td>Notice + written <strong>approval</strong>; firm supervises</td>
+</tr>
+<tr>
+<td><strong>Private securities transaction, unpaid</strong></td>
+<td>Notice; firm acknowledges</td>
+</tr>
+<tr>
+<td><strong>Account at another BD</strong> (3210)</td>
+<td>Employer's prior written <strong>consent</strong>; duplicates on request</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Gifts (3220)</strong> — $300 per person per year; entertainment excluded if the giver attends.</li>
+<li><strong>Reg BI</strong> — covers recommendations (including rollovers) to retail customers, not unsolicited trades or institutions; Disclosure, Care, Conflict of interest, Compliance; Form CRS by the earliest of recommendation, order or account opening; eliminate sales contests on specific securities.</li>
+</ul>
+<h3><span class="sn">16.2.6</span>Communications (Rule 2210)</h3>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Audience</th>
+<th>Approval</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Correspondence</strong></td>
+<td>≤ 25 retail in 30 days</td>
+<td>Review (not pre-approval)</td>
+</tr>
+<tr>
+<td><strong>Retail</strong></td>
+<td>&gt; 25 retail in 30 days</td>
+<td>Principal <strong>before</strong> use</td>
+</tr>
+<tr>
+<td><strong>Institutional</strong></td>
+<td>Institutions only</td>
+<td>Written procedures</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Filing</strong> — new firm: 10 business days <strong>before</strong> first use (first year); funds/VAs/options/DPPs: within 10 business days <strong>after</strong>.</li>
+<li><strong>Content</strong> — fair and balanced; no predictions or guarantees; fund returns for 1, 5, 10 years at the maximum sales charge.</li>
+<li><strong>TCPA</strong> — 8 a.m.–9 p.m. <strong>called party's</strong> time; firm do-not-call list kept 5 years.</li>
+<li><strong>Proxies</strong> — firm forwards (issuer pays); uninstructed shares voted only on routine matters.</li>
+</ul>
+<h3><span class="sn">16.2.7</span>Licensing and CE</h3>
+<ul>
+<li><strong>SIE</strong> — 18+, no sponsor; does not register anyone; valid 4 years.</li>
+<li><strong>Series 6</strong> — funds/VAs; <strong>7</strong> — general; <strong>24</strong> — principal; <strong>63/65/66</strong> — state.</li>
+<li><strong>U4/U5</strong> — amend within 30 days; U5 within 30 days of leaving.</li>
+<li><strong>Regulatory Element</strong> — annual; miss it → registration inactive.</li>
+<li><strong>Statutory disqualification</strong> — any felony, or securities/money misdemeanor, within 10 years.</li>
+</ul>
+<h2><span class="sn">Section 16.3</span>Numbers to memorize</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gift limit</td>
+<td>$300/person/year</td>
+</tr>
+<tr>
+<td>Correspondence vs. retail</td>
+<td>25 retail investors / 30 days</td>
+</tr>
+<tr>
+<td>New-firm filing</td>
+<td>10 business days before use (1st year)</td>
+</tr>
+<tr>
+<td>Fund/VA/options filing</td>
+<td>Within 10 business days of use</td>
+</tr>
+<tr>
+<td>Cold-call window</td>
+<td>8 a.m.–9 p.m.</td>
+</tr>
+<tr>
+<td>National DNC registry check</td>
+<td>Every 31 days</td>
+</tr>
+<tr>
+<td>Existing-relationship exemption</td>
+<td>18 months</td>
+</tr>
+<tr>
+<td>Senior hold</td>
+<td>15 + 10 business days (+30)</td>
+</tr>
+<tr>
+<td>Specified adult</td>
+<td>65+</td>
+</tr>
+<tr>
+<td>Insider civil penalty</td>
+<td>3× profit</td>
+</tr>
+<tr>
+<td>Criminal (individual / firm)</td>
+<td>20 years, $5M / $25M</td>
+</tr>
+<tr>
+<td>SIE</td>
+<td>75 questions, 105 min, 70 to pass</td>
+</tr>
+<tr>
+<td>SIE validity</td>
+<td>4 years</td>
+</tr>
+<tr>
+<td>Failed-exam waits</td>
+<td>30, 30, then 180 days</td>
+</tr>
+<tr>
+<td>U4/U5 updates</td>
+<td>30 days</td>
+</tr>
+<tr>
+<td>Statutory disqualification look-back</td>
+<td>10 years</td>
+</tr>
+<tr>
+<td>Records: permanent</td>
+<td>Organizational docs, minute books</td>
+</tr>
+<tr>
+<td>Records: 6 years</td>
+<td>Blotters, ledgers, stock record, account records</td>
+</tr>
+<tr>
+<td>Records: 5 years</td>
+<td>Do-not-call, AML/CIP</td>
+</tr>
+<tr>
+<td>Records: 4 years</td>
+<td>Complaints</td>
+</tr>
+<tr>
+<td>Records: 3 years</td>
+<td>Order tickets, confirms, communications, ex-employee U4/U5</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="sn">Section 16.4</span>Exam traps</h2>
+<ul>
+<li><strong>Trap:</strong> The MSRB fines dealers that break its rules → <strong>Truth:</strong> FINRA, the SEC or bank regulators enforce MSRB rules.</li>
+<li><strong>Trap:</strong> A tipper who didn't trade is off the hook → <strong>Truth:</strong> passing MNPI is itself a violation.</li>
+<li><strong>Trap:</strong> A paid weekend job needs firm approval → <strong>Truth:</strong> OBAs need prior written notice; the firm may then restrict them.</li>
+<li><strong>Trap:</strong> An email to 20 retail customers needs principal pre-approval → <strong>Truth:</strong> that's correspondence — review only.</li>
+<li><strong>Trap:</strong> Cold calls are timed by the caller's clock → <strong>Truth:</strong> use the called party's local time.</li>
+<li><strong>Trap:</strong> Passing the SIE lets you sell securities → <strong>Truth:</strong> you must also pass a rep exam and be registered.</li>
+<li><strong>Trap:</strong> A $300 dinner the rep attends counts toward the gift limit → <strong>Truth:</strong> attended business entertainment is excluded.</li>
+</ul>
+<h2><span class="sn">Section 16.5</span>Memory hooks</h2>
+<ul>
+<li><strong>"Notice the job, approve the pay"</strong> — OBA = notice; paid private deal = approval.</li>
+<li><strong>"25 or less, just review the rest"</strong> — correspondence vs. retail.</li>
+<li><strong>"Eight to nine, their time"</strong> — TCPA.</li>
+<li><strong>Records "Forever-6-4-3":</strong> organization forever, books 6, complaints 4, everything else 3.</li>
+<li><strong>Reg BI "D-C-C-C":</strong> Disclosure, Care, Conflicts, Compliance.</li>
+</ul></section><section class="article"><h1><span class="an">Schedule A</span>Formulas, Numbers and Dates</h1><h2><span class="sn">A.1</span>Formulas</h2>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Outstanding shares</td>
+<td>Issued − Treasury</td>
+</tr>
+<tr>
+<td>Current yield (bond or stock)</td>
+<td>Annual income ÷ Market price</td>
+</tr>
+<tr>
+<td>Tax-equivalent yield (muni)</td>
+<td>Muni yield ÷ (1 − tax bracket)</td>
+</tr>
+<tr>
+<td>Conversion ratio</td>
+<td>Par ÷ Conversion price</td>
+</tr>
+<tr>
+<td>Parity price of bond/preferred</td>
+<td>Stock price × Conversion ratio</td>
+</tr>
+<tr>
+<td>Parity price of stock</td>
+<td>Bond price ÷ Conversion ratio</td>
+</tr>
+<tr>
+<td>NAV per share</td>
+<td>(Assets − Liabilities) ÷ Shares outstanding</td>
+</tr>
+<tr>
+<td>POP (front-end load fund)</td>
+<td>NAV ÷ (1 − Sales charge %)</td>
+</tr>
+<tr>
+<td>Sales charge %</td>
+<td>(POP − NAV) ÷ POP</td>
+</tr>
+<tr>
+<td>Expense ratio</td>
+<td>Annual expenses ÷ Average net assets</td>
+</tr>
+<tr>
+<td>EPS</td>
+<td>(Net income − Preferred dividends) ÷ Common shares</td>
+</tr>
+<tr>
+<td>P/E</td>
+<td>Price ÷ EPS</td>
+</tr>
+<tr>
+<td>Dividend payout ratio</td>
+<td>Dividends per share ÷ EPS</td>
+</tr>
+<tr>
+<td>Current ratio</td>
+<td>Current assets ÷ Current liabilities</td>
+</tr>
+<tr>
+<td>Working capital</td>
+<td>Current assets − Current liabilities</td>
+</tr>
+<tr>
+<td>Long margin equity</td>
+<td>LMV − Debit balance</td>
+</tr>
+<tr>
+<td>Short margin equity</td>
+<td>Credit balance − SMV</td>
+</tr>
+<tr>
+<td>Long maintenance call point</td>
+<td>Debit ÷ 0.75</td>
+</tr>
+<tr>
+<td>Short maintenance call point</td>
+<td>Credit ÷ 1.30</td>
+</tr>
+<tr>
+<td>Buying power</td>
+<td>SMA × 2</td>
+</tr>
+<tr>
+<td>Rule 144 volume limit</td>
+<td>Greater of 1% outstanding or 4-week avg weekly volume (per 90 days)</td>
+</tr>
+<tr>
+<td>CAPM expected return</td>
+<td>Rf + β × (Rm − Rf)</td>
+</tr>
+<tr>
+<td>Alpha</td>
+<td>Actual return − CAPM expected return</td>
+</tr>
+<tr>
+<td>Split (A-for-B)</td>
+<td>Shares × A/B; price × B/A</td>
+</tr>
+<tr>
+<td>Accrued interest (corp/muni)</td>
+<td>Coupon × days/360 (30-day months)</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="sn">A.2</span>Options (per share; ×100)</h2>
+<table>
+<thead>
+<tr>
+<th>Position</th>
+<th>Max gain</th>
+<th>Max loss</th>
+<th>Breakeven</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Long call</td>
+<td>Unlimited</td>
+<td>Premium</td>
+<td>Strike + premium</td>
+</tr>
+<tr>
+<td>Short call</td>
+<td>Premium</td>
+<td>Unlimited (naked)</td>
+<td>Strike + premium</td>
+</tr>
+<tr>
+<td>Long put</td>
+<td>Strike − premium</td>
+<td>Premium</td>
+<td>Strike − premium</td>
+</tr>
+<tr>
+<td>Short put</td>
+<td>Premium</td>
+<td>Strike − premium</td>
+<td>Strike − premium</td>
+</tr>
+<tr>
+<td>Covered call</td>
+<td>(Strike − cost) + premium</td>
+<td>Cost − premium</td>
+<td>Cost − premium</td>
+</tr>
+<tr>
+<td>Protective put</td>
+<td>Unlimited</td>
+<td>(Cost − strike) + premium</td>
+<td>Cost + premium</td>
+</tr>
+</tbody>
+</table>
+<p>Call Up / Put Down. Even split → more contracts, lower strike. Uneven split → more shares per contract. No adjustment for cash dividends. Auto-exercise at $0.01 ITM. Index options: cash settled, $100 multiplier, usually European.</p>
+<h2><span class="sn">A.3</span>Yield relationships</h2>
+<ul>
+<li>Discount bond: Nominal &lt; CY &lt; YTM &lt; YTC</li>
+<li>Premium bond: Nominal &gt; CY &gt; YTM &gt; YTC</li>
+<li>Rates ↑ → prices ↓. Long maturity &amp; low coupon = most volatile. Zeros: most volatile, no reinvestment risk, phantom income.</li>
+<li>Lowest investment grade: <strong>BBB / Baa</strong>.</li>
+</ul>
+<h2><span class="sn">A.4</span>Settlement &amp; payment</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Timing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stocks, corporate &amp; muni bonds, Treasuries, options, mutual funds</td>
+<td><strong>T+1</strong></td>
+</tr>
+<tr>
+<td>Reg T payment</td>
+<td><strong>S+2</strong> (T+3); else sell-out + 90-day freeze</td>
+</tr>
+<tr>
+<td>Ex-dividend date</td>
+<td>Same day as record date (T+1 world)</td>
+</tr>
+<tr>
+<td>Mutual fund redemption paid</td>
+<td>Within <strong>7 days</strong></td>
+</tr>
+<tr>
+<td>ACATS</td>
+<td>Validate 1 business day; complete 3 business days after</td>
+</tr>
+<tr>
+<td>Tender offer open</td>
+<td>≥ 20 business days</td>
+</tr>
+<tr>
+<td>Options agreement returned</td>
+<td>Within 15 days of approval</td>
+</tr>
+</tbody>
+</table>
+<h2><span class="sn">A.5</span>Margin</h2>
+<p>Reg T <strong>50%</strong> (Fed). FINRA: min deposit <strong>$2,000</strong>; maintenance <strong>25% long / 30% short</strong>. Pattern day trader <strong>$25,000</strong>. Mutual funds/IPOs not marginable for <strong>30 days</strong>. No margin: custodial, IRA, most trusts.</p>
+<h2><span class="sn">A.6</span>Mutual funds</h2>
+<p>Max sales charge <strong>8.5%</strong> (needs breakpoints + ROA + reinvestment at NAV). No-load → 12b-1 ≤ <strong>0.25%</strong>; 12b-1 max <strong>1.00%</strong>. LOI <strong>13 months</strong>, backdate <strong>90 days</strong>. Diversified = <strong>75-5-10</strong>. Subchapter M: distribute ≥ <strong>90%</strong>. Board ≥ <strong>40%</strong> independent. Class A = front load (big/long); B = CDSC → converts to A; C = level (short-term). REIT: 90% distribution, 75% real estate, no loss pass-through.</p>
+<h2><span class="sn">A.7</span>Primary market</h2>
+<p>Cooling-off ≥ <strong>20 days</strong>. Prospectus delivery after IPO: <strong>90 days</strong> non-listed, <strong>25 days</strong> listed; follow-on non-listed <strong>40 days</strong>. Green shoe <strong>15%</strong>. Reg D 506(b): unlimited accredited + <strong>35</strong> non-accredited. Accredited: <strong>$1M net worth</strong> (ex-home) or <strong>$200k/$300k</strong> income. Reg A: <strong>$20M / $75M</strong>. Crowdfunding <strong>$5M</strong>. Rule 147: 6-month resale lock. 144A: QIBs ≥ <strong>$100M</strong>. Rule 144: <strong>6-month</strong> hold; Form 144 valid <strong>90 days</strong>; de minimis ≤ <strong>5,000 shares &amp; ≤ $50,000</strong>. Commercial paper ≤ <strong>270 days</strong> (exempt). Penny stock &lt; <strong>$5</strong> unlisted. Shelf: <strong>3 years</strong>. Rule 5130: no IPOs to restricted persons.</p>
+<h2><span class="sn">A.8</span>Municipal</h2>
+<p>TEY = yield ÷ (1 − bracket). G-37: <strong>$250</strong>/election to candidates you can vote for, else <strong>2-year</strong> ban. G-20 gifts <strong>$300</strong>. G.O. = taxes, voter approval, debt limits; revenue = project, feasibility study, coverage ratio. Notes: TAN, RAN, TRAN, BAN, GAN. Territory bonds triple tax-free. Private activity → AMT. Not for IRAs.</p>
+<h2><span class="sn">A.9</span>Government</h2>
+<p>Treasuries: fed taxable, state exempt; quoted 1/32nds; $100 min; actual/365. Bills ≤ 52 wks (discount); notes 2–10 yrs; bonds 20–30 yrs. Ginnie Mae = only full-faith agency; MBS taxed at all levels; prepayment risk when rates fall. Fed tools: open-market ops (most used; buy = ease), discount rate, reserve requirements (least used). Fed funds = bank-to-bank overnight; discount = Fed to banks; prime = banks to best customers; broker call = banks to BDs. Recession = 2 quarters negative GDP. Leading: stock market, housing starts, M2, claims. Lagging: unemployment, CPI, prime rate. Fiscal = Congress/President (taxes, spending).</p>
+<h2><span class="sn">A.10</span>Taxes</h2>
+<p>LT &gt; 1 year: 0/15/20%. Net loss deduction <strong>$3,000</strong>/yr, carry forward. Wash sale <strong>30 days</strong> before/after. Gift: donor's basis carries. Inheritance: <strong>stepped-up</strong>, auto long-term. Gift exclusion <strong>$19,000</strong> (2026). Backup withholding <strong>24%</strong>. Qualified dividends = LT rates. Passive losses only vs. passive income. Earned income needed for IRA.</p>
+<h2><span class="sn">A.11</span>Retirement (2026)</h2>
+<p>IRA <strong>$7,500</strong> + <strong>$1,100</strong> catch-up (50+); deadline April 15; excess 6%. 401(k) <strong>$24,500</strong> + <strong>$8,000</strong> (50+) / <strong>$11,250</strong> (60–63); total <strong>$72,000</strong>. SIMPLE <strong>$17,000</strong> (≤ 100 employees; 3% match or 2%; 25% penalty first 2 yrs). SEP employer-only 25%/$72,000. Early penalty <strong>10%</strong> before <strong>59½</strong>. RMD at <strong>73</strong> (75 if born 1960+); 25% penalty. Roth: 5 years + 59½, no RMD, income limits. Rollover <strong>60 days</strong>, once/12 months, <strong>20%</strong> withholding on plan checks. ERISA: age 21 + 1 year; employee money always vested. 457 = no 10% penalty. 403(b) = schools/non-profits. DB favors older; DC favors younger. 529: $19k/yr or $95k 5-yr election, owner controls, 10% on non-qualified earnings. Coverdell <strong>$2,000</strong>/yr, income limits, until 18, use by 30. VA: AIR drives payment changes; straight life = highest; LIFO; M&amp;E charge; 1035 exchange tax-free. VL: 24-month exchange right, 9% max sales charge.</p>
+<h2><span class="sn">A.12</span>Accounts</h2>
+<p>Required: name, address, DOB, SSN, rep, principal approval, other-BD employment, insider status. Trusted contact (attempt). Account record copy every <strong>36 months</strong>. JTWROS → survivor; TIC → estate. UGMA/UTMA: one custodian/one minor, irrevocable, minor's SSN, no margin. Discretionary: written authority + principal approval; time/price only ≠ discretion. Statements quarterly; confirms by settlement. Complaints kept <strong>4 years</strong>; arbitration eligibility <strong>6 years</strong>. SAR <strong>$5,000</strong>/30 days; CTR <strong>&gt; $10,000</strong> cash. <strong>SIPC $500,000 / $250,000 cash</strong>, per separate customer, not market losses. FDIC $250,000. BCP: annual review, 2 emergency contacts.</p>
+<h2><span class="sn">A.13</span>Orders</h2>
+<p>Buy limit &amp; sell stop <strong>below</strong> market; sell limit &amp; buy stop <strong>above</strong> (BLiSS/SLoBS). Stop → market order when triggered; stop-limit → limit order (may not fill). Orders below market reduced on ex-date unless DNR. Order tickets kept 3 years. Circuit breakers: 7%/13% → 15 min (not after 3:25); 20% → day. Reg SHO short-sale restriction at −10%. Best execution regardless of payment for order flow.</p>
+<h2><span class="sn">A.14</span>Rules &amp; ethics</h2>
+<p>Insider trading: treble damages; <strong>$5M / 20 years</strong> (firms $25M). Senior hold: <strong>15 + 10</strong> business days; specified adult 65+ or impaired 18+. TCPA: <strong>8 am–9 pm</strong> called party's time; national DNC check every 31 days; 18-month relationship exemption. Gifts <strong>$300</strong>/person/year (was $100 before March 2026). OBA: prior written notice. Private securities transactions: notice; approval if paid. Outside accounts: employer consent. Borrowing/lending: family, institution, same-firm rep, personal/business relationship (with procedures). Sharing accounts: written approval + proportional (except family). Never guarantee against loss.
+Communications: correspondence ≤ 25 retail/30 days; retail &gt; 25 → principal pre-approval; new firm files 10 business days <strong>before</strong> use; fund/VA/DPP/CMO filed within 10 business days <strong>after</strong> first use; institutional → procedures. Performance 1/5/10 yr at max load. Records 3 years.
+Licensing: SIE 18+, no sponsor, 75 Q / 105 min / 70 pass / 4 yrs valid; fails wait 30/30/180. U4 changes 30 days; U5 30 days; lapse after 2 yrs (MQP 5). CE: Regulatory Element annually (inactive if missed); Firm Element annual needs analysis. Statutory disqualification: felony/securities misdemeanor within 10 years.
+Records: permanent (org docs, minutes); <strong>6 yrs</strong> (blotters, ledgers, stock record, account records); <strong>4 yrs</strong> (complaints); <strong>3 yrs</strong> (tickets, confirms, communications, U4/U5 post-termination, gifts, net capital); first 2 years easily accessible.
+Regulators: SEC (government, 1934 Act); FINRA (SRO, BDs/reps); MSRB (rules only, no enforcement, no issuers); states/NASAA (blue-sky, Series 63/65/66); CFTC/NFA (futures); FinCEN (AML); SIPC; FDIC. Reg BI: disclosure, care, conflicts, compliance; Form CRS. IAs = fiduciary.</p></section><section class="article"><h1><span class="an">Schedule B</span>Study Plan and Examination-Day Protocol</h1>
+<h2><span class="sn">B.1</span>Four-Week Study Plan</h2>
+<table><thead><tr><th>Week</th><th>Study (Articles)</th><th>Practice</th></tr></thead><tbody>
+<tr><td>1</td><td>II&ndash;V: common and preferred stock, debt fundamentals, corporate debt</td><td>Must-knows checks II&ndash;V; chapter quizzes 1&ndash;4</td></tr>
+<tr><td>2</td><td>VI&ndash;X: municipal and government debt, the economy, investment companies, alternatives, options</td><td>Must-knows checks VI&ndash;X; first full practice exam (expect 55&ndash;65%)</td></tr>
+<tr><td>3</td><td>XI&ndash;XIV: taxes, primary and secondary markets, brokerage accounts and margin</td><td>Must-knows checks XI&ndash;XIV; Practice Exam A under timed conditions</td></tr>
+<tr><td>4</td><td>XV&ndash;XVI: retirement and education plans, rules and ethics; review Schedule A daily</td><td>Practice Exam B; random practice exams until consistently 80% or higher</td></tr>
+</tbody></table>
+<h2><span class="sn">B.2</span>Readiness Standard</h2>
+<ul>
+<li>Every Must-knows check scored at <strong>85% or higher</strong>.</li>
+<li>Practice Exams A and B each scored at <strong>75% or higher</strong>, taken timed and closed-book.</li>
+<li>The three most recent random practice exams averaging <strong>80% or higher</strong>.</li>
+</ul>
+<h2><span class="sn">B.3</span>Examination-Day Protocol</h2>
+<ul>
+<li><strong>Night before.</strong> Review Schedule A and the Exam Traps of each Article only; no new material.</li>
+<li><strong>Identification.</strong> Bring an unexpired government-issued photo ID; arrive 30 minutes early (or complete the online check-in early).</li>
+<li><strong>First pass.</strong> Answer every question; flag any that take longer than two minutes and move on.</li>
+<li><strong>Second pass.</strong> Return to flagged questions with the time remaining; change an answer only for a specific reason.</li>
+<li><strong>Calculations.</strong> Write the formula before the numbers; check that the answer is in the expected direction (for example, a premium bond&rsquo;s YTM is below its coupon).</li>
+</ul>
+</section><section class="article"><h1><span class="an">Exhibit 1</span>Progress Register</h1><p>The Candidate shall record the completion of each Article and the score achieved on its Must-knows check. A score below 85% requires re-reading the Article&rsquo;s Exam Traps and Numbers and retaking the check.</p><table class="register"><thead><tr><th>Article</th><th>Subject</th><th>Date read</th><th>Check score</th><th>Retake</th><th>Initials</th></tr></thead><tbody><tr><td>II</td><td>Common Stock</td><td></td><td></td><td></td><td></td></tr><tr><td>III</td><td>Preferred Stock</td><td></td><td></td><td></td><td></td></tr><tr><td>IV</td><td>Debt Securities (Bond Fundamentals)</td><td></td><td></td><td></td><td></td></tr><tr><td>V</td><td>Corporate Debt</td><td></td><td></td><td></td><td></td></tr><tr><td>VI</td><td>Municipal Debt</td><td></td><td></td><td></td><td></td></tr><tr><td>VII</td><td>US Government Debt (and the Economy)</td><td></td><td></td><td></td><td></td></tr><tr><td>VIII</td><td>Investment Companies</td><td></td><td></td><td></td><td></td></tr><tr><td>IX</td><td>Alternative Pooled Investments</td><td></td><td></td><td></td><td></td></tr><tr><td>X</td><td>Options</td><td></td><td></td><td></td><td></td></tr><tr><td>XI</td><td>Taxes</td><td></td><td></td><td></td><td></td></tr><tr><td>XII</td><td>The Primary Market</td><td></td><td></td><td></td><td></td></tr><tr><td>XIII</td><td>The Secondary Market</td><td></td><td></td><td></td><td></td></tr><tr><td>XIV</td><td>Brokerage Accounts</td><td></td><td></td><td></td><td></td></tr><tr><td>XV</td><td>Retirement & Education Plans</td><td></td><td></td><td></td><td></td></tr><tr><td>XVI</td><td>Rules & Ethics</td><td></td><td></td><td></td><td></td></tr></tbody></table><h2 class="plain">Practice Examination Record</h2><table class="register"><thead><tr><th>Exam</th><th>Date</th><th>Score</th><th>Weakest section</th><th>Initials</th></tr></thead><tbody><tr><td>Practice Exam A</td><td></td><td></td><td></td><td></td></tr><tr><td>Practice Exam B</td><td></td><td></td><td></td><td></td></tr><tr><td>Random exam 1</td><td></td><td></td><td></td><td></td></tr><tr><td>Random exam 2</td><td></td><td></td><td></td><td></td></tr><tr><td>Random exam 3</td><td></td><td></td><td></td><td></td></tr><tr><td>Random exam 4</td><td></td><td></td><td></td><td></td></tr></tbody></table></section><section class="article"><h1><span class="an">Execution</span>Candidate Acknowledgment</h1>
+<p>IN WITNESS WHEREOF, the Candidate has read this Study Guide, agrees to complete each Article and its Must-knows check in accordance with Schedule B, and commits to sit for the Securities Industry Essentials examination on or before the Target Examination Date stated below.</p>
+<table class="sig"><tr><td><div class="line"></div>Candidate signature</td><td><div class="line"></div>Date</td></tr>
+<tr><td><div class="line"></div>Printed name</td><td><div class="line"></div>Target examination date</td></tr>
+<tr><td><div class="line"></div>Accountability partner (optional)</td><td><div class="line"></div>Date</td></tr></table>
+<p class="fine">This Study Guide is independent educational material prepared for personal study. It is not published, endorsed or reviewed by FINRA, the SEC, the MSRB or any test provider, and it is not legal, tax or investment advice. Figures that change annually are stated as of the Effective Date; confirm current examination details at finra.org before scheduling.</p></section></body></html>
