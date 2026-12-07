@@ -24,7 +24,7 @@
 - **Proceeds transaction** — sell-and-buy with the proceeds counts as one trade for markup purposes.
 
 ### Participants
-- **Introducing firm** — handles customers but holds no assets. **Clearing (carrying) firm** — holds customer assets, settles, sends confirms/statements. **Prime broker** — custody, clearing and financing for hedge funds that trade through several executing brokers.
+- **Introducing firm** — handles customers, holds no assets. **Clearing firm** — holds assets, settles, sends confirms. **Prime broker** — custody and financing for hedge funds using several executing brokers.
 - **Market maker** — dealer quoting a two-sided market; an issuer may not pay it to quote (Rule 5250).
 - **DTCC** — NSCC clears and nets trades; DTC holds securities in book-entry form. **OCC** — issues and guarantees listed options.
 
@@ -42,9 +42,8 @@
 | Third | Listed | OTC by non-members |
 | Fourth | Large blocks | Institution-to-institution, no BD (ECNs) |
 
-- **NYSE** — auction market; **DMM** keeps a fair and orderly market and sets opening/closing prices.
-- **Nasdaq** — electronic exchange with competing market makers (no DMM). **OTC Markets** — unlisted stocks (OTCQX, OTCQB, Pink). Corporate bond trades report to **TRACE**.
-- **Cboe** — largest options exchange.
+- **NYSE** — auction market; **DMM** keeps a fair and orderly market. **Nasdaq** — electronic, competing market makers. **Cboe** — largest options exchange.
+- **OTC Markets** — unlisted stocks. Corporate bond trades report to **TRACE**.
 - **Circuit breakers** (S&P 500 vs. prior close) — 7% and 13%: 15-minute halt, only before 3:25 pm; 20%: closed for the day.
 
 ### Securities Exchange Act of 1934
@@ -52,7 +51,7 @@
 - **Insiders** — report their trades and return short-swing (6-month) profits.
 - **Rule 10b-5** — anti-fraud for any security; basis of insider trading cases.
 - **Fed sets margin** — Regulation T (50%).
-- **Rule 10b-18** — safe harbor for an issuer's buybacks (limits on timing, price, volume).
+- **Rule 10b-18** — safe harbor for issuer buybacks (timing, price, volume limits).
 - **Short sales** — must be marked short, and shares located before selling.
 
 ### Orders
@@ -75,7 +74,6 @@
 - **Best execution (5310)** — most favorable terms reasonably available; payment for order flow (allowed if disclosed) never overrides it; no **interpositioning** a needless middleman.
 - **Front-running (5270)** — trading ahead of a customer's block order. **Trading ahead of research (5280)** — also banned.
 - **Manning rule (5320)** — can't trade ahead of a customer limit order at that price or better.
-- **Fictitious trades or quotes (5210)** — never publish them.
 
 ## Numbers to memorize
 
@@ -86,8 +84,7 @@
 | NYSE hours | 9:30 am – 4:00 pm ET |
 | Circuit breaker Level 1 / 2 | 7% / 13% → 15-minute halt (before 3:25 pm) |
 | Circuit breaker Level 3 | 20% → closed for the day |
-| Short-swing profit window | 6 months |
-| Reg T | 50% |
+| Short-swing profit window / Reg T | 6 months / 50% |
 | Order ticket retention | 3 years |
 
 ## Formulas

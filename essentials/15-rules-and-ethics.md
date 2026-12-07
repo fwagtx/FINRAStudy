@@ -16,7 +16,7 @@
 - **SEC** — federal agency (1934 Act); civil actions; criminal cases go to DOJ.
 - **FINRA** — non-government SRO; exams, CRD, BrokerCheck, arbitration. Appeals: hearing panel → NAC → SEC → federal court.
 - **MSRB** — rules enforced by FINRA, SEC and bank regulators.
-- **State Administrator** — blue-sky laws (Uniform Securities Act); NASAA writes Series 63/65/66.
+- **States** — blue-sky laws; **NASAA** (state regulators' association) writes Series 63/65/66.
 
 ### Prohibited activities
 | Practice | Key feature |
@@ -25,13 +25,16 @@
 | **Matched orders** | Two parties coordinate trades |
 | **Front-running** | Trading ahead of a customer block or research report |
 | **Spoofing** | Orders never meant to fill |
-| **Marking the close** | Trading near the close to set the price |
+| **Marking the close/open** | Trading at the close or open to set the price |
+| **Pump and dump** | Hype (rumors) a stock, then sell into the rise |
 | **Freeriding** | Selling before paying in a cash account → 90-day freeze |
 
 - **Churning** — excessive trading measured by the rep's commissions vs. the customer's profile.
+- **Unregistered persons** — can't be paid commissions (2040), solicit customers or take orders.
+- **Signatures of convenience** — never sign or alter a customer's documents; always answer regulators' requests fully.
 - **Guarantee against loss** — always prohibited.
 - **Sharing in an account** — firm + customer written approval; proportional to the rep's investment (family exempt from proportionality).
-- **Borrowing/lending** — only if firm procedures allow and the customer is immediate family, a lending institution, a same-firm rep, or an outside personal/business relationship.
+- **Borrowing/lending** — only if firm procedures allow and the customer is family, a lender, a same-firm rep, or an outside personal/business relationship.
 
 ### Insider trading
 - **MNPI** — material + non-public; tipper liable even without trading; tippees down the chain liable.
@@ -41,7 +44,8 @@
 
 ### Seniors and privacy
 - **Specified adult** — 65+, or 18+ with an impairment.
-- **Temporary hold** — 15 business days + 10 (+30 if a regulator asks); notify trusted contact within 2 business days.
+- **Temporary hold** — on disbursements if exploitation is suspected: 15 business days + 10 (+30 more if reported to a state agency or court); notify trusted contact within 2 business days.
+- **Reg S-P** — protects nonpublic personal information: privacy notice at opening and annually (unless exempt); customers may **opt out** of sharing with non-affiliates; written safeguards and breach notice to affected customers within 30 days.
 
 ### Rep rules
 | Situation | Requirement |
@@ -51,8 +55,11 @@
 | **Private securities transaction, unpaid** | Notice; firm acknowledges |
 | **Account at another BD** (3210) | Employer's prior written **consent**; duplicates on request |
 
-- **Gifts (3220)** — $300 per person per year; entertainment excluded if the giver attends.
-- **Reg BI** — covers recommendations (including rollovers) to retail customers, not unsolicited trades or institutions; Disclosure, Care, Conflict of interest, Compliance; Form CRS by the earliest of recommendation, order or account opening; eliminate sales contests on specific securities.
+- **Gifts (3220 / G-20)** — $300 per person per year; entertainment excluded if the giver attends.
+- **Political contributions (G-37)** — over $250 per election to an official the rep can vote for → 2-year ban on that issuer's muni business.
+- **Reg BI** — covers recommendations (including rollovers and account types) to retail customers, not unsolicited trades or institutions; four obligations; no sales contests on specific securities.
+- **Form CRS** — short relationship summary given by the earliest of recommendation, order or account opening.
+- **KYC (2090) / suitability (2111)** — know essential facts of every customer; recommendations must fit the profile (reasonable-basis, customer-specific, quantitative).
 
 ### Communications (Rule 2210)
 | Type | Audience | Approval |
@@ -61,17 +68,17 @@
 | **Retail** | > 25 retail in 30 days | Principal **before** use |
 | **Institutional** | Institutions only | Written procedures |
 
-- **Filing** — new firm: 10 business days **before** first use (first year); funds/VAs/options/DPPs: within 10 business days **after**.
-- **Content** — fair and balanced; no predictions or guarantees; fund returns for 1, 5, 10 years at the maximum sales charge.
+- **Filing** — new firm: 10 business days **before** first use (first year); funds/VAs/DPPs: within 10 business days **after**.
+- **Content** — fair and balanced; no predictions or guarantees; fund returns for 1, 5, 10 years with the maximum sales charge.
 - **TCPA** — 8 a.m.–9 p.m. **called party's** time; firm do-not-call list kept 5 years.
 - **Proxies** — firm forwards (issuer pays); uninstructed shares voted only on routine matters.
 
 ### Licensing and CE
-- **SIE** — 18+, no sponsor; does not register anyone; valid 4 years.
-- **Series 6** — funds/VAs; **7** — general; **24** — principal; **63/65/66** — state.
-- **U4/U5** — amend within 30 days; U5 within 30 days of leaving.
-- **Regulatory Element** — annual; miss it → registration inactive.
-- **Statutory disqualification** — any felony, or securities/money misdemeanor, within 10 years.
+- **SIE** — 18+, no sponsor; does not register anyone; valid 4 years. **Series 7** — general rep; **24** — principal; **63/65/66** — state.
+- **Registration** — fingerprints and a background check before filing the **U4**; U4 contains an arbitration agreement.
+- **U4 reportable** — felonies, financial misdemeanors, liens, bankruptcy, complaints; amend within 30 days. **U5** — within 30 days of leaving. Data appear on **BrokerCheck**.
+- **CE** — **Regulatory Element** annual (miss it → inactive); **Firm Element** annual firm training.
+- **Statutory disqualification** — any felony, or securities/money misdemeanor, within 10 years; also SRO bars and expulsions.
 
 ## Numbers to memorize
 
@@ -83,17 +90,14 @@
 | Fund/VA/options filing | Within 10 business days of use |
 | Cold-call window | 8 a.m.–9 p.m. |
 | National DNC registry check | Every 31 days |
-| Existing-relationship exemption | 18 months |
 | Senior hold | 15 + 10 business days (+30) |
-| Specified adult | 65+ |
-| Insider civil penalty | 3× profit |
-| Criminal (individual / firm) | 20 years, $5M / $25M |
-| SIE | 75 questions, 105 min, 70 to pass |
-| SIE validity | 4 years |
+| Political contribution (G-37) | $250 per election |
+| Insider civil / criminal | 3× profit / 20 years, $5M ($25M firms) |
+| SIE | 75 scored (+10 unscored), 105 min, 70% to pass; valid 4 years |
 | Failed-exam waits | 30, 30, then 180 days |
 | U4/U5 updates | 30 days |
 | Statutory disqualification look-back | 10 years |
-| Records: permanent | Organizational docs, minute books |
+| Records: life of firm | Organizational docs, minute books |
 | Records: 6 years | Blotters, ledgers, stock record, account records |
 | Records: 5 years | Do-not-call, AML/CIP |
 | Records: 4 years | Complaints |

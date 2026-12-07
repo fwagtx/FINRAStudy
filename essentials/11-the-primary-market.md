@@ -14,9 +14,9 @@
 
 ### Players and the spread
 - **SEC** — reviews the registration for completeness; never approves or passes on merit.
-- **Investment banker / managing underwriter** — advises the issuer, forms the syndicate, runs the books, places the stabilizing bid.
+- **Investment banker / managing underwriter** — advises the issuer, forms the syndicate, places the stabilizing bid.
 - **Selling group** — sells for the concession only; no underwriting risk.
-- **Municipal advisor** — advises a muni issuer on a new issue; must register with the SEC and MSRB.
+- **Municipal advisor** — advises a muni issuer; registers with the SEC and MSRB.
 - **Spread** = manager's fee (smallest) + underwriting fee + selling concession (largest).
 
 ### Commitments
@@ -28,12 +28,12 @@
 
 - **Stabilizing bid** — at or below the POP, never above; disclosed in the prospectus. **Regulation M** bars other bids or purchases by distribution participants during the offering.
 - **Green shoe** — over-allotment up to 15% more shares.
-- **Disclosure of interest (2269)** — a firm must disclose to customers if it participates in, or has an interest in, a distribution.
+- **Rule 2269** — disclose to customers the firm's participation or interest in a distribution.
 
 ### Offerings
 - **IPO / follow-on** — both primary: new shares, issuer paid. **Secondary offering** — existing holders sell; no new shares. **Split** — both.
 - **Shelf (Rule 415)** — register once, sell over up to 3 years.
-- **Rule 145** — mergers, reclassifications and asset sales put to a shareholder vote are "sales"; holders get a proxy/prospectus.
+- **Rule 145** — mergers and reclassifications put to a shareholder vote count as sales of securities.
 
 ### Registration and documents
 | Period | Allowed | Not allowed |
@@ -42,20 +42,18 @@
 | Cooling-off (≥ 20 days) | Red herring, tombstone ads, indications of interest, road shows, due diligence meeting | Sales, orders, money, marked-up red herrings |
 | Effective | Sales; final prospectus by confirmation | — |
 
-- **Red herring** — preliminary prospectus; lacks final price and effective date (may show a range).
-- **Indications of interest** — non-binding on both sides.
-- **Free writing prospectus (Rule 164)** — other written offer material (e.g., a road-show slide deck) used after filing.
-- **Summary prospectus (Rule 431)** — shortened version; full prospectus available on request.
+- **Red herring** — preliminary prospectus; no final price or effective date. **Indications of interest** — non-binding.
+- **Free writing prospectus (164)** — other offer material used after filing. **Summary prospectus (431)** — condensed version.
 - **Offering documents** — corporates: prospectus; munis: **official statement**; 529 plans: **program disclosure document**; private placements: **PPM**.
-- **Blue-sky** — states register offerings too (coordination with the SEC filing is most common).
+- **Blue-sky** — states register offerings too, usually by coordination with the SEC filing.
 
 ### Exemptions
 - **Exempt securities** — US government/agency, munis, banks (not holding companies), commercial paper ≤ 270 days, non-profits, insurance and fixed annuities. Variable annuities are NOT exempt.
 - **Reg D (private placement)** — 506(b): unlimited accredited + 35 non-accredited, no general solicitation; 506(c): general solicitation OK but accredited only (verified). PPM, restricted stock, Form D within 15 days.
 - **Accredited investor (Rule 215/501)** — net worth > $1M excluding home, or income > $200k ($300k joint) in each of the last 2 years; also holders of a Series 7, 65 or 82.
 - **Reg A+** — Tier 1 $20M, Tier 2 $75M per 12 months; offering circular.
-- **Rule 147** — intrastate: one state, residents only; resale only to residents for 6 months.
-- **Rule 144A** — resale of restricted securities to QIBs (≥ $100M). **Reg S** — offshore. **Crowdfunding** — $5M per 12 months.
+- **Rule 147** — intrastate: one state's residents; resale only to residents for 6 months.
+- **Rule 144A** — resales to QIBs (≥ $100M). **Reg S** — offshore. **Crowdfunding** — $5M per 12 months.
 
 ### Rule 144
 | | Restricted (non-affiliate) | Control (affiliate) |
@@ -67,8 +65,8 @@
 - **Affiliate** — officer, director, 10%+ holder (and immediate family).
 
 ### Rule 5130 (new-issue restrictions)
-- **Restricted persons** — member firms, their employees and immediate family, broker-dealer owners, portfolio managers buying for themselves. Can't buy common-stock IPOs.
-- **Eligibility** — customer representation within the prior 12 months; ≤ 10% restricted ownership of an account is de minimis.
+- **Restricted persons** — member firms, their employees and immediate family, BD owners, portfolio managers buying for themselves; can't buy common-stock IPOs.
+- **Eligibility** — representation within the prior 12 months; ≤ 10% restricted ownership is de minimis.
 
 ## Numbers to memorize
 
@@ -80,17 +78,14 @@
 | Green shoe | 15% |
 | Shelf registration | 3 years |
 | Commercial paper exemption | ≤ 270 days |
-| Reg D 506(b) non-accredited buyers | 35 |
-| Form D | 15 days after first sale |
+| Reg D 506(b) non-accredited / Form D | 35 / 15 days after first sale |
 | Accredited: net worth / income | $1M (ex-home) / $200k, $300k joint |
 | Reg A+ Tier 1 / Tier 2 | $20M / $75M |
 | Crowdfunding | $5M per 12 months |
-| Rule 147 resale restriction | 6 months |
-| QIB | ≥ $100M in securities |
+| Rule 147 resale / QIB | 6 months / ≥ $100M |
 | Rule 144 holding | 6 months reporting / 1 year non-reporting |
 | Rule 144 volume / period | Greater of 1% or 4-week average / 90 days |
 | Form 144 exemption | ≤ 5,000 shares and ≤ $50,000 |
-| Rule 5130 | Representation within 12 months; 10% de minimis |
 
 ## Formulas
 
@@ -111,7 +106,6 @@ Rule 144 limit (90 days) = Greater of (1% × shares outstanding) or (average of 
 - **Trap:** A secondary offering is secondary-market trading, or pays the company → **Truth:** it's a registered sale by existing holders, who keep the proceeds.
 - **Trap:** Stabilizing bids may go above the POP → **Truth:** at or below only.
 - **Trap:** Variable annuities are exempt like fixed annuities → **Truth:** variable annuities are securities and must register.
-- **Trap:** Rule 144 volume is the lesser of the two tests → **Truth:** it's the greater.
 - **Trap:** An employee's spouse may buy an IPO if paid with her own money → **Truth:** immediate family of member employees are restricted persons.
 - **Trap:** Exempt from registration means exempt from anti-fraud → **Truth:** anti-fraud applies to every offer and sale.
 

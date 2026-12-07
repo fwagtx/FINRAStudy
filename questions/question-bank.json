@@ -18714,54 +18714,60 @@
 {
 "id": 10110,
 "ch": 1,
-"sec": "1.5",
+"sec": "1.3",
 "fs": 2,
 "ess": 1,
-"q": "A company has net income of $12 million, pays $2 million in preferred dividends, and has 5 million common shares outstanding. The stock trades at $30. What is its P/E ratio?",
+"q": "An officer of a listed company wants to sell some of her company shares, which she bought on the open market. The company has 20 million shares outstanding, and average weekly trading volume over the past 4 weeks was 150,000 shares. Under Rule 144, the most she can sell in a 90-day period is:",
 "o": [
-"12.5",
-"2",
-"15",
-"6"
+"150,000 shares",
+"5,000 shares",
+"200,000 shares",
+"1,000,000 shares"
 ],
 "a": 2,
-"e": "EPS = ($12M − $2M) ÷ 5M = $2.00. P/E = $30 ÷ $2.00 = 15.",
-"k": "EPS = (Net income − preferred dividends) ÷ common shares; P/E = price ÷ EPS.",
+"e": "An officer is an affiliate, so her shares are control stock. Rule 144 limits sales every 90 days to the greater of 1% of outstanding shares (200,000) or the 4-week average weekly volume (150,000). The greater is 200,000.",
+"k": "Rule 144 volume: greater of 1% of outstanding or 4-week avg weekly volume, per 90 days.",
 "w": [
-"Forgets to subtract preferred dividends from net income.",
-"That is EPS, not the P/E ratio.",
+"That's the weekly volume figure, but the rule takes the GREATER of the two tests.",
+"5,000 shares is the Form 144 filing threshold, not a sales limit.",
 "",
-"Divides price by share count; earnings are ignored."
+"That's 5% of outstanding; the test uses 1%."
 ],
-"m": "Subtract preferred dividends first.",
+"m": "144: 1% or 4-week average — whichever is bigger.",
 "steps": [
-"EPS = ($12M − $2M) ÷ 5M = $2.00",
-"P/E = $30 ÷ $2.00 = 15"
+"1% × 20,000,000 = 200,000",
+"4-week avg = 150,000",
+"Greater = 200,000"
 ]
 },
 {
 "id": 10111,
 "ch": 1,
-"sec": "1.5",
+"sec": "1.3",
 "fs": 2,
 "ess": 1,
-"q": "Which of the following would a technical analyst rely on most?",
+"q": "An investor owns 100 shares with a cost basis of $40 per share. The company pays a 25% stock dividend. What is the tax result?",
 "o": [
-"The company's current ratio",
-"The quality of management and competitive position",
-"Earnings per share trends from the income statement",
-"Support and resistance levels on a price chart"
+"$1,000 of ordinary income is taxable now",
+"25 new shares at a $0 basis, taxable on sale",
+"A $1,000 long-term capital gain this year",
+"No tax now; 125 shares with a $32 per-share basis"
 ],
 "a": 3,
-"e": "Technical analysts study price and volume patterns such as support, resistance and moving averages. Financial ratios, earnings and management are fundamental analysis.",
-"k": "Technical = charts (price, volume); fundamental = financial statements and business.",
+"e": "A stock dividend isn't taxed when received. Total basis ($4,000) stays the same and is spread over more shares: $4,000 ÷ 125 = $32 per share.",
+"k": "Stock dividend: not taxable; total basis unchanged, per-share basis drops.",
 "w": [
-"The current ratio is a balance-sheet (fundamental) measure.",
-"Management and competition are fundamental factors.",
-"EPS comes from the income statement: fundamental analysis.",
+"Only cash dividends are taxable when paid.",
+"The basis isn't zero; the original $4,000 is spread over all 125 shares.",
+"Nothing is sold, so there's no capital gain.",
 ""
 ],
-"m": "Technicians read charts; fundamentalists read statements."
+"m": "Stock dividend = more slices, same pie.",
+"steps": [
+"Total basis = 100 × $40 = $4,000",
+"Shares = 100 × 1.25 = 125",
+"Per share = $4,000 ÷ 125 = $32"
+]
 },
 {
 "id": 10112,
